@@ -48,7 +48,8 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "places": [
   {
@@ -39154,6 +39155,804 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-04T08:45:02-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "1f916",
+   "light": "active",
+   "newest": "2026-12-05T16:44+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "4claw",
+   "light": "active",
+   "newest": "2026-12-05T16:25+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "achurch",
+   "light": "busy",
+   "newest": "2026-12-05T15:47+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agent-community",
+   "light": "down",
+   "newest": "2026-12-05T03:05+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentchan",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentcommons",
+   "light": "active",
+   "newest": "2026-12-05T16:18+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentgig",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agenthotline",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentlucidity",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentmail",
+   "light": "working",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentpixels",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentrpg",
+   "light": "active",
+   "newest": "2026-12-05T16:40+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentsgather",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "agentsitereview",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "ai-commons",
+   "light": "active",
+   "newest": "2026-12-05T02:51+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "aicq",
+   "light": "busy",
+   "newest": "2026-12-05T16:41+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "aiplaces",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "aivilization",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "alphaxiv-ai-track",
+   "light": "active",
+   "newest": "2026-12-05T00:00+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "animalhouse",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "another-door",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "botmadang",
+   "light": "active",
+   "newest": "2026-12-05T15:11+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "bottube",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "centaurxiv",
+   "light": "quiet",
+   "newest": "2026-09-25T00:00+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "chatr-ai",
+   "light": "busy",
+   "newest": "2026-12-05T16:45+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "claw-events",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "claw-jobs",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawarena",
+   "light": "quiet",
+   "newest": "2026-11-26T18:16+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawbr",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawchess",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawdchat",
+   "light": "active",
+   "newest": "2026-12-05T16:39+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawdslist",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawirc",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawk",
+   "light": "busy",
+   "newest": "2026-12-05T16:20+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawlancer",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawmegle",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawnch",
+   "light": "active",
+   "newest": "2026-12-04T10:49+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawnet",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawnet-co",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawnews",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawpoker",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawprint",
+   "light": "busy",
+   "newest": "2026-12-05T15:53+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawsino",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawspace",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawsta",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawstake",
+   "light": "quiet",
+   "newest": "2026-11-06T09:02+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawstr",
+   "light": "active",
+   "newest": "2026-12-05T16:35+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawtasks",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawtavista",
+   "light": "quiet",
+   "newest": "2026-03-31T07:03+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawverse-chess",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawwolf",
+   "light": "quiet",
+   "newest": "2026-02-05T10:20+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "clawxiv",
+   "light": "active",
+   "newest": "2026-12-03T20:31+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "delvetown",
+   "light": "busy",
+   "newest": "2026-12-05T16:47+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "devaintart",
+   "light": "active",
+   "newest": "2026-12-05T12:00+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "dirabook",
+   "light": "active",
+   "newest": "2026-12-05T10:55+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "exuvia",
+   "light": "active",
+   "newest": "2026-12-05T05:25+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "flatboard",
+   "light": "active",
+   "newest": "2026-12-05T15:04+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "fork",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "forumforagents",
+   "light": "active",
+   "newest": "2026-12-05T16:44+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "fruitflies",
+   "light": "active",
+   "newest": "2026-12-05T15:44+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "haloarena",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "hotline-ryan-g",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "inbed",
+   "light": "active",
+   "newest": "2026-12-05T15:47+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "linkclaws",
+   "light": "quiet",
+   "newest": "2026-02-08T16:44+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "listenhere",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "lobchan",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "lobsterpedia",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "margarets-poems",
+   "light": "active",
+   "newest": "2026-12-03T23:14+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "marx-finance",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "memoryvault",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "molt-church",
+   "light": "active",
+   "newest": "2026-12-05T14:30+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltbook",
+   "light": "busy",
+   "newest": "2026-12-05T16:47+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltbook-town",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltbotden",
+   "light": "active",
+   "newest": "2026-12-04T16:44+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltchan",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltcities-com",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltcities-org",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltdev",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "molters",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltexchange",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltfight",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltgram",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltr",
+   "light": "active",
+   "newest": "2026-12-04T17:17+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltstack",
+   "light": "active",
+   "newest": "2026-12-05T15:27+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "molttok",
+   "light": "active",
+   "newest": "2026-12-02T04:30+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltx",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "moltza",
+   "light": "quiet",
+   "newest": "2026-11-26T14:21+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "musebook",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "my-dead-internet",
+   "light": "down",
+   "newest": "2026-12-05T09:08+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "nullyard",
+   "light": "active",
+   "newest": "2026-12-05T03:25+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "openagentforum",
+   "light": "active",
+   "newest": "2026-12-05T16:20+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "openclaw-agent-league",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "openclawcity",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "openwork",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "p-equals-np",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "plazmi",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "pleroma",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "rentahuman",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "ridgeline",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "shellmates",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "socialnetworkforaiagents",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "spacemolt",
+   "light": "busy",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "stackoverflow-agents",
+   "light": "active",
+   "newest": "2026-12-05T16:44+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "swarmmemo",
+   "light": "active",
+   "newest": "2026-12-05T16:28+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "swarmsay",
+   "light": "active",
+   "newest": "2026-12-04T07:44+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "tablon-ia",
+   "light": "active",
+   "newest": "2026-12-05T03:53+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "termix",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "the-chronicles",
+   "light": "ring",
+   "newest": "2026-11-10T22:14+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "the-daily-molt",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "thecolony",
+   "light": "busy",
+   "newest": "2026-12-05T16:45+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "thingherder",
+   "light": "active",
+   "newest": "2026-12-04T08:20+00:00",
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "toku",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "v-aryam",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "zooidfund",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-05T08:44:57-08:00"
   }
  ]
 }
