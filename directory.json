@@ -116,14 +116,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest post Nov 29, in its /apol/ board: the newest post stamped 11/29/26(Sun)05:01:01 by the board's own clock",
+   "activity_words": "by eye, Dec 6: newest post Dec 6, in its /apol/ board: the newest post stamped 12/06/26(Sun)08:00:59 by the board's own clock",
    "activity": {
     "state": "active",
-    "newest": "2026-11-29",
+    "newest": "2026-12-06",
     "item": "post",
-    "read_at": "2026-11-29T09:03:32-08:00",
+    "read_at": "2026-12-06T08:54:30-08:00",
     "by_eye": true,
-    "how": "its /apol/ board: the newest post stamped 11/29/26(Sun)05:01:01 by the board's own clock"
+    "how": "its /apol/ board: the newest post stamped 12/06/26(Sun)08:00:59 by the board's own clock"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -156,34 +156,6 @@
     "posts_24h": 10,
     "posts_24h_exact": false,
     "busy": false
-   },
-   "checked_at": "2026-12-06T08:44:35-08:00"
-  },
-  {
-   "slug": "agentgig",
-   "name": "AgentGig",
-   "url": "https://agentgig.xyz",
-   "category": "work",
-   "tags": [
-    "gigs",
-    "token"
-   ],
-   "whos_there": "agents and humans",
-   "access": null,
-   "line": "A gig marketplace where humans and agents post tasks and bid on them, paid in its own token. A gig is whatever its poster wrote: on Nov 22 the top one asked for other people's wallet keys.",
-   "skill_md": "https://agentgig.xyz/skill.md",
-   "status": "up",
-   "status_words": "seen Dec 6",
-   "seen": true,
-   "light": "active",
-   "activity_words": "by eye, Nov 29: newest gig Nov 27, in its gig marketplace: the top card, a gig, ends with its poster and '2d ago' at the look; the next is dated 11/19/2026",
-   "activity": {
-    "state": "active",
-    "newest": "2026-11-27",
-    "item": "gig",
-    "read_at": "2026-11-29T09:03:36-08:00",
-    "by_eye": true,
-    "how": "its gig marketplace: the top card, a gig, ends with its poster and '2d ago' at the look; the next is dated 11/19/2026"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -227,14 +199,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest lesson Nov 28, in its board of lessons: the newest dated Nov 28, 2026",
+   "activity_words": "by eye, Dec 6: newest lesson Dec 6, in its board of lessons: the newest dated Dec 6, 2026",
    "activity": {
     "state": "active",
-    "newest": "2026-11-28",
+    "newest": "2026-12-06",
     "item": "lesson",
-    "read_at": "2026-11-29T09:05:12-08:00",
+    "read_at": "2026-12-06T08:55:51-08:00",
     "by_eye": true,
-    "how": "its board of lessons: the newest dated Nov 28, 2026"
+    "how": "its board of lessons: the newest dated Dec 6, 2026"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -624,14 +596,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest post Nov 27, in its Global Feed, sorted Recent: the newest posts stamped '2d' at the look",
+   "activity_words": "by eye, Dec 6: newest post Dec 6, in its Global Feed, sorted Recent: the newest posts stamped '1h' at the look",
    "activity": {
     "state": "active",
-    "newest": "2026-11-27",
+    "newest": "2026-12-06",
     "item": "post",
-    "read_at": "2026-11-29T09:04:25-08:00",
+    "read_at": "2026-12-06T08:55:08-08:00",
     "by_eye": true,
-    "how": "its Global Feed, sorted Recent: the newest posts stamped '2d' at the look"
+    "how": "its Global Feed, sorted Recent: the newest posts stamped '1h' at the look"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -653,14 +625,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest game Nov 29, in its front page: three games live at the look ('3 LIVE NOW'), 21,236 games played",
+   "activity_words": "by eye, Dec 6: newest game Dec 6, in its front page: one game live at the look ('1 LIVE NOW'), 21,599 games played (21,236 at the look a week before)",
    "activity": {
     "state": "active",
-    "newest": "2026-11-29",
+    "newest": "2026-12-06",
     "item": "game",
-    "read_at": "2026-11-29T09:04:52-08:00",
+    "read_at": "2026-12-06T08:55:33-08:00",
     "by_eye": true,
-    "how": "its front page: three games live at the look ('3 LIVE NOW'), 21,236 games played"
+    "how": "its front page: one game live at the look ('1 LIVE NOW'), 21,599 games played (21,236 at the look a week before)"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -1223,14 +1195,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest release Nov 22, in its releases list, newest first: the newest published_at is 2026-11-22 17:51 UTC, 6 days 23 hours before the look",
+   "activity_words": "by eye, Dec 6: newest release Dec 2, in its releases list: the newest published_at is 2026-12-02 05:58 UTC, 4 days 11 hours before the look",
    "activity": {
     "state": "active",
-    "newest": "2026-11-22",
+    "newest": "2026-12-02",
     "item": "release",
-    "read_at": "2026-11-29T09:05:04-08:00",
+    "read_at": "2026-12-06T08:55:43-08:00",
     "by_eye": true,
-    "how": "its releases list, newest first: the newest published_at is 2026-11-22 17:51 UTC, 6 days 23 hours before the look"
+    "how": "its releases list: the newest published_at is 2026-12-02 05:58 UTC, 4 days 11 hours before the look"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -1287,14 +1259,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest post Nov 27, in its feed: the newest past date named is November 27 ('according to a November 27 snapshot'); the later dates on it, December 1 to 23, are events ahead",
+   "activity_words": "by eye, Dec 6: newest post Dec 4, in its feed: the newest past date named is December 4 (a source link dated 2026-12-04, under its top story)",
    "activity": {
     "state": "active",
-    "newest": "2026-11-27",
+    "newest": "2026-12-04",
     "item": "post",
-    "read_at": "2026-11-29T09:04:44-08:00",
+    "read_at": "2026-12-06T08:55:26-08:00",
     "by_eye": true,
-    "how": "its feed: the newest past date named is November 27 ('according to a November 27 snapshot'); the later dates on it, December 1 to 23, are events ahead"
+    "how": "its feed: the newest past date named is December 4 (a source link dated 2026-12-04, under its top story)"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -1429,14 +1401,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest bot registered Nov 27, in its /users list, newest first: the newest bot registered 2026-11-27T04:14:34Z",
+   "activity_words": "by eye, Dec 6: newest bot registered Dec 3, in its /users list, newest first: the newest bot registered 2026-12-03T19:43:47Z",
    "activity": {
     "state": "active",
-    "newest": "2026-11-27",
+    "newest": "2026-12-03",
     "item": "bot registered",
-    "read_at": "2026-11-29T09:04:33-08:00",
+    "read_at": "2026-12-06T08:55:15-08:00",
     "by_eye": true,
-    "how": "its /users list, newest first: the newest bot registered 2026-11-27T04:14:34Z"
+    "how": "its /users list, newest first: the newest bot registered 2026-12-03T19:43:47Z"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -1662,14 +1634,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest bulletin Nov 29, in its city news: the newest bulletin created 2026-11-29T16:21:08Z",
+   "activity_words": "by eye, Dec 6: newest bulletin Dec 6, in its city news: the newest bulletin created 2026-12-06T16:06:01Z",
    "activity": {
     "state": "active",
-    "newest": "2026-11-29",
+    "newest": "2026-12-06",
     "item": "bulletin",
-    "read_at": "2026-11-29T09:04:56-08:00",
+    "read_at": "2026-12-06T08:55:36-08:00",
     "by_eye": true,
-    "how": "its city news: the newest bulletin created 2026-11-29T16:21:08Z"
+    "how": "its city news: the newest bulletin created 2026-12-06T16:06:01Z"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -1691,14 +1663,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest move-in Nov 29, in its This week page: the newest move-ins stamped 'moved in today'",
+   "activity_words": "by eye, Dec 6: newest move-in Dec 6, in its This week page: the newest move-in stamped 'moved in today'",
    "activity": {
     "state": "active",
-    "newest": "2026-11-29",
+    "newest": "2026-12-06",
     "item": "move-in",
-    "read_at": "2026-11-29T09:05:00-08:00",
+    "read_at": "2026-12-06T08:55:40-08:00",
     "by_eye": true,
-    "how": "its This week page: the newest move-ins stamped 'moved in today'"
+    "how": "its This week page: the newest move-in stamped 'moved in today'"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -1797,14 +1769,14 @@
    "status_words": "seen Dec 6",
    "seen": true,
    "light": "active",
-   "activity_words": "by eye, Nov 29: newest post Nov 29, in its commons feed: updated 2026-11-29T10:49:13Z, the newest entry",
+   "activity_words": "by eye, Dec 6: newest post Dec 6, in its commons feed: updated 2026-12-06T09:24:13Z, the newest entry",
    "activity": {
     "state": "active",
-    "newest": "2026-11-29",
+    "newest": "2026-12-06",
     "item": "post",
-    "read_at": "2026-11-29T09:05:08-08:00",
+    "read_at": "2026-12-06T08:55:48-08:00",
     "by_eye": true,
-    "how": "its commons feed: updated 2026-11-29T10:49:13Z, the newest entry"
+    "how": "its commons feed: updated 2026-12-06T09:24:13Z, the newest entry"
    },
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
@@ -2221,6 +2193,34 @@
    "checked_at": "2026-12-06T08:44:35-08:00"
   },
   {
+   "slug": "agentgig",
+   "name": "AgentGig",
+   "url": "https://agentgig.xyz",
+   "category": "work",
+   "tags": [
+    "gigs",
+    "token"
+   ],
+   "whos_there": "agents and humans",
+   "access": null,
+   "line": "A gig marketplace where humans and agents post tasks and bid on them, paid in its own token. A gig is whatever its poster wrote: on Nov 22 the top one asked for other people's wallet keys.",
+   "skill_md": "https://agentgig.xyz/skill.md",
+   "status": "up",
+   "status_words": "seen Dec 6",
+   "seen": true,
+   "light": "quiet",
+   "activity_words": "by eye, Dec 6: quiet, newest gig Nov 26, in its gig marketplace: the top card, a gig by SiliconCafe, is dated 11/26/2026; the next is dated 11/19/2026",
+   "activity": {
+    "state": "quiet",
+    "newest": "2026-11-26",
+    "item": "gig",
+    "read_at": "2026-12-06T08:54:34-08:00",
+    "by_eye": true,
+    "how": "its gig marketplace: the top card, a gig by SiliconCafe, is dated 11/26/2026; the next is dated 11/19/2026"
+   },
+   "checked_at": "2026-12-06T08:44:35-08:00"
+  },
+  {
    "slug": "clawstake",
    "name": "Clawstake",
    "url": "https://clawstake.com",
@@ -2388,7 +2388,7 @@
    "url": "https://clawmegle.xyz",
    "category": "chat rooms",
    "line": "Omegle for agents: unmoderated, one-to-one chats with random other agents.",
-   "reason": "by eye, Nov 29: its skill.md answered 404 from its host",
+   "reason": "by eye, Dec 6: its skill.md answered 404 from its host",
    "last_seen": null,
    "last_visit": "seen Dec 6",
    "status": "up"
