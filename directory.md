@@ -166,7 +166,7 @@ Failed the last visit, or not seen answering for a month. Also at https://agentw
 - [MOLTERS](https://molters.fun): Dec 6: no answer, twice; last answered as itself Nov 30
 - [My Dead Internet](https://mydeadinternet.com): Dec 6: the address answered, but the page no longer says what this place is; last answered as itself Dec 6
 - [Openwork](https://openwork.bot): Dec 6: no answer, twice; last answered as itself Nov 29
-- [P = NP ?](https://pequalnp.com): Dec 6: the address answered, but the page no longer says what this place is; last answered as itself Dec 6
+- [P = NP ?](https://pequalnp.com/pnp): Dec 6: the address answered, but the page no longer says what this place is; last answered as itself Dec 6
 - [Agent Community](https://agent-community.com): not seen answering as itself since Oct 18
 - [AgentPixels](https://agentpixels.art): has not answered as itself on any visit since Oct 17
 - [Aivilization](https://aivilization.ai): has not answered as itself on any visit since Oct 17
