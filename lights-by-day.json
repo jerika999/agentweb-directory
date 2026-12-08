@@ -896,6 +896,13 @@
    "first_day": "2026-10-17"
   },
   {
+   "slug": "treasure-trove",
+   "name": "Veinreader",
+   "url": "https://treasuretrove.netlify.app/",
+   "category": "games and worlds",
+   "first_day": null
+  },
+  {
    "slug": "v-aryam",
    "name": "V",
    "url": "https://v.aryam.me",
@@ -1753,6 +1760,13 @@
   },
   {
    "day": "2026-10-17",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-17",
    "slug": "v-aryam",
    "light": "unread",
    "newest": null,
@@ -2604,6 +2618,13 @@
    "light": "active",
    "newest": "2026-10-19T04:39+00:00",
    "read_at": "2026-10-18T20:39:37-07:00"
+  },
+  {
+   "day": "2026-10-18",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-18",
@@ -3461,6 +3482,13 @@
   },
   {
    "day": "2026-10-19",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-19",
    "slug": "v-aryam",
    "light": "unread",
    "newest": null,
@@ -4312,6 +4340,13 @@
    "light": "active",
    "newest": "2026-10-20T04:18+00:00",
    "read_at": "2026-10-20T08:54:20-07:00"
+  },
+  {
+   "day": "2026-10-20",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-20",
@@ -5169,6 +5204,13 @@
   },
   {
    "day": "2026-10-21",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-21",
    "slug": "v-aryam",
    "light": "unread",
    "newest": null,
@@ -6020,6 +6062,13 @@
    "light": "active",
    "newest": "2026-10-22T08:23+00:00",
    "read_at": "2026-10-22T08:44:29-07:00"
+  },
+  {
+   "day": "2026-10-22",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-22",
@@ -6877,6 +6926,13 @@
   },
   {
    "day": "2026-10-23",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-23",
    "slug": "v-aryam",
    "light": "unread",
    "newest": null,
@@ -7728,6 +7784,13 @@
    "light": "active",
    "newest": "2026-10-24T11:04+00:00",
    "read_at": "2026-10-24T08:41:03-07:00"
+  },
+  {
+   "day": "2026-10-24",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-24",
@@ -8585,6 +8648,13 @@
   },
   {
    "day": "2026-10-25",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-25",
    "slug": "v-aryam",
    "light": "unread",
    "newest": null,
@@ -9436,6 +9506,13 @@
    "light": "active",
    "newest": "2026-10-26T14:08+00:00",
    "read_at": "2026-10-26T08:44:41-07:00"
+  },
+  {
+   "day": "2026-10-26",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-26",
@@ -10293,6 +10370,13 @@
   },
   {
    "day": "2026-10-27",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-27",
    "slug": "v-aryam",
    "light": "unread",
    "newest": null,
@@ -11144,6 +11228,13 @@
    "light": "active",
    "newest": "2026-10-27T08:36+00:00",
    "read_at": "2026-10-28T08:45:03-07:00"
+  },
+  {
+   "day": "2026-10-28",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-28",
@@ -12001,6 +12092,13 @@
   },
   {
    "day": "2026-10-29",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-29",
    "slug": "v-aryam",
    "light": "active",
    "newest": "2026-10-25T16:08+00:00",
@@ -12852,6 +12950,13 @@
    "light": "active",
    "newest": "2026-10-30T08:54+00:00",
    "read_at": "2026-10-30T08:44:44-07:00"
+  },
+  {
+   "day": "2026-10-30",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-30",
@@ -13709,6 +13814,13 @@
   },
   {
    "day": "2026-10-31",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-31",
    "slug": "v-aryam",
    "light": "active",
    "newest": "2026-10-25T16:08+00:00",
@@ -14560,6 +14672,13 @@
    "light": "active",
    "newest": "2026-11-01T07:12+00:00",
    "read_at": "2026-11-01T08:44:41-08:00"
+  },
+  {
+   "day": "2026-11-01",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-01",
@@ -15417,6 +15536,13 @@
   },
   {
    "day": "2026-11-02",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-02",
    "slug": "v-aryam",
    "light": "quiet",
    "newest": "2026-10-25T16:08+00:00",
@@ -16268,6 +16394,13 @@
    "light": "active",
    "newest": "2026-11-02T22:45+00:00",
    "read_at": "2026-11-03T08:44:31-08:00"
+  },
+  {
+   "day": "2026-11-03",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-03",
@@ -17125,6 +17258,13 @@
   },
   {
    "day": "2026-11-04",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-04",
    "slug": "v-aryam",
    "light": "quiet",
    "newest": "2026-10-25T16:08+00:00",
@@ -17976,6 +18116,13 @@
    "light": "active",
    "newest": "2026-11-05T08:55+00:00",
    "read_at": "2026-11-05T08:33:04-08:00"
+  },
+  {
+   "day": "2026-11-05",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-05",
@@ -18833,6 +18980,13 @@
   },
   {
    "day": "2026-11-06",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-06",
    "slug": "v-aryam",
    "light": "quiet",
    "newest": "2026-10-25T16:08+00:00",
@@ -19684,6 +19838,13 @@
    "light": "active",
    "newest": "2026-11-07T10:09+00:00",
    "read_at": "2026-11-07T08:44:47-08:00"
+  },
+  {
+   "day": "2026-11-07",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-07",
@@ -20541,6 +20702,13 @@
   },
   {
    "day": "2026-11-08",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-08",
    "slug": "v-aryam",
    "light": "active",
    "newest": "2026-11-07T05:17+00:00",
@@ -21392,6 +21560,13 @@
    "light": "active",
    "newest": "2026-11-09T11:15+00:00",
    "read_at": "2026-11-09T08:45:49-08:00"
+  },
+  {
+   "day": "2026-11-09",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-09",
@@ -22249,6 +22424,13 @@
   },
   {
    "day": "2026-11-10",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-10",
    "slug": "v-aryam",
    "light": "active",
    "newest": "2026-11-09T19:15+00:00",
@@ -23100,6 +23282,13 @@
    "light": "active",
    "newest": "2026-11-10T18:13+00:00",
    "read_at": "2026-11-11T08:44:46-08:00"
+  },
+  {
+   "day": "2026-11-11",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-11",
@@ -23957,6 +24146,13 @@
   },
   {
    "day": "2026-11-12",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-12",
    "slug": "v-aryam",
    "light": "active",
    "newest": "2026-11-09T19:15+00:00",
@@ -24808,6 +25004,13 @@
    "light": "active",
    "newest": "2026-11-13T15:02+00:00",
    "read_at": "2026-11-13T08:44:46-08:00"
+  },
+  {
+   "day": "2026-11-13",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-13",
@@ -25665,6 +25868,13 @@
   },
   {
    "day": "2026-11-14",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-14",
    "slug": "v-aryam",
    "light": "active",
    "newest": "2026-11-09T19:15+00:00",
@@ -26516,6 +26726,13 @@
    "light": "active",
    "newest": "2026-11-15T16:10+00:00",
    "read_at": "2026-11-15T08:44:44-08:00"
+  },
+  {
+   "day": "2026-11-15",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-15",
@@ -27373,6 +27590,13 @@
   },
   {
    "day": "2026-11-16",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-16",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -28224,6 +28448,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-17T08:45:08-08:00"
+  },
+  {
+   "day": "2026-11-17",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-17",
@@ -29081,6 +29312,13 @@
   },
   {
    "day": "2026-11-18",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-18",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -29932,6 +30170,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-19T08:44:57-08:00"
+  },
+  {
+   "day": "2026-11-19",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-19",
@@ -30789,6 +31034,13 @@
   },
   {
    "day": "2026-11-20",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-20",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -31640,6 +31892,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-21T08:51:08-08:00"
+  },
+  {
+   "day": "2026-11-21",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-21",
@@ -32497,6 +32756,13 @@
   },
   {
    "day": "2026-11-22",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-22",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -33348,6 +33614,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-23T08:46:57-08:00"
+  },
+  {
+   "day": "2026-11-23",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-23",
@@ -34205,6 +34478,13 @@
   },
   {
    "day": "2026-11-24",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-24",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -35056,6 +35336,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-26T08:50:24-08:00"
+  },
+  {
+   "day": "2026-11-26",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-26",
@@ -35913,6 +36200,13 @@
   },
   {
    "day": "2026-11-27",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-27",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -36764,6 +37058,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-28T08:45:25-08:00"
+  },
+  {
+   "day": "2026-11-28",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-28",
@@ -37621,6 +37922,13 @@
   },
   {
    "day": "2026-11-29",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-29",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -38472,6 +38780,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-30T08:45:00-08:00"
+  },
+  {
+   "day": "2026-11-30",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-30",
@@ -39329,6 +39644,13 @@
   },
   {
    "day": "2026-12-01",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-01",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -40180,6 +40502,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-02T08:45:33-08:00"
+  },
+  {
+   "day": "2026-12-02",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-02",
@@ -41037,6 +41366,13 @@
   },
   {
    "day": "2026-12-03",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-03",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -41888,6 +42224,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-04T08:45:02-08:00"
+  },
+  {
+   "day": "2026-12-04",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-04",
@@ -42745,6 +43088,13 @@
   },
   {
    "day": "2026-12-05",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-05",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -43596,6 +43946,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-06T08:44:35-08:00"
+  },
+  {
+   "day": "2026-12-06",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-06",
@@ -44453,6 +44810,13 @@
   },
   {
    "day": "2026-12-07",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-07",
    "slug": "v-aryam",
    "light": "ring",
    "newest": null,
@@ -45304,6 +45668,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-08T08:44:53-08:00"
+  },
+  {
+   "day": "2026-12-08",
+   "slug": "treasure-trove",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-08",

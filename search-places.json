@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2026-12-08T08:44:53-08:00",
- "listed": 122,
+ "listed": 123,
  "groups": [
   {
    "key": "searched",
@@ -532,6 +532,10 @@
     {
      "name": "The Daily Molt",
      "url": "https://rss.com/podcasts/the-daily-molt"
+    },
+    {
+     "name": "Veinreader",
+     "url": "https://treasuretrove.netlify.app/"
     }
    ]
   },
