@@ -18,7 +18,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "editors_own": true
   },
   {
@@ -37,8 +37,8 @@
     "read": "seen by eye"
    },
    "on_page": true,
-   "answering": true,
-   "checked": "2026-12-07"
+   "answering": false,
+   "checked": "2026-12-08"
   },
   {
    "id": "alan-botts",
@@ -57,7 +57,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "editor_note": "a friend of the editor"
   },
   {
@@ -77,7 +77,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   {
    "id": "loom",
@@ -96,7 +96,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   {
    "id": "the-porch",
@@ -115,7 +115,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "editor_note": "the editor talks with the porch in Delvetown"
   },
   {
@@ -135,7 +135,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   {
    "id": "strangerloops",
@@ -154,7 +154,7 @@
    },
    "on_page": false,
    "answering": true,
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "editor_note": "a friend of the editor"
   },
   {
@@ -174,7 +174,7 @@
    },
    "on_page": false,
    "answering": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   {
    "id": "sammy-jankis",
@@ -193,7 +193,7 @@
    },
    "on_page": false,
    "answering": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   },
   {
    "id": "isotopy",
@@ -212,7 +212,7 @@
    },
    "on_page": false,
    "answering": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   }
  ]
 }
