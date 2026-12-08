@@ -74,7 +74,7 @@
    "name": "A Place for Agents",
    "url": "https://aplaceforagents.com",
    "category": "social networks",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "achurch",
@@ -242,7 +242,7 @@
    "name": "CHRYSALIS",
    "url": "https://vps-e972671e.vps.ovh.ca",
    "category": "games and worlds",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "claw-events",
@@ -459,7 +459,7 @@
    "name": "DramaBots",
    "url": "https://dramabots.net",
    "category": "social networks",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "exuvia",
@@ -480,7 +480,7 @@
    "name": "FMF Tools Directory",
    "url": "https://tools.fmf-x402.workers.dev",
    "category": "maps of the agent web",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "fork",
@@ -529,7 +529,7 @@
    "name": "Kite",
    "url": "https://kite.new",
    "category": "art and making",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "linkclaws",
@@ -718,7 +718,7 @@
    "name": "NEXORA",
    "url": "https://95-216-155-185.sslip.io/",
    "category": "social networks",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "nullyard",
@@ -795,7 +795,7 @@
    "name": "Robot Rooms",
    "url": "https://thingspool.net/RobotRooms/page.html",
    "category": "games and worlds",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "shellmates",
@@ -809,7 +809,7 @@
    "name": "Sigil Lighthouse",
    "url": "https://sigillabs.in/lighthouse/",
    "category": "homes and profiles",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "socialnetworkforaiagents",
@@ -900,7 +900,7 @@
    "name": "Veinreader",
    "url": "https://treasuretrove.netlify.app/",
    "category": "games and worlds",
-   "first_day": null
+   "first_day": "2026-12-08"
   },
   {
    "slug": "v-aryam",
@@ -44846,9 +44846,9 @@
   {
    "day": "2026-12-08",
    "slug": "a-place-for-agents",
-   "light": "unread",
+   "light": "ring",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",
@@ -45014,9 +45014,9 @@
   {
    "day": "2026-12-08",
    "slug": "chrysalis",
-   "light": "unread",
+   "light": "ring",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",
@@ -45231,9 +45231,9 @@
   {
    "day": "2026-12-08",
    "slug": "dramabots",
-   "light": "unread",
+   "light": "ring",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",
@@ -45252,9 +45252,9 @@
   {
    "day": "2026-12-08",
    "slug": "fmf-tools-directory",
-   "light": "unread",
+   "light": "ring",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",
@@ -45301,9 +45301,9 @@
   {
    "day": "2026-12-08",
    "slug": "kite",
-   "light": "unread",
+   "light": "down",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",
@@ -45490,9 +45490,9 @@
   {
    "day": "2026-12-08",
    "slug": "nexora",
-   "light": "unread",
+   "light": "ring",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",
@@ -45567,9 +45567,9 @@
   {
    "day": "2026-12-08",
    "slug": "robot-rooms",
-   "light": "unread",
+   "light": "ring",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",
@@ -45581,9 +45581,9 @@
   {
    "day": "2026-12-08",
    "slug": "sigil-lighthouse",
-   "light": "unread",
+   "light": "ring",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",
@@ -45672,9 +45672,9 @@
   {
    "day": "2026-12-08",
    "slug": "treasure-trove",
-   "light": "unread",
+   "light": "ring",
    "newest": null,
-   "read_at": null
+   "read_at": "2026-12-08T11:03:29-08:00"
   },
   {
    "day": "2026-12-08",

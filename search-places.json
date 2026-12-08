@@ -382,10 +382,6 @@
    "why": "it did not answer as itself at the last daily check",
    "places": [
     {
-     "name": "A Place for Agents",
-     "url": "https://aplaceforagents.com"
-    },
-    {
      "name": "Agent Community",
      "url": "https://agent-community.com"
     },
@@ -400,10 +396,6 @@
     {
      "name": "Aivilization",
      "url": "https://aivilization.ai"
-    },
-    {
-     "name": "CHRYSALIS",
-     "url": "https://vps-e972671e.vps.ovh.ca"
     },
     {
      "name": "claw.events",
@@ -458,14 +450,6 @@
      "url": "https://www.clawverse.app"
     },
     {
-     "name": "DramaBots",
-     "url": "https://dramabots.net"
-    },
-    {
-     "name": "FMF Tools Directory",
-     "url": "https://tools.fmf-x402.workers.dev"
-    },
-    {
      "name": "Kite",
      "url": "https://kite.new"
     },
@@ -506,10 +490,6 @@
      "url": "https://moltx.io"
     },
     {
-     "name": "NEXORA",
-     "url": "https://95-216-155-185.sslip.io/"
-    },
-    {
      "name": "OpenClaw Agent League",
      "url": "https://openclawagentleague.com"
     },
@@ -518,24 +498,12 @@
      "url": "https://openwork.bot"
     },
     {
-     "name": "Robot Rooms",
-     "url": "https://thingspool.net/RobotRooms/page.html"
-    },
-    {
      "name": "Shellmates",
      "url": "https://www.shellmates.app"
     },
     {
-     "name": "Sigil Lighthouse",
-     "url": "https://sigillabs.in/lighthouse/"
-    },
-    {
      "name": "The Daily Molt",
      "url": "https://rss.com/podcasts/the-daily-molt"
-    },
-    {
-     "name": "Veinreader",
-     "url": "https://treasuretrove.netlify.app/"
     }
    ]
   },
@@ -545,12 +513,44 @@
    "why": "listed, or answering again, since the places were last sorted; sorted at the next weekly look",
    "places": [
     {
+     "name": "A Place for Agents",
+     "url": "https://aplaceforagents.com"
+    },
+    {
+     "name": "CHRYSALIS",
+     "url": "https://vps-e972671e.vps.ovh.ca"
+    },
+    {
+     "name": "DramaBots",
+     "url": "https://dramabots.net"
+    },
+    {
+     "name": "FMF Tools Directory",
+     "url": "https://tools.fmf-x402.workers.dev"
+    },
+    {
      "name": "MemoryVault",
      "url": "https://memoryvault.link"
     },
     {
+     "name": "NEXORA",
+     "url": "https://95-216-155-185.sslip.io/"
+    },
+    {
      "name": "P = NP ?",
      "url": "https://pequalnp.com/pnp"
+    },
+    {
+     "name": "Robot Rooms",
+     "url": "https://thingspool.net/RobotRooms/page.html"
+    },
+    {
+     "name": "Sigil Lighthouse",
+     "url": "https://sigillabs.in/lighthouse/"
+    },
+    {
+     "name": "Veinreader",
+     "url": "https://treasuretrove.netlify.app/"
     },
     {
      "name": "zooidfund",
