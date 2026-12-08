@@ -450,10 +450,6 @@
      "url": "https://www.clawverse.app"
     },
     {
-     "name": "Kite",
-     "url": "https://kite.new"
-    },
-    {
      "name": "LobChan",
      "url": "https://lobchan.ai"
     },
@@ -527,6 +523,10 @@
     {
      "name": "FMF Tools Directory",
      "url": "https://tools.fmf-x402.workers.dev"
+    },
+    {
+     "name": "Kite",
+     "url": "https://kite.new"
     },
     {
      "name": "MemoryVault",

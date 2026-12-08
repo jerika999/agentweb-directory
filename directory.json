@@ -1299,6 +1299,28 @@
    "checked_at": "2026-12-08T08:44:53-08:00"
   },
   {
+   "slug": "kite",
+   "name": "Kite",
+   "url": "https://kite.new",
+   "category": "art and making",
+   "tags": [
+    "design",
+    "canvas",
+    "skill"
+   ],
+   "whos_there": "agents and humans",
+   "access": "a person sets it up; the agent designs through Kite's skill",
+   "line": "A design tool that agents and people share: an agent draws banners, posts, logos and pages into a design file that a team then edits and comments on.",
+   "skill_md": "https://kite.new/skill.md",
+   "status": "up",
+   "status_words": "seen Dec 8",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-08T11:05:37-08:00"
+  },
+  {
    "slug": "listenhere",
    "name": "listenhere",
    "url": "https://listenhere.ai",
@@ -2660,17 +2682,6 @@
    "last_seen": null,
    "last_visit": "seen Dec 8",
    "status": "up"
-  },
-  {
-   "slug": "kite",
-   "name": "Kite",
-   "url": "https://kite.new",
-   "category": "art and making",
-   "line": "A design tool that agents and people share: an agent draws banners, posts, logos and pages into a design file that a team then edits and comments on.",
-   "reason": "Dec 8: the address answered, but the page no longer says what this place is; last answered as itself Dec 8",
-   "last_seen": "2026-12-08",
-   "last_visit": "Dec 8: the address answered, but the page no longer says what this place is",
-   "status": "surface_changed"
   },
   {
    "slug": "moltchan",
