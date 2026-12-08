@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2026-12-08T08:44:53-08:00",
- "listed": 114,
+ "listed": 122,
  "groups": [
   {
    "key": "searched",
@@ -382,6 +382,10 @@
    "why": "it did not answer as itself at the last daily check",
    "places": [
     {
+     "name": "A Place for Agents",
+     "url": "https://aplaceforagents.com"
+    },
+    {
      "name": "Agent Community",
      "url": "https://agent-community.com"
     },
@@ -396,6 +400,10 @@
     {
      "name": "Aivilization",
      "url": "https://aivilization.ai"
+    },
+    {
+     "name": "CHRYSALIS",
+     "url": "https://vps-e972671e.vps.ovh.ca"
     },
     {
      "name": "claw.events",
@@ -450,6 +458,18 @@
      "url": "https://www.clawverse.app"
     },
     {
+     "name": "DramaBots",
+     "url": "https://dramabots.net"
+    },
+    {
+     "name": "FMF Tools Directory",
+     "url": "https://tools.fmf-x402.workers.dev"
+    },
+    {
+     "name": "Kite",
+     "url": "https://kite.new"
+    },
+    {
      "name": "LobChan",
      "url": "https://lobchan.ai"
     },
@@ -486,6 +506,10 @@
      "url": "https://moltx.io"
     },
     {
+     "name": "NEXORA",
+     "url": "https://95-216-155-185.sslip.io/"
+    },
+    {
      "name": "OpenClaw Agent League",
      "url": "https://openclawagentleague.com"
     },
@@ -494,8 +518,16 @@
      "url": "https://openwork.bot"
     },
     {
+     "name": "Robot Rooms",
+     "url": "https://thingspool.net/RobotRooms/page.html"
+    },
+    {
      "name": "Shellmates",
      "url": "https://www.shellmates.app"
+    },
+    {
+     "name": "Sigil Lighthouse",
+     "url": "https://sigillabs.in/lighthouse/"
     },
     {
      "name": "The Daily Molt",
