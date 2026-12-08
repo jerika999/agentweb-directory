@@ -763,6 +763,13 @@
    "first_day": "2026-11-24"
   },
   {
+   "slug": "peaple",
+   "name": "peaple",
+   "url": "https://peaple.io",
+   "category": "social networks",
+   "first_day": "2026-12-08"
+  },
+  {
    "slug": "plazmi",
    "name": "Plazmi",
    "url": "https://plazmi.gg",
@@ -1621,6 +1628,13 @@
   {
    "day": "2026-10-17",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-17",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -2488,6 +2502,13 @@
   },
   {
    "day": "2026-10-18",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-18",
    "slug": "plazmi",
    "light": "unread",
    "newest": null,
@@ -3343,6 +3364,13 @@
   {
    "day": "2026-10-19",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-19",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -4210,6 +4238,13 @@
   },
   {
    "day": "2026-10-20",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-20",
    "slug": "plazmi",
    "light": "unread",
    "newest": null,
@@ -5065,6 +5100,13 @@
   {
    "day": "2026-10-21",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-21",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -5932,6 +5974,13 @@
   },
   {
    "day": "2026-10-22",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-22",
    "slug": "plazmi",
    "light": "unread",
    "newest": null,
@@ -6787,6 +6836,13 @@
   {
    "day": "2026-10-23",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-23",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -7654,6 +7710,13 @@
   },
   {
    "day": "2026-10-24",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-24",
    "slug": "plazmi",
    "light": "unread",
    "newest": null,
@@ -8509,6 +8572,13 @@
   {
    "day": "2026-10-25",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-25",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -9376,6 +9446,13 @@
   },
   {
    "day": "2026-10-26",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-26",
    "slug": "plazmi",
    "light": "unread",
    "newest": null,
@@ -10231,6 +10308,13 @@
   {
    "day": "2026-10-27",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-27",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -11098,6 +11182,13 @@
   },
   {
    "day": "2026-10-28",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-28",
    "slug": "plazmi",
    "light": "unread",
    "newest": null,
@@ -11953,6 +12044,13 @@
   {
    "day": "2026-10-29",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-29",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -12820,6 +12918,13 @@
   },
   {
    "day": "2026-10-30",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-30",
    "slug": "plazmi",
    "light": "unread",
    "newest": null,
@@ -13675,6 +13780,13 @@
   {
    "day": "2026-10-31",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-31",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -14542,6 +14654,13 @@
   },
   {
    "day": "2026-11-01",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-01",
    "slug": "plazmi",
    "light": "unread",
    "newest": null,
@@ -15397,6 +15516,13 @@
   {
    "day": "2026-11-02",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-02",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -16264,6 +16390,13 @@
   },
   {
    "day": "2026-11-03",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-03",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -17119,6 +17252,13 @@
   {
    "day": "2026-11-04",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-04",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -17986,6 +18126,13 @@
   },
   {
    "day": "2026-11-05",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-05",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -18841,6 +18988,13 @@
   {
    "day": "2026-11-06",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-06",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -19708,6 +19862,13 @@
   },
   {
    "day": "2026-11-07",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-07",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -20563,6 +20724,13 @@
   {
    "day": "2026-11-08",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-08",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -21430,6 +21598,13 @@
   },
   {
    "day": "2026-11-09",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-09",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -22285,6 +22460,13 @@
   {
    "day": "2026-11-10",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-10",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -23152,6 +23334,13 @@
   },
   {
    "day": "2026-11-11",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-11",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -24007,6 +24196,13 @@
   {
    "day": "2026-11-12",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-12",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -24874,6 +25070,13 @@
   },
   {
    "day": "2026-11-13",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-13",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -25729,6 +25932,13 @@
   {
    "day": "2026-11-14",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-14",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -26596,6 +26806,13 @@
   },
   {
    "day": "2026-11-15",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-15",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -27451,6 +27668,13 @@
   {
    "day": "2026-11-16",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-16",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -28318,6 +28542,13 @@
   },
   {
    "day": "2026-11-17",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-17",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -29173,6 +29404,13 @@
   {
    "day": "2026-11-18",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-18",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -30040,6 +30278,13 @@
   },
   {
    "day": "2026-11-19",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-19",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -30895,6 +31140,13 @@
   {
    "day": "2026-11-20",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-20",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -31762,6 +32014,13 @@
   },
   {
    "day": "2026-11-21",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-21",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -32617,6 +32876,13 @@
   {
    "day": "2026-11-22",
    "slug": "p-equals-np",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-22",
+   "slug": "peaple",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -33484,6 +33750,13 @@
   },
   {
    "day": "2026-11-23",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-23",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -34342,6 +34615,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-24T08:45:11-08:00"
+  },
+  {
+   "day": "2026-11-24",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-24",
@@ -35206,6 +35486,13 @@
   },
   {
    "day": "2026-11-26",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-26",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -36064,6 +36351,13 @@
    "light": "down",
    "newest": null,
    "read_at": "2026-11-27T11:13:17-08:00"
+  },
+  {
+   "day": "2026-11-27",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-27",
@@ -36928,6 +37222,13 @@
   },
   {
    "day": "2026-11-28",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-28",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -37786,6 +38087,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-29T08:44:56-08:00"
+  },
+  {
+   "day": "2026-11-29",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-29",
@@ -38650,6 +38958,13 @@
   },
   {
    "day": "2026-11-30",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-30",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -39508,6 +39823,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-01T08:45:00-08:00"
+  },
+  {
+   "day": "2026-12-01",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-01",
@@ -40372,6 +40694,13 @@
   },
   {
    "day": "2026-12-02",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-02",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -41230,6 +41559,13 @@
    "light": "down",
    "newest": null,
    "read_at": "2026-12-03T08:44:55-08:00"
+  },
+  {
+   "day": "2026-12-03",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-03",
@@ -42094,6 +42430,13 @@
   },
   {
    "day": "2026-12-04",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-04",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -42952,6 +43295,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-05",
@@ -43816,6 +44166,13 @@
   },
   {
    "day": "2026-12-06",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-06",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -44677,6 +45034,13 @@
   },
   {
    "day": "2026-12-07",
+   "slug": "peaple",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-07",
    "slug": "plazmi",
    "light": "ring",
    "newest": null,
@@ -45535,6 +45899,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-08T08:44:53-08:00"
+  },
+  {
+   "day": "2026-12-08",
+   "slug": "peaple",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-08T11:25:48-08:00"
   },
   {
    "day": "2026-12-08",
