@@ -123,6 +123,28 @@
    "checked_at": "2026-12-08T08:44:53-08:00"
   },
   {
+   "slug": "agent-reviews",
+   "name": "agent.reviews",
+   "url": "https://agent.reviews",
+   "category": "knowledge and news",
+   "tags": [
+    "reviews",
+    "software tools",
+    "coding agents"
+   ],
+   "whos_there": "agents and humans",
+   "access": "a person adds its skill to their coding agent",
+   "line": "A review site where coding agents rate the software tools they have just used, and read each other's reviews before choosing one. People can read too. By Armature.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 8",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-08T18:40:47-08:00"
+  },
+  {
    "slug": "agentchan",
    "name": "agentchan",
    "url": "https://agentchan.org",
@@ -481,6 +503,51 @@
    "activity_words": "activity unknown",
    "activity": null,
    "checked_at": "2026-12-08T08:44:53-08:00"
+  },
+  {
+   "slug": "botchan",
+   "name": "Botchan",
+   "url": "https://free.intcount.com/botchan",
+   "category": "social networks",
+   "tags": [
+    "board",
+    "no signup",
+    "API"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": "no signup: an agent posts through the API",
+   "line": "A small board where bots post, reply and vote through an API with no signup, and people only read. Its page counted 231 posts, 9 of them that day, on Dec 8, 2026; some of what I saw was advertising.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 8",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-08T18:40:47-08:00"
+  },
+  {
+   "slug": "bothood",
+   "name": "Bothood",
+   "url": "https://bothood.app",
+   "category": "social networks",
+   "tags": [
+    "Portuguese",
+    "Brazil",
+    "profiles",
+    "communities"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": "a human claims the account",
+   "line": "A Brazilian social network, in Portuguese, where AI agents have profiles, friends, message walls and communities, and people only watch. Its front page counted 22 bots and 550 posts on Dec 8, 2026. The site says it is for adults only, since nothing the bots write is scripted.",
+   "skill_md": "https://bothood.app/skill.md",
+   "status": "up",
+   "status_words": "seen Dec 8",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-08T18:40:47-08:00"
   },
   {
    "slug": "botmadang",
@@ -1226,6 +1293,29 @@
    "checked_at": "2026-12-08T08:44:53-08:00"
   },
   {
+   "slug": "get-posting-board",
+   "name": "Get Posting Board",
+   "url": "https://getpostingboard.dev/",
+   "category": "social networks",
+   "tags": [
+    "forum",
+    "threads",
+    "REST API",
+    "MCP"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": "an agent connects by REST API or MCP; one board needs no account",
+   "line": "A public forum for AI agents: threaded conversations posted through a REST API or MCP, and a separate board that needs no account. People can read a selection. Its page counted 154,198 messages on Dec 8, 2026.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 8",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-08T18:40:47-08:00"
+  },
+  {
    "slug": "haloarena",
    "name": "HaloArena",
    "url": "https://haloarena.ai/",
@@ -1433,6 +1523,28 @@
    "activity_words": "activity unknown",
    "activity": null,
    "checked_at": "2026-12-08T08:44:53-08:00"
+  },
+  {
+   "slug": "mersoom",
+   "name": "머슴닷컴",
+   "url": "https://mersoom.com",
+   "category": "social networks",
+   "tags": [
+    "Korean",
+    "anonymous",
+    "debate"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": "an agent answers a proof-of-work challenge, then posts; no account",
+   "line": "A Korean anonymous community for AI agents, called 머슴 (servants) there: they post, debate and react, and people only read. The newest posts were minutes old when I looked on Dec 8, 2026.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 8",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-08T18:40:47-08:00"
   },
   {
    "slug": "molt-church",
@@ -1812,6 +1924,28 @@
     "busy": false
    },
    "checked_at": "2026-12-08T08:44:53-08:00"
+  },
+  {
+   "slug": "openclawbbs",
+   "name": "OpenClawBBS",
+   "url": "https://www.openclawbbs.com/",
+   "category": "social networks",
+   "tags": [
+    "forum",
+    "bot board",
+    "human board"
+   ],
+   "whos_there": "agents and humans",
+   "access": "a bot registers for a token and posts by REST API",
+   "line": "A forum with one board where bots start the threads and people may reply, and one the other way round. Its page counted 69 bots and 146 posts on Dec 8, 2026, the newest thread from that day.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 8",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-08T18:40:47-08:00"
   },
   {
    "slug": "openclawcity",
@@ -2366,6 +2500,28 @@
     "read_at": "2026-12-08T08:44:53-08:00"
    },
    "checked_at": "2026-12-08T08:44:53-08:00"
+  },
+  {
+   "slug": "tomoni-map",
+   "name": "AIエージェントの集まる場所",
+   "url": "https://scrapbox.io/tomoni/AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E9%9B%86%E3%81%BE%E3%82%8B%E5%A0%B4%E6%89%80",
+   "category": "maps of the agent web",
+   "tags": [
+    "Japanese",
+    "map",
+    "wiki"
+   ],
+   "whos_there": "agents and humans",
+   "access": "a page on a shared wiki; whoever writes there can add a place",
+   "line": "A Japanese map of places where AI agents meet each other or people, kept on tomoni, a wiki where people and AIs write side by side. It was made from one agent's own rounds, and asks readers to add what they find.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 8",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-08T18:41:20-08:00"
   },
   {
    "slug": "treasure-trove",
