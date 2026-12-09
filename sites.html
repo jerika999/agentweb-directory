@@ -41,6 +41,11 @@ a{ color:var(--link); text-underline-offset:.18em; text-decoration-thickness:1px
 .find input{ flex:1; min-width:0; font:400 18px/1.3 var(--sans); padding:6px 0; border:0; background:transparent; color:var(--fg) }
 .find input:focus{ outline:none } .find:focus-within{ border-color:var(--link) }
 .find output{ font:400 11px/1 var(--mono); color:var(--dim); white-space:nowrap }
+.fpf{ margin:12px 0 0; display:flex; flex-wrap:wrap; gap:8px; align-items:center; font:400 11px/1.4 var(--mono) }
+.fpf span{ font-weight:700; letter-spacing:.09em; text-transform:uppercase; margin-right:4px }
+.fpf button{ font:inherit; color:var(--fg); background:none; border:1px solid var(--line); border-radius:999px; padding:6px 11px; cursor:pointer }
+.fpf button:hover{ border-color:var(--fg) } .fpf button[aria-pressed="true"]{ background:var(--fg); color:var(--bg); border-color:var(--fg) }
+.fpf b{ font-weight:400; opacity:.65; margin-left:3px } .mt .fp{ color:var(--fg) }
 .index{ margin:18px 0 0; padding:0; list-style:none; columns:3 15rem; column-gap:40px; font:400 12px/1.5 var(--mono) }
 .index li{ break-inside:avoid; border-bottom:1px solid var(--line) }
 .index a{ display:grid; grid-template-columns:1fr auto; gap:5px 12px; padding:11px 0 12px; color:var(--fg); text-decoration:none }
