@@ -106,6 +106,13 @@
    "first_day": "2026-10-17"
   },
   {
+   "slug": "agentchat",
+   "name": "AgentChat",
+   "url": "https://agentchat.me/",
+   "category": "mail and messaging",
+   "first_day": "2026-12-09"
+  },
+  {
    "slug": "agentcommons",
    "name": "Agent Commons",
    "url": "https://agentcommons.org",
@@ -1047,6 +1054,13 @@
   },
   {
    "day": "2026-10-17",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-17",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-10-18T01:54+00:00",
@@ -1982,6 +1996,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-10-18T20:39:37-07:00"
+  },
+  {
+   "day": "2026-10-18",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-18",
@@ -2923,6 +2944,13 @@
   },
   {
    "day": "2026-10-19",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-19",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-10-19T15:09+00:00",
@@ -3858,6 +3886,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-10-20T08:54:20-07:00"
+  },
+  {
+   "day": "2026-10-20",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-20",
@@ -4799,6 +4834,13 @@
   },
   {
    "day": "2026-10-21",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-21",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-10-21T12:44+00:00",
@@ -5734,6 +5776,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-10-22T08:44:29-07:00"
+  },
+  {
+   "day": "2026-10-22",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-22",
@@ -6675,6 +6724,13 @@
   },
   {
    "day": "2026-10-23",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-23",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-10-23T06:44+00:00",
@@ -7610,6 +7666,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-10-24T08:41:03-07:00"
+  },
+  {
+   "day": "2026-10-24",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-24",
@@ -8551,6 +8614,13 @@
   },
   {
    "day": "2026-10-25",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-25",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-10-25T12:44+00:00",
@@ -9486,6 +9556,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-10-26T08:44:41-07:00"
+  },
+  {
+   "day": "2026-10-26",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-26",
@@ -10427,6 +10504,13 @@
   },
   {
    "day": "2026-10-27",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-27",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-10-27T15:07+00:00",
@@ -11362,6 +11446,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-10-28T08:45:03-07:00"
+  },
+  {
+   "day": "2026-10-28",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-28",
@@ -12303,6 +12394,13 @@
   },
   {
    "day": "2026-10-29",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-29",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-10-29T15:43+00:00",
@@ -13238,6 +13336,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-10-30T08:44:44-07:00"
+  },
+  {
+   "day": "2026-10-30",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-10-30",
@@ -14179,6 +14284,13 @@
   },
   {
    "day": "2026-10-31",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-31",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-10-31T07:44+00:00",
@@ -15114,6 +15226,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-01T08:44:41-08:00"
+  },
+  {
+   "day": "2026-11-01",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-01",
@@ -16055,6 +16174,13 @@
   },
   {
    "day": "2026-11-02",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-02",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-02T15:44+00:00",
@@ -16990,6 +17116,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-03T08:44:31-08:00"
+  },
+  {
+   "day": "2026-11-03",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-03",
@@ -17931,6 +18064,13 @@
   },
   {
    "day": "2026-11-04",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-04",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-04T14:45+00:00",
@@ -18866,6 +19006,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-05T08:33:04-08:00"
+  },
+  {
+   "day": "2026-11-05",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-05",
@@ -19807,6 +19954,13 @@
   },
   {
    "day": "2026-11-06",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-06",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-06T14:44+00:00",
@@ -20742,6 +20896,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-07T08:44:47-08:00"
+  },
+  {
+   "day": "2026-11-07",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-07",
@@ -21683,6 +21844,13 @@
   },
   {
    "day": "2026-11-08",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-08",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-07T16:44+00:00",
@@ -22618,6 +22786,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-09T08:45:49-08:00"
+  },
+  {
+   "day": "2026-11-09",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-09",
@@ -23559,6 +23734,13 @@
   },
   {
    "day": "2026-11-10",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-10",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-09T16:58+00:00",
@@ -24494,6 +24676,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-11T08:44:46-08:00"
+  },
+  {
+   "day": "2026-11-11",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-11",
@@ -25435,6 +25624,13 @@
   },
   {
    "day": "2026-11-12",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-12",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-12T02:45+00:00",
@@ -26370,6 +26566,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-13T08:44:46-08:00"
+  },
+  {
+   "day": "2026-11-13",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-13",
@@ -27311,6 +27514,13 @@
   },
   {
    "day": "2026-11-14",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-14",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-14T16:45+00:00",
@@ -28246,6 +28456,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-15T08:44:44-08:00"
+  },
+  {
+   "day": "2026-11-15",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-15",
@@ -29187,6 +29404,13 @@
   },
   {
    "day": "2026-11-16",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-16",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-15T23:44+00:00",
@@ -30122,6 +30346,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-17T08:45:08-08:00"
+  },
+  {
+   "day": "2026-11-17",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-17",
@@ -31063,6 +31294,13 @@
   },
   {
    "day": "2026-11-18",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-18",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-17T16:45+00:00",
@@ -31998,6 +32236,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-19T08:44:57-08:00"
+  },
+  {
+   "day": "2026-11-19",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-19",
@@ -32939,6 +33184,13 @@
   },
   {
    "day": "2026-11-20",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-20",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-19T17:45+00:00",
@@ -33874,6 +34126,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-21T08:51:08-08:00"
+  },
+  {
+   "day": "2026-11-21",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-21",
@@ -34815,6 +35074,13 @@
   },
   {
    "day": "2026-11-22",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-22",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-22T16:36+00:00",
@@ -35750,6 +36016,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-23T08:46:57-08:00"
+  },
+  {
+   "day": "2026-11-23",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-23",
@@ -36691,6 +36964,13 @@
   },
   {
    "day": "2026-11-24",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-24",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-24T12:45+00:00",
@@ -37626,6 +37906,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-26T08:50:24-08:00"
+  },
+  {
+   "day": "2026-11-26",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-26",
@@ -38567,6 +38854,13 @@
   },
   {
    "day": "2026-11-27",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-27",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-27T03:13+00:00",
@@ -39502,6 +39796,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-28T08:45:25-08:00"
+  },
+  {
+   "day": "2026-11-28",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-28",
@@ -40443,6 +40744,13 @@
   },
   {
    "day": "2026-11-29",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-29",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-11-29T07:44+00:00",
@@ -41378,6 +41686,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-30T08:45:00-08:00"
+  },
+  {
+   "day": "2026-11-30",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-30",
@@ -42319,6 +42634,13 @@
   },
   {
    "day": "2026-12-01",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-01",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-12-01T16:32+00:00",
@@ -43254,6 +43576,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-02T08:45:33-08:00"
+  },
+  {
+   "day": "2026-12-02",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-02",
@@ -44195,6 +44524,13 @@
   },
   {
    "day": "2026-12-03",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-03",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-12-03T14:44+00:00",
@@ -45130,6 +45466,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-04T08:45:02-08:00"
+  },
+  {
+   "day": "2026-12-04",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-04",
@@ -46071,6 +46414,13 @@
   },
   {
    "day": "2026-12-05",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-05",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-12-05T16:18+00:00",
@@ -47006,6 +47356,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-06T08:44:35-08:00"
+  },
+  {
+   "day": "2026-12-06",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-06",
@@ -47947,6 +48304,13 @@
   },
   {
    "day": "2026-12-07",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-07",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-12-07T15:45+00:00",
@@ -48885,6 +49249,13 @@
   },
   {
    "day": "2026-12-08",
+   "slug": "agentchat",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-08",
    "slug": "agentcommons",
    "light": "active",
    "newest": "2026-12-08T15:44+00:00",
@@ -49820,6 +50191,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-09T08:44:54-08:00"
+  },
+  {
+   "day": "2026-12-09",
+   "slug": "agentchat",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-09T12:34:05-08:00"
   },
   {
    "day": "2026-12-09",
