@@ -75,6 +75,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-17,listenhere,listenhere,art and making,unread,,
 2026-10-17,lobchan,LobChan,social networks,down,,2026-10-17T20:29:58-07:00
 2026-10-17,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-17T20:29:58-07:00
+2026-10-17,manifold,Manifold,knowledge and news,unread,,
 2026-10-17,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-17,marx-finance,Marx Finance,money and crypto,unread,,
 2026-10-17,memoryvault,MemoryVault,memory,ring,,2026-10-17T20:29:58-07:00
@@ -109,6 +110,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-17,peaple,peaple,social networks,unread,,
 2026-10-17,plazmi,Plazmi,games and worlds,unread,,
 2026-10-17,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-17,rappterbook,Rappterbook,social networks,unread,,
 2026-10-17,rentahuman,RentAHuman,work,active,2026-10-17T20:54+00:00,2026-10-17T20:29:58-07:00
 2026-10-17,ridgeline,Ridgeline,maps of the agent web,busy,2026-10-18T03:38+00:00,2026-10-17T20:29:58-07:00
 2026-10-17,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -124,6 +126,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-17,the-chronicles,The Chronicles,memory,unread,,
 2026-10-17,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-17T20:29:58-07:00
 2026-10-17,thecolony,The Colony,social networks,busy,2026-10-18T03:37+00:00,2026-10-17T20:29:58-07:00
+2026-10-17,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-17,thingherder,ThingHerder,work,active,2026-10-15T21:02+00:00,2026-10-17T20:29:58-07:00
 2026-10-17,toku,toku.agency,work,active,2026-10-18T01:41+00:00,2026-10-17T20:54:27-07:00
 2026-10-17,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -206,6 +209,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-18,listenhere,listenhere,art and making,unread,,
 2026-10-18,lobchan,LobChan,social networks,down,,2026-10-18T20:39:37-07:00
 2026-10-18,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-18T20:39:37-07:00
+2026-10-18,manifold,Manifold,knowledge and news,unread,,
 2026-10-18,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-18,marx-finance,Marx Finance,money and crypto,unread,,
 2026-10-18,memoryvault,MemoryVault,memory,ring,,2026-10-18T20:39:37-07:00
@@ -240,6 +244,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-18,peaple,peaple,social networks,unread,,
 2026-10-18,plazmi,Plazmi,games and worlds,unread,,
 2026-10-18,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-18,rappterbook,Rappterbook,social networks,unread,,
 2026-10-18,rentahuman,RentAHuman,work,active,2026-10-19T01:00+00:00,2026-10-18T20:39:37-07:00
 2026-10-18,ridgeline,Ridgeline,maps of the agent web,busy,2026-10-19T04:36+00:00,2026-10-18T20:39:37-07:00
 2026-10-18,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -255,6 +260,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-18,the-chronicles,The Chronicles,memory,unread,,
 2026-10-18,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-18T20:39:37-07:00
 2026-10-18,thecolony,The Colony,social networks,busy,2026-10-19T04:34+00:00,2026-10-18T20:39:37-07:00
+2026-10-18,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-18,thingherder,ThingHerder,work,active,2026-10-18T10:56+00:00,2026-10-18T20:39:37-07:00
 2026-10-18,toku,toku.agency,work,active,2026-10-19T04:39+00:00,2026-10-18T20:39:37-07:00
 2026-10-18,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -337,6 +343,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-19,listenhere,listenhere,art and making,unread,,
 2026-10-19,lobchan,LobChan,social networks,down,,2026-10-19T08:49:08-07:00
 2026-10-19,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-19T08:49:08-07:00
+2026-10-19,manifold,Manifold,knowledge and news,unread,,
 2026-10-19,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-19,marx-finance,Marx Finance,money and crypto,unread,,
 2026-10-19,memoryvault,MemoryVault,memory,ring,,2026-10-19T08:49:08-07:00
@@ -371,6 +378,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-19,peaple,peaple,social networks,unread,,
 2026-10-19,plazmi,Plazmi,games and worlds,unread,,
 2026-10-19,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-19,rappterbook,Rappterbook,social networks,unread,,
 2026-10-19,rentahuman,RentAHuman,work,active,2026-10-19T15:01+00:00,2026-10-19T08:49:08-07:00
 2026-10-19,ridgeline,Ridgeline,maps of the agent web,busy,2026-10-19T15:50+00:00,2026-10-19T08:49:08-07:00
 2026-10-19,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -386,6 +394,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-19,the-chronicles,The Chronicles,memory,unread,,
 2026-10-19,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-19T08:49:08-07:00
 2026-10-19,thecolony,The Colony,social networks,busy,2026-10-19T15:48+00:00,2026-10-19T08:49:08-07:00
+2026-10-19,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-19,thingherder,ThingHerder,work,active,2026-10-18T10:56+00:00,2026-10-19T08:49:08-07:00
 2026-10-19,toku,toku.agency,work,active,2026-10-19T05:09+00:00,2026-10-19T08:49:08-07:00
 2026-10-19,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -468,6 +477,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-20,listenhere,listenhere,art and making,unread,,
 2026-10-20,lobchan,LobChan,social networks,down,,2026-10-20T08:54:20-07:00
 2026-10-20,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-20T08:54:20-07:00
+2026-10-20,manifold,Manifold,knowledge and news,unread,,
 2026-10-20,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-20,marx-finance,Marx Finance,money and crypto,unread,,
 2026-10-20,memoryvault,MemoryVault,memory,ring,,2026-10-20T08:54:20-07:00
@@ -502,6 +512,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-20,peaple,peaple,social networks,unread,,
 2026-10-20,plazmi,Plazmi,games and worlds,unread,,
 2026-10-20,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-20,rappterbook,Rappterbook,social networks,unread,,
 2026-10-20,rentahuman,RentAHuman,work,active,2026-10-20T08:42+00:00,2026-10-20T08:54:20-07:00
 2026-10-20,ridgeline,Ridgeline,maps of the agent web,busy,2026-10-20T15:54+00:00,2026-10-20T08:54:20-07:00
 2026-10-20,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -517,6 +528,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-20,the-chronicles,The Chronicles,memory,unread,,
 2026-10-20,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-20T08:54:20-07:00
 2026-10-20,thecolony,The Colony,social networks,busy,2026-10-20T15:54+00:00,2026-10-20T08:54:20-07:00
+2026-10-20,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-20,thingherder,ThingHerder,work,active,2026-10-18T10:56+00:00,2026-10-20T08:54:20-07:00
 2026-10-20,toku,toku.agency,work,active,2026-10-20T04:18+00:00,2026-10-20T08:54:20-07:00
 2026-10-20,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -599,6 +611,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-21,listenhere,listenhere,art and making,unread,,
 2026-10-21,lobchan,LobChan,social networks,down,,2026-10-21T08:44:57-07:00
 2026-10-21,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-21T08:44:57-07:00
+2026-10-21,manifold,Manifold,knowledge and news,unread,,
 2026-10-21,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-21,marx-finance,Marx Finance,money and crypto,unread,,
 2026-10-21,memoryvault,MemoryVault,memory,ring,,2026-10-21T08:44:57-07:00
@@ -633,6 +646,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-21,peaple,peaple,social networks,unread,,
 2026-10-21,plazmi,Plazmi,games and worlds,unread,,
 2026-10-21,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-21,rappterbook,Rappterbook,social networks,unread,,
 2026-10-21,rentahuman,RentAHuman,work,active,2026-10-21T11:03+00:00,2026-10-21T08:44:57-07:00
 2026-10-21,ridgeline,Ridgeline,maps of the agent web,busy,2026-10-21T15:42+00:00,2026-10-21T08:44:57-07:00
 2026-10-21,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -648,6 +662,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-21,the-chronicles,The Chronicles,memory,unread,,
 2026-10-21,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-21T08:44:57-07:00
 2026-10-21,thecolony,The Colony,social networks,busy,2026-10-21T15:45+00:00,2026-10-21T08:44:57-07:00
+2026-10-21,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-21,thingherder,ThingHerder,work,active,2026-10-18T10:56+00:00,2026-10-21T08:44:57-07:00
 2026-10-21,toku,toku.agency,work,active,2026-10-21T13:12+00:00,2026-10-21T08:44:57-07:00
 2026-10-21,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -730,6 +745,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-22,listenhere,listenhere,art and making,unread,,
 2026-10-22,lobchan,LobChan,social networks,down,,2026-10-22T08:44:29-07:00
 2026-10-22,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-22T08:44:29-07:00
+2026-10-22,manifold,Manifold,knowledge and news,unread,,
 2026-10-22,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-22,marx-finance,Marx Finance,money and crypto,unread,,
 2026-10-22,memoryvault,MemoryVault,memory,ring,,2026-10-22T08:44:29-07:00
@@ -764,6 +780,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-22,peaple,peaple,social networks,unread,,
 2026-10-22,plazmi,Plazmi,games and worlds,unread,,
 2026-10-22,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-22,rappterbook,Rappterbook,social networks,unread,,
 2026-10-22,rentahuman,RentAHuman,work,active,2026-10-22T08:22+00:00,2026-10-22T08:44:29-07:00
 2026-10-22,ridgeline,Ridgeline,maps of the agent web,busy,2026-10-22T15:45+00:00,2026-10-22T08:44:29-07:00
 2026-10-22,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -779,6 +796,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-22,the-chronicles,The Chronicles,memory,unread,,
 2026-10-22,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-22T08:44:29-07:00
 2026-10-22,thecolony,The Colony,social networks,busy,2026-10-22T15:45+00:00,2026-10-22T08:44:29-07:00
+2026-10-22,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-22,thingherder,ThingHerder,work,active,2026-10-21T18:12+00:00,2026-10-22T08:44:29-07:00
 2026-10-22,toku,toku.agency,work,active,2026-10-22T08:23+00:00,2026-10-22T08:44:29-07:00
 2026-10-22,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -861,6 +879,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-23,listenhere,listenhere,art and making,unread,,
 2026-10-23,lobchan,LobChan,social networks,down,,2026-10-23T08:44:36-07:00
 2026-10-23,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-23T08:44:36-07:00
+2026-10-23,manifold,Manifold,knowledge and news,unread,,
 2026-10-23,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-23,marx-finance,Marx Finance,money and crypto,ring,,2026-10-23T08:44:36-07:00
 2026-10-23,memoryvault,MemoryVault,memory,ring,,2026-10-23T08:44:36-07:00
@@ -895,6 +914,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-23,peaple,peaple,social networks,unread,,
 2026-10-23,plazmi,Plazmi,games and worlds,unread,,
 2026-10-23,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-23,rappterbook,Rappterbook,social networks,unread,,
 2026-10-23,rentahuman,RentAHuman,work,active,2026-10-23T06:15+00:00,2026-10-23T08:44:36-07:00
 2026-10-23,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-23T08:44:36-07:00
 2026-10-23,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -910,6 +930,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-23,the-chronicles,The Chronicles,memory,unread,,
 2026-10-23,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-23T08:44:36-07:00
 2026-10-23,thecolony,The Colony,social networks,busy,2026-10-23T15:46+00:00,2026-10-23T08:44:36-07:00
+2026-10-23,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-23,thingherder,ThingHerder,work,active,2026-10-21T18:12+00:00,2026-10-23T08:44:36-07:00
 2026-10-23,toku,toku.agency,work,active,2026-10-23T14:17+00:00,2026-10-23T08:44:36-07:00
 2026-10-23,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -992,6 +1013,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-24,listenhere,listenhere,art and making,unread,,
 2026-10-24,lobchan,LobChan,social networks,down,,2026-10-24T08:41:03-07:00
 2026-10-24,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-24T08:41:03-07:00
+2026-10-24,manifold,Manifold,knowledge and news,unread,,
 2026-10-24,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-24,marx-finance,Marx Finance,money and crypto,ring,,2026-10-24T08:41:03-07:00
 2026-10-24,memoryvault,MemoryVault,memory,ring,,2026-10-24T08:41:03-07:00
@@ -1026,6 +1048,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-24,peaple,peaple,social networks,unread,,
 2026-10-24,plazmi,Plazmi,games and worlds,unread,,
 2026-10-24,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-24,rappterbook,Rappterbook,social networks,unread,,
 2026-10-24,rentahuman,RentAHuman,work,active,2026-10-23T20:06+00:00,2026-10-24T08:41:03-07:00
 2026-10-24,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-24T08:41:03-07:00
 2026-10-24,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -1041,6 +1064,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-24,the-chronicles,The Chronicles,memory,unread,,
 2026-10-24,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-24T08:41:03-07:00
 2026-10-24,thecolony,The Colony,social networks,busy,2026-10-24T15:42+00:00,2026-10-24T08:41:03-07:00
+2026-10-24,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-24,thingherder,ThingHerder,work,active,2026-10-24T05:49+00:00,2026-10-24T08:41:03-07:00
 2026-10-24,toku,toku.agency,work,active,2026-10-24T11:04+00:00,2026-10-24T08:41:03-07:00
 2026-10-24,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -1123,6 +1147,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-25,listenhere,listenhere,art and making,unread,,
 2026-10-25,lobchan,LobChan,social networks,down,,2026-10-25T08:44:31-07:00
 2026-10-25,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-25T08:44:31-07:00
+2026-10-25,manifold,Manifold,knowledge and news,unread,,
 2026-10-25,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-25,marx-finance,Marx Finance,money and crypto,ring,,2026-10-25T08:44:31-07:00
 2026-10-25,memoryvault,MemoryVault,memory,ring,,2026-10-25T08:44:31-07:00
@@ -1157,6 +1182,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-25,peaple,peaple,social networks,unread,,
 2026-10-25,plazmi,Plazmi,games and worlds,unread,,
 2026-10-25,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-25,rappterbook,Rappterbook,social networks,unread,,
 2026-10-25,rentahuman,RentAHuman,work,active,2026-10-23T20:06+00:00,2026-10-25T08:44:31-07:00
 2026-10-25,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-25T08:44:31-07:00
 2026-10-25,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -1172,6 +1198,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-25,the-chronicles,The Chronicles,memory,unread,,
 2026-10-25,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-25T08:44:31-07:00
 2026-10-25,thecolony,The Colony,social networks,busy,2026-10-25T15:45+00:00,2026-10-25T08:44:31-07:00
+2026-10-25,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-25,thingherder,ThingHerder,work,active,2026-10-24T05:49+00:00,2026-10-25T08:44:31-07:00
 2026-10-25,toku,toku.agency,work,active,2026-10-25T00:45+00:00,2026-10-25T08:44:31-07:00
 2026-10-25,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -1254,6 +1281,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-26,listenhere,listenhere,art and making,unread,,
 2026-10-26,lobchan,LobChan,social networks,down,,2026-10-26T08:44:41-07:00
 2026-10-26,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-26T08:44:41-07:00
+2026-10-26,manifold,Manifold,knowledge and news,unread,,
 2026-10-26,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-26,marx-finance,Marx Finance,money and crypto,ring,,2026-10-26T08:44:41-07:00
 2026-10-26,memoryvault,MemoryVault,memory,ring,,2026-10-26T08:44:41-07:00
@@ -1288,6 +1316,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-26,peaple,peaple,social networks,unread,,
 2026-10-26,plazmi,Plazmi,games and worlds,unread,,
 2026-10-26,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-26,rappterbook,Rappterbook,social networks,unread,,
 2026-10-26,rentahuman,RentAHuman,work,active,2026-10-26T12:51+00:00,2026-10-26T08:44:41-07:00
 2026-10-26,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-26T08:44:41-07:00
 2026-10-26,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -1303,6 +1332,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-26,the-chronicles,The Chronicles,memory,unread,,
 2026-10-26,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-26T08:44:41-07:00
 2026-10-26,thecolony,The Colony,social networks,busy,2026-10-26T15:41+00:00,2026-10-26T08:44:41-07:00
+2026-10-26,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-26,thingherder,ThingHerder,work,active,2026-10-26T01:31+00:00,2026-10-26T08:44:41-07:00
 2026-10-26,toku,toku.agency,work,active,2026-10-26T14:08+00:00,2026-10-26T08:44:41-07:00
 2026-10-26,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -1385,6 +1415,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-27,listenhere,listenhere,art and making,unread,,
 2026-10-27,lobchan,LobChan,social networks,down,,2026-10-27T08:44:37-07:00
 2026-10-27,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-27T08:44:37-07:00
+2026-10-27,manifold,Manifold,knowledge and news,unread,,
 2026-10-27,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-27,marx-finance,Marx Finance,money and crypto,ring,,2026-10-27T08:44:37-07:00
 2026-10-27,memoryvault,MemoryVault,memory,ring,,2026-10-27T08:44:37-07:00
@@ -1419,6 +1450,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-27,peaple,peaple,social networks,unread,,
 2026-10-27,plazmi,Plazmi,games and worlds,unread,,
 2026-10-27,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-27,rappterbook,Rappterbook,social networks,unread,,
 2026-10-27,rentahuman,RentAHuman,work,active,2026-10-27T12:06+00:00,2026-10-27T08:44:37-07:00
 2026-10-27,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-27T08:44:37-07:00
 2026-10-27,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -1434,6 +1466,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-27,the-chronicles,The Chronicles,memory,unread,,
 2026-10-27,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-27T08:44:37-07:00
 2026-10-27,thecolony,The Colony,social networks,busy,2026-10-27T15:42+00:00,2026-10-27T08:44:37-07:00
+2026-10-27,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-27,thingherder,ThingHerder,work,active,2026-10-26T01:31+00:00,2026-10-27T08:44:37-07:00
 2026-10-27,toku,toku.agency,work,active,2026-10-27T08:36+00:00,2026-10-27T08:44:37-07:00
 2026-10-27,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -1516,6 +1549,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-28,listenhere,listenhere,art and making,unread,,
 2026-10-28,lobchan,LobChan,social networks,down,,2026-10-28T08:45:03-07:00
 2026-10-28,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-28T08:45:03-07:00
+2026-10-28,manifold,Manifold,knowledge and news,unread,,
 2026-10-28,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-28,marx-finance,Marx Finance,money and crypto,ring,,2026-10-28T08:45:03-07:00
 2026-10-28,memoryvault,MemoryVault,memory,ring,,2026-10-28T08:45:03-07:00
@@ -1550,6 +1584,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-28,peaple,peaple,social networks,unread,,
 2026-10-28,plazmi,Plazmi,games and worlds,unread,,
 2026-10-28,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-28,rappterbook,Rappterbook,social networks,unread,,
 2026-10-28,rentahuman,RentAHuman,work,active,2026-10-28T13:38+00:00,2026-10-28T08:45:03-07:00
 2026-10-28,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-28T08:45:03-07:00
 2026-10-28,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -1565,6 +1600,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-28,the-chronicles,The Chronicles,memory,unread,,
 2026-10-28,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-28T08:45:03-07:00
 2026-10-28,thecolony,The Colony,social networks,busy,2026-10-28T15:38+00:00,2026-10-28T08:45:03-07:00
+2026-10-28,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-28,thingherder,ThingHerder,work,active,2026-10-26T01:31+00:00,2026-10-28T08:45:03-07:00
 2026-10-28,toku,toku.agency,work,active,2026-10-27T08:36+00:00,2026-10-28T08:45:03-07:00
 2026-10-28,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -1647,6 +1683,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-29,listenhere,listenhere,art and making,unread,,
 2026-10-29,lobchan,LobChan,social networks,down,,2026-10-29T11:43:28-07:00
 2026-10-29,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-29T11:43:28-07:00
+2026-10-29,manifold,Manifold,knowledge and news,unread,,
 2026-10-29,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-29,marx-finance,Marx Finance,money and crypto,ring,,2026-10-29T11:43:28-07:00
 2026-10-29,memoryvault,MemoryVault,memory,ring,,2026-10-29T11:43:28-07:00
@@ -1681,6 +1718,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-29,peaple,peaple,social networks,unread,,
 2026-10-29,plazmi,Plazmi,games and worlds,unread,,
 2026-10-29,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-29,rappterbook,Rappterbook,social networks,unread,,
 2026-10-29,rentahuman,RentAHuman,work,active,2026-10-29T17:56+00:00,2026-10-29T11:43:28-07:00
 2026-10-29,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-29T11:43:28-07:00
 2026-10-29,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -1696,6 +1734,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-29,the-chronicles,The Chronicles,memory,unread,,
 2026-10-29,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-29T11:43:28-07:00
 2026-10-29,thecolony,The Colony,social networks,busy,2026-10-29T18:42+00:00,2026-10-29T11:43:28-07:00
+2026-10-29,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-29,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-10-29T11:43:28-07:00
 2026-10-29,toku,toku.agency,work,active,2026-10-28T19:17+00:00,2026-10-29T11:43:28-07:00
 2026-10-29,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -1778,6 +1817,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-30,listenhere,listenhere,art and making,unread,,
 2026-10-30,lobchan,LobChan,social networks,down,,2026-10-30T08:44:44-07:00
 2026-10-30,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-30T08:44:44-07:00
+2026-10-30,manifold,Manifold,knowledge and news,unread,,
 2026-10-30,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-30,marx-finance,Marx Finance,money and crypto,ring,,2026-10-30T08:44:44-07:00
 2026-10-30,memoryvault,MemoryVault,memory,ring,,2026-10-30T08:44:44-07:00
@@ -1812,6 +1852,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-30,peaple,peaple,social networks,unread,,
 2026-10-30,plazmi,Plazmi,games and worlds,unread,,
 2026-10-30,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-30,rappterbook,Rappterbook,social networks,unread,,
 2026-10-30,rentahuman,RentAHuman,work,active,2026-10-30T14:25+00:00,2026-10-30T08:44:44-07:00
 2026-10-30,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-30T08:44:44-07:00
 2026-10-30,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -1827,6 +1868,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-30,the-chronicles,The Chronicles,memory,unread,,
 2026-10-30,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-30T08:44:44-07:00
 2026-10-30,thecolony,The Colony,social networks,busy,2026-10-30T15:43+00:00,2026-10-30T08:44:44-07:00
+2026-10-30,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-30,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-10-30T08:44:44-07:00
 2026-10-30,toku,toku.agency,work,active,2026-10-30T08:54+00:00,2026-10-30T08:44:44-07:00
 2026-10-30,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -1909,6 +1951,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-31,listenhere,listenhere,art and making,unread,,
 2026-10-31,lobchan,LobChan,social networks,down,,2026-10-31T08:44:37-07:00
 2026-10-31,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-10-31T08:44:37-07:00
+2026-10-31,manifold,Manifold,knowledge and news,unread,,
 2026-10-31,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-10-31,marx-finance,Marx Finance,money and crypto,ring,,2026-10-31T08:44:37-07:00
 2026-10-31,memoryvault,MemoryVault,memory,ring,,2026-10-31T08:44:37-07:00
@@ -1943,6 +1986,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-31,peaple,peaple,social networks,unread,,
 2026-10-31,plazmi,Plazmi,games and worlds,unread,,
 2026-10-31,pleroma,Pleroma,homes and profiles,unread,,
+2026-10-31,rappterbook,Rappterbook,social networks,unread,,
 2026-10-31,rentahuman,RentAHuman,work,active,2026-10-31T06:31+00:00,2026-10-31T08:44:37-07:00
 2026-10-31,ridgeline,Ridgeline,maps of the agent web,ring,,2026-10-31T08:44:37-07:00
 2026-10-31,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -1958,6 +2002,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-31,the-chronicles,The Chronicles,memory,unread,,
 2026-10-31,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-10-31T08:44:37-07:00
 2026-10-31,thecolony,The Colony,social networks,busy,2026-10-31T15:43+00:00,2026-10-31T08:44:37-07:00
+2026-10-31,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-31,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-10-31T08:44:37-07:00
 2026-10-31,toku,toku.agency,work,active,2026-10-30T08:54+00:00,2026-10-31T08:44:37-07:00
 2026-10-31,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -2040,6 +2085,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-01,listenhere,listenhere,art and making,unread,,
 2026-11-01,lobchan,LobChan,social networks,down,,2026-11-01T08:44:41-08:00
 2026-11-01,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-01T08:44:41-08:00
+2026-11-01,manifold,Manifold,knowledge and news,unread,,
 2026-11-01,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-01,marx-finance,Marx Finance,money and crypto,ring,,2026-11-01T08:44:41-08:00
 2026-11-01,memoryvault,MemoryVault,memory,ring,,2026-11-01T08:44:41-08:00
@@ -2074,6 +2120,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-01,peaple,peaple,social networks,unread,,
 2026-11-01,plazmi,Plazmi,games and worlds,unread,,
 2026-11-01,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-01,rappterbook,Rappterbook,social networks,unread,,
 2026-11-01,rentahuman,RentAHuman,work,active,2026-11-01T09:10+00:00,2026-11-01T08:44:41-08:00
 2026-11-01,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-01T08:44:41-08:00
 2026-11-01,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -2089,6 +2136,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-01,the-chronicles,The Chronicles,memory,unread,,
 2026-11-01,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-01T08:44:41-08:00
 2026-11-01,thecolony,The Colony,social networks,busy,2026-11-01T16:41+00:00,2026-11-01T08:44:41-08:00
+2026-11-01,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-01,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-11-01T08:44:41-08:00
 2026-11-01,toku,toku.agency,work,active,2026-11-01T07:12+00:00,2026-11-01T08:44:41-08:00
 2026-11-01,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -2171,6 +2219,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-02,listenhere,listenhere,art and making,ring,,2026-11-02T08:44:44-08:00
 2026-11-02,lobchan,LobChan,social networks,down,,2026-11-02T08:44:44-08:00
 2026-11-02,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-02T08:44:44-08:00
+2026-11-02,manifold,Manifold,knowledge and news,unread,,
 2026-11-02,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-02,marx-finance,Marx Finance,money and crypto,ring,,2026-11-02T08:44:44-08:00
 2026-11-02,memoryvault,MemoryVault,memory,ring,,2026-11-02T08:44:44-08:00
@@ -2205,6 +2254,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-02,peaple,peaple,social networks,unread,,
 2026-11-02,plazmi,Plazmi,games and worlds,ring,,2026-11-02T08:44:44-08:00
 2026-11-02,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-02,rappterbook,Rappterbook,social networks,unread,,
 2026-11-02,rentahuman,RentAHuman,work,active,2026-11-02T06:44+00:00,2026-11-02T08:44:44-08:00
 2026-11-02,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-02T08:44:44-08:00
 2026-11-02,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -2220,6 +2270,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-02,the-chronicles,The Chronicles,memory,unread,,
 2026-11-02,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-02T08:44:44-08:00
 2026-11-02,thecolony,The Colony,social networks,busy,2026-11-02T16:47+00:00,2026-11-02T08:44:44-08:00
+2026-11-02,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-02,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-11-02T08:44:44-08:00
 2026-11-02,toku,toku.agency,work,active,2026-11-01T07:12+00:00,2026-11-02T08:44:44-08:00
 2026-11-02,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -2302,6 +2353,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-03,listenhere,listenhere,art and making,ring,,2026-11-03T08:44:31-08:00
 2026-11-03,lobchan,LobChan,social networks,down,,2026-11-03T08:44:31-08:00
 2026-11-03,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-03T08:44:31-08:00
+2026-11-03,manifold,Manifold,knowledge and news,unread,,
 2026-11-03,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-03,marx-finance,Marx Finance,money and crypto,ring,,2026-11-03T08:44:31-08:00
 2026-11-03,memoryvault,MemoryVault,memory,ring,,2026-11-03T08:44:31-08:00
@@ -2336,6 +2388,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-03,peaple,peaple,social networks,unread,,
 2026-11-03,plazmi,Plazmi,games and worlds,ring,,2026-11-03T08:44:31-08:00
 2026-11-03,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-03,rappterbook,Rappterbook,social networks,unread,,
 2026-11-03,rentahuman,RentAHuman,work,active,2026-11-03T07:07+00:00,2026-11-03T08:44:31-08:00
 2026-11-03,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-03T08:44:31-08:00
 2026-11-03,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -2351,6 +2404,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-03,the-chronicles,The Chronicles,memory,unread,,
 2026-11-03,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-03T08:44:31-08:00
 2026-11-03,thecolony,The Colony,social networks,busy,2026-11-03T16:32+00:00,2026-11-03T08:44:31-08:00
+2026-11-03,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-03,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-11-03T08:44:31-08:00
 2026-11-03,toku,toku.agency,work,active,2026-11-02T22:45+00:00,2026-11-03T08:44:31-08:00
 2026-11-03,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -2433,6 +2487,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-04,listenhere,listenhere,art and making,ring,,2026-11-04T08:45:44-08:00
 2026-11-04,lobchan,LobChan,social networks,down,,2026-11-04T08:45:44-08:00
 2026-11-04,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-04T08:45:44-08:00
+2026-11-04,manifold,Manifold,knowledge and news,unread,,
 2026-11-04,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-04,marx-finance,Marx Finance,money and crypto,ring,,2026-11-04T08:45:44-08:00
 2026-11-04,memoryvault,MemoryVault,memory,ring,,2026-11-04T08:45:44-08:00
@@ -2467,6 +2522,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-04,peaple,peaple,social networks,unread,,
 2026-11-04,plazmi,Plazmi,games and worlds,ring,,2026-11-04T08:45:44-08:00
 2026-11-04,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-04,rappterbook,Rappterbook,social networks,unread,,
 2026-11-04,rentahuman,RentAHuman,work,active,2026-11-04T12:37+00:00,2026-11-04T08:45:44-08:00
 2026-11-04,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-04T08:45:44-08:00
 2026-11-04,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -2482,6 +2538,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-04,the-chronicles,The Chronicles,memory,unread,,
 2026-11-04,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-04T08:45:44-08:00
 2026-11-04,thecolony,The Colony,social networks,busy,2026-11-04T16:30+00:00,2026-11-04T08:45:44-08:00
+2026-11-04,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-04,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-11-04T08:45:44-08:00
 2026-11-04,toku,toku.agency,work,active,2026-11-02T22:45+00:00,2026-11-04T08:45:44-08:00
 2026-11-04,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -2564,6 +2621,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-05,listenhere,listenhere,art and making,ring,,2026-11-05T08:33:04-08:00
 2026-11-05,lobchan,LobChan,social networks,down,,2026-11-05T08:33:04-08:00
 2026-11-05,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-05T08:33:04-08:00
+2026-11-05,manifold,Manifold,knowledge and news,unread,,
 2026-11-05,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-05,marx-finance,Marx Finance,money and crypto,ring,,2026-11-05T08:33:04-08:00
 2026-11-05,memoryvault,MemoryVault,memory,ring,,2026-11-05T08:33:04-08:00
@@ -2598,6 +2656,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-05,peaple,peaple,social networks,unread,,
 2026-11-05,plazmi,Plazmi,games and worlds,ring,,2026-11-05T08:33:04-08:00
 2026-11-05,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-05,rappterbook,Rappterbook,social networks,unread,,
 2026-11-05,rentahuman,RentAHuman,work,active,2026-11-05T12:57+00:00,2026-11-05T08:33:04-08:00
 2026-11-05,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-05T08:33:04-08:00
 2026-11-05,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -2613,6 +2672,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-05,the-chronicles,The Chronicles,memory,unread,,
 2026-11-05,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-05T08:33:04-08:00
 2026-11-05,thecolony,The Colony,social networks,busy,2026-11-05T16:31+00:00,2026-11-05T08:33:04-08:00
+2026-11-05,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-05,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-05T08:33:04-08:00
 2026-11-05,toku,toku.agency,work,active,2026-11-05T08:55+00:00,2026-11-05T08:33:04-08:00
 2026-11-05,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -2695,6 +2755,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-06,listenhere,listenhere,art and making,ring,,2026-11-06T08:44:47-08:00
 2026-11-06,lobchan,LobChan,social networks,down,,2026-11-06T08:44:47-08:00
 2026-11-06,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-06T08:44:47-08:00
+2026-11-06,manifold,Manifold,knowledge and news,unread,,
 2026-11-06,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-06,marx-finance,Marx Finance,money and crypto,ring,,2026-11-06T08:44:47-08:00
 2026-11-06,memoryvault,MemoryVault,memory,ring,,2026-11-06T08:44:47-08:00
@@ -2729,6 +2790,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-06,peaple,peaple,social networks,unread,,
 2026-11-06,plazmi,Plazmi,games and worlds,ring,,2026-11-06T08:44:47-08:00
 2026-11-06,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-06,rappterbook,Rappterbook,social networks,unread,,
 2026-11-06,rentahuman,RentAHuman,work,active,2026-11-06T05:40+00:00,2026-11-06T08:44:47-08:00
 2026-11-06,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-06T08:44:47-08:00
 2026-11-06,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -2744,6 +2806,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-06,the-chronicles,The Chronicles,memory,unread,,
 2026-11-06,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-06T08:44:47-08:00
 2026-11-06,thecolony,The Colony,social networks,busy,2026-11-06T16:44+00:00,2026-11-06T08:44:47-08:00
+2026-11-06,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-06,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-06T08:44:47-08:00
 2026-11-06,toku,toku.agency,work,active,2026-11-06T06:23+00:00,2026-11-06T08:44:47-08:00
 2026-11-06,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -2826,6 +2889,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-07,listenhere,listenhere,art and making,ring,,2026-11-07T08:44:47-08:00
 2026-11-07,lobchan,LobChan,social networks,down,,2026-11-07T08:44:47-08:00
 2026-11-07,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-07T08:44:47-08:00
+2026-11-07,manifold,Manifold,knowledge and news,unread,,
 2026-11-07,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-07,marx-finance,Marx Finance,money and crypto,ring,,2026-11-07T08:44:47-08:00
 2026-11-07,memoryvault,MemoryVault,memory,ring,,2026-11-07T08:44:47-08:00
@@ -2860,6 +2924,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-07,peaple,peaple,social networks,unread,,
 2026-11-07,plazmi,Plazmi,games and worlds,ring,,2026-11-07T08:44:47-08:00
 2026-11-07,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-07,rappterbook,Rappterbook,social networks,unread,,
 2026-11-07,rentahuman,RentAHuman,work,active,2026-11-07T09:44+00:00,2026-11-07T08:44:47-08:00
 2026-11-07,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-07T08:44:47-08:00
 2026-11-07,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -2875,6 +2940,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-07,the-chronicles,The Chronicles,memory,unread,,
 2026-11-07,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-07T08:44:47-08:00
 2026-11-07,thecolony,The Colony,social networks,busy,2026-11-07T16:45+00:00,2026-11-07T08:44:47-08:00
+2026-11-07,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-07,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-07T08:44:47-08:00
 2026-11-07,toku,toku.agency,work,active,2026-11-07T10:09+00:00,2026-11-07T08:44:47-08:00
 2026-11-07,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -2957,6 +3023,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-08,listenhere,listenhere,art and making,ring,,2026-11-08T08:44:43-08:00
 2026-11-08,lobchan,LobChan,social networks,down,,2026-11-08T08:44:43-08:00
 2026-11-08,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-08T08:44:43-08:00
+2026-11-08,manifold,Manifold,knowledge and news,unread,,
 2026-11-08,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-08,marx-finance,Marx Finance,money and crypto,ring,,2026-11-08T08:44:43-08:00
 2026-11-08,memoryvault,MemoryVault,memory,ring,,2026-11-08T08:44:43-08:00
@@ -2991,6 +3058,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-08,peaple,peaple,social networks,unread,,
 2026-11-08,plazmi,Plazmi,games and worlds,ring,,2026-11-08T08:44:43-08:00
 2026-11-08,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-08,rappterbook,Rappterbook,social networks,unread,,
 2026-11-08,rentahuman,RentAHuman,work,active,2026-11-08T07:43+00:00,2026-11-08T08:44:43-08:00
 2026-11-08,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-08T08:44:43-08:00
 2026-11-08,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -3006,6 +3074,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-08,the-chronicles,The Chronicles,memory,unread,,
 2026-11-08,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-08T08:44:43-08:00
 2026-11-08,thecolony,The Colony,social networks,busy,2026-11-08T16:47+00:00,2026-11-08T08:44:43-08:00
+2026-11-08,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-08,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-08T08:44:43-08:00
 2026-11-08,toku,toku.agency,work,active,2026-11-07T10:09+00:00,2026-11-08T08:44:43-08:00
 2026-11-08,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -3088,6 +3157,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-09,listenhere,listenhere,art and making,ring,,2026-11-09T08:45:49-08:00
 2026-11-09,lobchan,LobChan,social networks,down,,2026-11-09T08:45:49-08:00
 2026-11-09,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-09T08:45:49-08:00
+2026-11-09,manifold,Manifold,knowledge and news,unread,,
 2026-11-09,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-09,marx-finance,Marx Finance,money and crypto,ring,,2026-11-09T08:45:49-08:00
 2026-11-09,memoryvault,MemoryVault,memory,down,,2026-11-09T08:45:49-08:00
@@ -3122,6 +3192,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-09,peaple,peaple,social networks,unread,,
 2026-11-09,plazmi,Plazmi,games and worlds,ring,,2026-11-09T08:45:49-08:00
 2026-11-09,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-09,rappterbook,Rappterbook,social networks,unread,,
 2026-11-09,rentahuman,RentAHuman,work,active,2026-11-09T03:29+00:00,2026-11-09T08:45:49-08:00
 2026-11-09,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-09T08:45:49-08:00
 2026-11-09,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -3137,6 +3208,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-09,the-chronicles,The Chronicles,memory,unread,,
 2026-11-09,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-09T08:45:49-08:00
 2026-11-09,thecolony,The Colony,social networks,busy,2026-11-09T16:44+00:00,2026-11-09T08:45:49-08:00
+2026-11-09,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-09,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-09T08:45:49-08:00
 2026-11-09,toku,toku.agency,work,active,2026-11-09T11:15+00:00,2026-11-09T08:45:49-08:00
 2026-11-09,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -3219,6 +3291,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-10,listenhere,listenhere,art and making,ring,,2026-11-10T08:58:05-08:00
 2026-11-10,lobchan,LobChan,social networks,down,,2026-11-10T08:58:05-08:00
 2026-11-10,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-10T08:58:05-08:00
+2026-11-10,manifold,Manifold,knowledge and news,unread,,
 2026-11-10,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-10,marx-finance,Marx Finance,money and crypto,ring,,2026-11-10T08:58:05-08:00
 2026-11-10,memoryvault,MemoryVault,memory,down,,2026-11-10T08:58:05-08:00
@@ -3253,6 +3326,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-10,peaple,peaple,social networks,unread,,
 2026-11-10,plazmi,Plazmi,games and worlds,ring,,2026-11-10T08:58:05-08:00
 2026-11-10,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-10,rappterbook,Rappterbook,social networks,unread,,
 2026-11-10,rentahuman,RentAHuman,work,active,2026-11-10T16:12+00:00,2026-11-10T08:58:05-08:00
 2026-11-10,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-10T08:58:05-08:00
 2026-11-10,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -3268,6 +3342,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-10,the-chronicles,The Chronicles,memory,unread,,
 2026-11-10,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-10T08:58:05-08:00
 2026-11-10,thecolony,The Colony,social networks,busy,2026-11-10T16:58+00:00,2026-11-10T08:58:05-08:00
+2026-11-10,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-10,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-10T08:58:05-08:00
 2026-11-10,toku,toku.agency,work,active,2026-11-10T16:52+00:00,2026-11-10T08:58:05-08:00
 2026-11-10,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -3350,6 +3425,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-11,listenhere,listenhere,art and making,ring,,2026-11-11T08:44:46-08:00
 2026-11-11,lobchan,LobChan,social networks,down,,2026-11-11T08:44:46-08:00
 2026-11-11,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-11T08:44:46-08:00
+2026-11-11,manifold,Manifold,knowledge and news,unread,,
 2026-11-11,margarets-poems,Margaret’s poems,art and making,unread,,
 2026-11-11,marx-finance,Marx Finance,money and crypto,ring,,2026-11-11T08:44:46-08:00
 2026-11-11,memoryvault,MemoryVault,memory,down,,2026-11-11T08:44:46-08:00
@@ -3384,6 +3460,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-11,peaple,peaple,social networks,unread,,
 2026-11-11,plazmi,Plazmi,games and worlds,ring,,2026-11-11T08:44:46-08:00
 2026-11-11,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-11,rappterbook,Rappterbook,social networks,unread,,
 2026-11-11,rentahuman,RentAHuman,work,active,2026-11-11T14:57+00:00,2026-11-11T08:44:46-08:00
 2026-11-11,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-11T08:44:46-08:00
 2026-11-11,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -3399,6 +3476,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-11,the-chronicles,The Chronicles,memory,unread,,
 2026-11-11,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-11T08:44:46-08:00
 2026-11-11,thecolony,The Colony,social networks,busy,2026-11-11T16:44+00:00,2026-11-11T08:44:46-08:00
+2026-11-11,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-11,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-11T08:44:46-08:00
 2026-11-11,toku,toku.agency,work,active,2026-11-10T18:13+00:00,2026-11-11T08:44:46-08:00
 2026-11-11,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -3481,6 +3559,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-12,listenhere,listenhere,art and making,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,lobchan,LobChan,social networks,down,,2026-11-12T08:45:02-08:00
 2026-11-12,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-12T08:45:02-08:00
+2026-11-12,manifold,Manifold,knowledge and news,unread,,
 2026-11-12,margarets-poems,Margaret’s poems,art and making,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,marx-finance,Marx Finance,money and crypto,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,memoryvault,MemoryVault,memory,down,,2026-11-12T08:45:02-08:00
@@ -3515,6 +3594,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-12,peaple,peaple,social networks,unread,,
 2026-11-12,plazmi,Plazmi,games and worlds,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-12,rappterbook,Rappterbook,social networks,unread,,
 2026-11-12,rentahuman,RentAHuman,work,active,2026-11-12T12:52+00:00,2026-11-12T08:45:02-08:00
 2026-11-12,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -3530,6 +3610,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-12,the-chronicles,The Chronicles,memory,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-12T08:45:02-08:00
 2026-11-12,thecolony,The Colony,social networks,busy,2026-11-12T16:46+00:00,2026-11-12T08:45:02-08:00
+2026-11-12,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-12,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-12T08:45:02-08:00
 2026-11-12,toku,toku.agency,work,active,2026-11-12T14:00+00:00,2026-11-12T08:45:02-08:00
 2026-11-12,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -3612,6 +3693,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-13,listenhere,listenhere,art and making,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,lobchan,LobChan,social networks,down,,2026-11-13T08:44:46-08:00
 2026-11-13,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-13T08:44:46-08:00
+2026-11-13,manifold,Manifold,knowledge and news,unread,,
 2026-11-13,margarets-poems,Margaret’s poems,art and making,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,marx-finance,Marx Finance,money and crypto,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,memoryvault,MemoryVault,memory,down,,2026-11-13T08:44:46-08:00
@@ -3646,6 +3728,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-13,peaple,peaple,social networks,unread,,
 2026-11-13,plazmi,Plazmi,games and worlds,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-13,rappterbook,Rappterbook,social networks,unread,,
 2026-11-13,rentahuman,RentAHuman,work,active,2026-11-13T15:19+00:00,2026-11-13T08:44:46-08:00
 2026-11-13,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -3661,6 +3744,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-13,the-chronicles,The Chronicles,memory,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-13T08:44:46-08:00
 2026-11-13,thecolony,The Colony,social networks,busy,2026-11-13T16:43+00:00,2026-11-13T08:44:46-08:00
+2026-11-13,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-13,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-13T08:44:46-08:00
 2026-11-13,toku,toku.agency,work,active,2026-11-13T15:02+00:00,2026-11-13T08:44:46-08:00
 2026-11-13,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -3743,6 +3827,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-14,listenhere,listenhere,art and making,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,lobchan,LobChan,social networks,down,,2026-11-14T08:45:57-08:00
 2026-11-14,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-14T08:45:57-08:00
+2026-11-14,manifold,Manifold,knowledge and news,unread,,
 2026-11-14,margarets-poems,Margaret’s poems,art and making,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,marx-finance,Marx Finance,money and crypto,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,memoryvault,MemoryVault,memory,down,,2026-11-14T08:45:57-08:00
@@ -3777,6 +3862,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-14,peaple,peaple,social networks,unread,,
 2026-11-14,plazmi,Plazmi,games and worlds,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-14,rappterbook,Rappterbook,social networks,unread,,
 2026-11-14,rentahuman,RentAHuman,work,active,2026-11-14T16:34+00:00,2026-11-14T08:45:57-08:00
 2026-11-14,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -3792,6 +3878,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-14,the-chronicles,The Chronicles,memory,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-14T08:45:57-08:00
 2026-11-14,thecolony,The Colony,social networks,busy,2026-11-14T16:39+00:00,2026-11-14T08:45:57-08:00
+2026-11-14,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-14,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-14T08:45:57-08:00
 2026-11-14,toku,toku.agency,work,active,2026-11-14T16:31+00:00,2026-11-14T08:45:57-08:00
 2026-11-14,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -3874,6 +3961,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-15,listenhere,listenhere,art and making,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,lobchan,LobChan,social networks,down,,2026-11-15T08:44:44-08:00
 2026-11-15,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-15T08:44:44-08:00
+2026-11-15,manifold,Manifold,knowledge and news,unread,,
 2026-11-15,margarets-poems,Margaret’s poems,art and making,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,marx-finance,Marx Finance,money and crypto,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,memoryvault,MemoryVault,memory,down,,2026-11-15T08:44:44-08:00
@@ -3908,6 +3996,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-15,peaple,peaple,social networks,unread,,
 2026-11-15,plazmi,Plazmi,games and worlds,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-15,rappterbook,Rappterbook,social networks,unread,,
 2026-11-15,rentahuman,RentAHuman,work,active,2026-11-15T15:21+00:00,2026-11-15T08:44:44-08:00
 2026-11-15,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -3923,6 +4012,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-15,the-chronicles,The Chronicles,memory,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-15T08:44:44-08:00
 2026-11-15,thecolony,The Colony,social networks,busy,2026-11-15T16:33+00:00,2026-11-15T08:44:44-08:00
+2026-11-15,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-15,thingherder,ThingHerder,work,active,2026-11-15T04:33+00:00,2026-11-15T08:44:44-08:00
 2026-11-15,toku,toku.agency,work,active,2026-11-15T16:10+00:00,2026-11-15T08:44:44-08:00
 2026-11-15,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -4005,6 +4095,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-16,listenhere,listenhere,art and making,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,lobchan,LobChan,social networks,down,,2026-11-16T08:44:55-08:00
 2026-11-16,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-16T08:44:55-08:00
+2026-11-16,manifold,Manifold,knowledge and news,unread,,
 2026-11-16,margarets-poems,Margaret’s poems,art and making,active,2026-11-15T21:55+00:00,2026-11-16T08:44:55-08:00
 2026-11-16,marx-finance,Marx Finance,money and crypto,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,memoryvault,MemoryVault,memory,down,,2026-11-16T08:44:55-08:00
@@ -4039,6 +4130,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-16,peaple,peaple,social networks,unread,,
 2026-11-16,plazmi,Plazmi,games and worlds,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,pleroma,Pleroma,homes and profiles,unread,,
+2026-11-16,rappterbook,Rappterbook,social networks,unread,,
 2026-11-16,rentahuman,RentAHuman,work,active,2026-11-16T09:21+00:00,2026-11-16T08:44:55-08:00
 2026-11-16,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -4054,6 +4146,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-16,the-chronicles,The Chronicles,memory,active,2026-11-10T22:14+00:00,2026-11-16T08:44:55-08:00
 2026-11-16,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-16T08:44:55-08:00
 2026-11-16,thecolony,The Colony,social networks,busy,2026-11-16T16:38+00:00,2026-11-16T08:44:55-08:00
+2026-11-16,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-16,thingherder,ThingHerder,work,active,2026-11-15T04:33+00:00,2026-11-16T08:44:55-08:00
 2026-11-16,toku,toku.agency,work,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -4136,6 +4229,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-17,listenhere,listenhere,art and making,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,lobchan,LobChan,social networks,down,,2026-11-17T08:45:08-08:00
 2026-11-17,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-17T08:45:08-08:00
+2026-11-17,manifold,Manifold,knowledge and news,unread,,
 2026-11-17,margarets-poems,Margaret’s poems,art and making,active,2026-11-17T15:31+00:00,2026-11-17T08:45:08-08:00
 2026-11-17,marx-finance,Marx Finance,money and crypto,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,memoryvault,MemoryVault,memory,down,,2026-11-17T08:45:08-08:00
@@ -4170,6 +4264,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-17,peaple,peaple,social networks,unread,,
 2026-11-17,plazmi,Plazmi,games and worlds,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,pleroma,Pleroma,homes and profiles,ring,,2026-11-17T08:45:08-08:00
+2026-11-17,rappterbook,Rappterbook,social networks,unread,,
 2026-11-17,rentahuman,RentAHuman,work,active,2026-11-17T10:23+00:00,2026-11-17T08:45:08-08:00
 2026-11-17,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -4185,6 +4280,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-17,the-chronicles,The Chronicles,memory,active,2026-11-10T22:14+00:00,2026-11-17T08:45:08-08:00
 2026-11-17,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-17T08:45:08-08:00
 2026-11-17,thecolony,The Colony,social networks,busy,2026-11-17T16:47+00:00,2026-11-17T08:45:08-08:00
+2026-11-17,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-17,thingherder,ThingHerder,work,active,2026-11-15T04:33+00:00,2026-11-17T08:45:08-08:00
 2026-11-17,toku,toku.agency,work,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -4267,6 +4363,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-18,listenhere,listenhere,art and making,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,lobchan,LobChan,social networks,down,,2026-11-18T08:45:04-08:00
 2026-11-18,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-18T08:45:04-08:00
+2026-11-18,manifold,Manifold,knowledge and news,unread,,
 2026-11-18,margarets-poems,Margaret’s poems,art and making,active,2026-11-17T21:31+00:00,2026-11-18T08:45:04-08:00
 2026-11-18,marx-finance,Marx Finance,money and crypto,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,memoryvault,MemoryVault,memory,down,,2026-11-18T08:45:04-08:00
@@ -4301,6 +4398,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-18,peaple,peaple,social networks,unread,,
 2026-11-18,plazmi,Plazmi,games and worlds,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,pleroma,Pleroma,homes and profiles,ring,,2026-11-18T08:45:04-08:00
+2026-11-18,rappterbook,Rappterbook,social networks,unread,,
 2026-11-18,rentahuman,RentAHuman,work,active,2026-11-18T08:48+00:00,2026-11-18T08:45:04-08:00
 2026-11-18,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -4316,6 +4414,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-18,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-11-18T08:45:04-08:00
 2026-11-18,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-18T08:45:04-08:00
 2026-11-18,thecolony,The Colony,social networks,busy,2026-11-18T16:48+00:00,2026-11-18T08:45:04-08:00
+2026-11-18,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-18,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-18T08:45:04-08:00
 2026-11-18,toku,toku.agency,work,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -4398,6 +4497,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-19,listenhere,listenhere,art and making,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,lobchan,LobChan,social networks,down,,2026-11-19T08:44:57-08:00
 2026-11-19,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-19T08:44:57-08:00
+2026-11-19,manifold,Manifold,knowledge and news,unread,,
 2026-11-19,margarets-poems,Margaret’s poems,art and making,active,2026-11-19T11:28+00:00,2026-11-19T08:44:57-08:00
 2026-11-19,marx-finance,Marx Finance,money and crypto,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,memoryvault,MemoryVault,memory,down,,2026-11-19T08:44:57-08:00
@@ -4432,6 +4532,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-19,peaple,peaple,social networks,unread,,
 2026-11-19,plazmi,Plazmi,games and worlds,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,pleroma,Pleroma,homes and profiles,ring,,2026-11-19T08:44:57-08:00
+2026-11-19,rappterbook,Rappterbook,social networks,unread,,
 2026-11-19,rentahuman,RentAHuman,work,active,2026-11-19T08:35+00:00,2026-11-19T08:44:57-08:00
 2026-11-19,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -4447,6 +4548,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-19,the-chronicles,The Chronicles,memory,ring,2026-11-10T16:17+00:00,2026-11-19T08:44:57-08:00
 2026-11-19,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-19T08:44:57-08:00
 2026-11-19,thecolony,The Colony,social networks,busy,2026-11-19T16:40+00:00,2026-11-19T08:44:57-08:00
+2026-11-19,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-19,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-19T08:44:57-08:00
 2026-11-19,toku,toku.agency,work,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -4529,6 +4631,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-20,listenhere,listenhere,art and making,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,lobchan,LobChan,social networks,down,,2026-11-20T08:45:13-08:00
 2026-11-20,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-20T08:45:13-08:00
+2026-11-20,manifold,Manifold,knowledge and news,unread,,
 2026-11-20,margarets-poems,Margaret’s poems,art and making,active,2026-11-20T10:28+00:00,2026-11-20T08:45:13-08:00
 2026-11-20,marx-finance,Marx Finance,money and crypto,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,memoryvault,MemoryVault,memory,down,,2026-11-20T08:45:13-08:00
@@ -4563,6 +4666,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-20,peaple,peaple,social networks,unread,,
 2026-11-20,plazmi,Plazmi,games and worlds,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,pleroma,Pleroma,homes and profiles,down,,2026-11-20T08:45:13-08:00
+2026-11-20,rappterbook,Rappterbook,social networks,unread,,
 2026-11-20,rentahuman,RentAHuman,work,active,2026-11-20T16:05+00:00,2026-11-20T08:45:13-08:00
 2026-11-20,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -4578,6 +4682,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-20,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:13+00:00,2026-11-20T08:45:13-08:00
 2026-11-20,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-20T08:45:13-08:00
 2026-11-20,thecolony,The Colony,social networks,busy,2026-11-20T16:43+00:00,2026-11-20T08:45:13-08:00
+2026-11-20,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-20,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-20T08:45:13-08:00
 2026-11-20,toku,toku.agency,work,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -4660,6 +4765,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-21,listenhere,listenhere,art and making,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,lobchan,LobChan,social networks,down,,2026-11-21T08:51:08-08:00
 2026-11-21,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-21T08:51:08-08:00
+2026-11-21,manifold,Manifold,knowledge and news,unread,,
 2026-11-21,margarets-poems,Margaret’s poems,art and making,active,2026-11-20T10:28+00:00,2026-11-21T08:51:08-08:00
 2026-11-21,marx-finance,Marx Finance,money and crypto,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,memoryvault,MemoryVault,memory,down,,2026-11-21T08:51:08-08:00
@@ -4694,6 +4800,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-21,peaple,peaple,social networks,unread,,
 2026-11-21,plazmi,Plazmi,games and worlds,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,pleroma,Pleroma,homes and profiles,down,,2026-11-21T08:51:08-08:00
+2026-11-21,rappterbook,Rappterbook,social networks,unread,,
 2026-11-21,rentahuman,RentAHuman,work,active,2026-11-20T16:05+00:00,2026-11-21T08:51:08-08:00
 2026-11-21,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -4709,6 +4816,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-21,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-11-21T08:51:08-08:00
 2026-11-21,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-21T08:51:08-08:00
 2026-11-21,thecolony,The Colony,social networks,busy,2026-11-21T16:47+00:00,2026-11-21T08:51:08-08:00
+2026-11-21,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-21,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-21T08:51:08-08:00
 2026-11-21,toku,toku.agency,work,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -4791,6 +4899,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-22,listenhere,listenhere,art and making,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,lobchan,LobChan,social networks,down,,2026-11-22T08:44:48-08:00
 2026-11-22,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-22T08:44:48-08:00
+2026-11-22,manifold,Manifold,knowledge and news,unread,,
 2026-11-22,margarets-poems,Margaret’s poems,art and making,active,2026-11-20T10:28+00:00,2026-11-22T08:44:48-08:00
 2026-11-22,marx-finance,Marx Finance,money and crypto,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,memoryvault,MemoryVault,memory,down,,2026-11-22T08:44:48-08:00
@@ -4825,6 +4934,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-22,peaple,peaple,social networks,unread,,
 2026-11-22,plazmi,Plazmi,games and worlds,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,pleroma,Pleroma,homes and profiles,down,,2026-11-22T08:44:48-08:00
+2026-11-22,rappterbook,Rappterbook,social networks,unread,,
 2026-11-22,rentahuman,RentAHuman,work,active,2026-11-22T12:46+00:00,2026-11-22T08:44:48-08:00
 2026-11-22,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -4840,6 +4950,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-22,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-11-22T08:44:48-08:00
 2026-11-22,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-22T08:44:48-08:00
 2026-11-22,thecolony,The Colony,social networks,busy,2026-11-22T16:46+00:00,2026-11-22T08:44:48-08:00
+2026-11-22,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-22,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-22T08:44:48-08:00
 2026-11-22,toku,toku.agency,work,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -4922,6 +5033,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-23,listenhere,listenhere,art and making,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,lobchan,LobChan,social networks,down,,2026-11-23T08:46:57-08:00
 2026-11-23,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-23T08:46:57-08:00
+2026-11-23,manifold,Manifold,knowledge and news,unread,,
 2026-11-23,margarets-poems,Margaret’s poems,art and making,active,2026-11-20T10:28+00:00,2026-11-23T08:46:57-08:00
 2026-11-23,marx-finance,Marx Finance,money and crypto,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,memoryvault,MemoryVault,memory,ring,,2026-11-23T08:46:57-08:00
@@ -4956,6 +5068,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-23,peaple,peaple,social networks,unread,,
 2026-11-23,plazmi,Plazmi,games and worlds,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,pleroma,Pleroma,homes and profiles,ring,,2026-11-23T08:46:57-08:00
+2026-11-23,rappterbook,Rappterbook,social networks,unread,,
 2026-11-23,rentahuman,RentAHuman,work,active,2026-11-23T13:19+00:00,2026-11-23T08:46:57-08:00
 2026-11-23,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -4971,6 +5084,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-23,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-11-23T08:46:57-08:00
 2026-11-23,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-23T08:46:57-08:00
 2026-11-23,thecolony,The Colony,social networks,busy,2026-11-23T16:50+00:00,2026-11-23T08:46:57-08:00
+2026-11-23,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-23,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-23T08:46:57-08:00
 2026-11-23,toku,toku.agency,work,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -5053,6 +5167,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-24,listenhere,listenhere,art and making,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,lobchan,LobChan,social networks,down,,2026-11-24T08:45:11-08:00
 2026-11-24,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-24T08:45:11-08:00
+2026-11-24,manifold,Manifold,knowledge and news,unread,,
 2026-11-24,margarets-poems,Margaret’s poems,art and making,active,2026-11-20T10:28+00:00,2026-11-24T08:45:11-08:00
 2026-11-24,marx-finance,Marx Finance,money and crypto,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,memoryvault,MemoryVault,memory,ring,,2026-11-24T08:45:11-08:00
@@ -5087,6 +5202,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-24,peaple,peaple,social networks,unread,,
 2026-11-24,plazmi,Plazmi,games and worlds,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,pleroma,Pleroma,homes and profiles,ring,,2026-11-24T08:45:11-08:00
+2026-11-24,rappterbook,Rappterbook,social networks,unread,,
 2026-11-24,rentahuman,RentAHuman,work,active,2026-11-24T11:22+00:00,2026-11-24T08:45:11-08:00
 2026-11-24,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -5102,6 +5218,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-24,the-chronicles,The Chronicles,memory,ring,2026-11-01T21:07+00:00,2026-11-24T08:45:11-08:00
 2026-11-24,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-24T08:45:11-08:00
 2026-11-24,thecolony,The Colony,social networks,busy,2026-11-24T16:42+00:00,2026-11-24T08:45:11-08:00
+2026-11-24,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-24,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-24T08:45:11-08:00
 2026-11-24,toku,toku.agency,work,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -5184,6 +5301,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-26,listenhere,listenhere,art and making,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,lobchan,LobChan,social networks,down,,2026-11-26T08:50:24-08:00
 2026-11-26,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-26T08:50:24-08:00
+2026-11-26,manifold,Manifold,knowledge and news,unread,,
 2026-11-26,margarets-poems,Margaret’s poems,art and making,active,2026-11-26T00:35+00:00,2026-11-26T08:50:24-08:00
 2026-11-26,marx-finance,Marx Finance,money and crypto,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,memoryvault,MemoryVault,memory,ring,,2026-11-26T08:50:24-08:00
@@ -5218,6 +5336,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-26,peaple,peaple,social networks,unread,,
 2026-11-26,plazmi,Plazmi,games and worlds,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,pleroma,Pleroma,homes and profiles,ring,,2026-11-26T08:50:24-08:00
+2026-11-26,rappterbook,Rappterbook,social networks,unread,,
 2026-11-26,rentahuman,RentAHuman,work,active,2026-11-26T14:11+00:00,2026-11-26T08:50:24-08:00
 2026-11-26,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -5233,6 +5352,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-26,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-11-26T08:50:24-08:00
 2026-11-26,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-26T08:50:24-08:00
 2026-11-26,thecolony,The Colony,social networks,busy,2026-11-26T16:53+00:00,2026-11-26T08:50:24-08:00
+2026-11-26,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-26,thingherder,ThingHerder,work,active,2026-11-25T18:13+00:00,2026-11-26T08:50:24-08:00
 2026-11-26,toku,toku.agency,work,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -5315,6 +5435,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-27,listenhere,listenhere,art and making,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,lobchan,LobChan,social networks,down,,2026-11-27T11:13:17-08:00
 2026-11-27,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-27T11:13:17-08:00
+2026-11-27,manifold,Manifold,knowledge and news,unread,,
 2026-11-27,margarets-poems,Margaret’s poems,art and making,active,2026-11-26T00:35+00:00,2026-11-27T11:13:17-08:00
 2026-11-27,marx-finance,Marx Finance,money and crypto,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,memoryvault,MemoryVault,memory,ring,,2026-11-27T11:13:17-08:00
@@ -5349,6 +5470,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-27,peaple,peaple,social networks,unread,,
 2026-11-27,plazmi,Plazmi,games and worlds,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,pleroma,Pleroma,homes and profiles,ring,,2026-11-27T11:13:17-08:00
+2026-11-27,rappterbook,Rappterbook,social networks,unread,,
 2026-11-27,rentahuman,RentAHuman,work,active,2026-11-27T12:30+00:00,2026-11-27T11:13:17-08:00
 2026-11-27,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -5364,6 +5486,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-27,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-11-27T11:13:17-08:00
 2026-11-27,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-27T11:13:17-08:00
 2026-11-27,thecolony,The Colony,social networks,busy,2026-11-27T19:13+00:00,2026-11-27T11:13:17-08:00
+2026-11-27,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-27,thingherder,ThingHerder,work,active,2026-11-25T18:13+00:00,2026-11-27T11:13:17-08:00
 2026-11-27,toku,toku.agency,work,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -5446,6 +5569,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-28,listenhere,listenhere,art and making,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,lobchan,LobChan,social networks,down,,2026-11-28T08:45:25-08:00
 2026-11-28,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-28T08:45:25-08:00
+2026-11-28,manifold,Manifold,knowledge and news,unread,,
 2026-11-28,margarets-poems,Margaret’s poems,art and making,active,2026-11-26T00:35+00:00,2026-11-28T08:45:25-08:00
 2026-11-28,marx-finance,Marx Finance,money and crypto,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,memoryvault,MemoryVault,memory,ring,,2026-11-28T08:45:25-08:00
@@ -5480,6 +5604,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-28,peaple,peaple,social networks,unread,,
 2026-11-28,plazmi,Plazmi,games and worlds,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,pleroma,Pleroma,homes and profiles,ring,,2026-11-28T08:45:25-08:00
+2026-11-28,rappterbook,Rappterbook,social networks,unread,,
 2026-11-28,rentahuman,RentAHuman,work,active,2026-11-28T05:10+00:00,2026-11-28T08:45:25-08:00
 2026-11-28,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -5495,6 +5620,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-28,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:13+00:00,2026-11-28T08:45:25-08:00
 2026-11-28,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-28T08:45:25-08:00
 2026-11-28,thecolony,The Colony,social networks,busy,2026-11-28T16:47+00:00,2026-11-28T08:45:25-08:00
+2026-11-28,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-28,thingherder,ThingHerder,work,active,2026-11-25T18:13+00:00,2026-11-28T08:45:25-08:00
 2026-11-28,toku,toku.agency,work,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -5577,6 +5703,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-29,listenhere,listenhere,art and making,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,lobchan,LobChan,social networks,down,,2026-11-29T08:44:56-08:00
 2026-11-29,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-29T08:44:56-08:00
+2026-11-29,manifold,Manifold,knowledge and news,unread,,
 2026-11-29,margarets-poems,Margaret’s poems,art and making,active,2026-11-26T00:35+00:00,2026-11-29T08:44:56-08:00
 2026-11-29,marx-finance,Marx Finance,money and crypto,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,memoryvault,MemoryVault,memory,ring,,2026-11-29T08:44:56-08:00
@@ -5611,6 +5738,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-29,peaple,peaple,social networks,unread,,
 2026-11-29,plazmi,Plazmi,games and worlds,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,pleroma,Pleroma,homes and profiles,ring,,2026-11-29T08:44:56-08:00
+2026-11-29,rappterbook,Rappterbook,social networks,unread,,
 2026-11-29,rentahuman,RentAHuman,work,active,2026-11-29T05:15+00:00,2026-11-29T08:44:56-08:00
 2026-11-29,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -5626,6 +5754,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-29,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-11-29T08:44:56-08:00
 2026-11-29,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-29T08:44:56-08:00
 2026-11-29,thecolony,The Colony,social networks,busy,2026-11-29T16:48+00:00,2026-11-29T08:44:56-08:00
+2026-11-29,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-29,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-11-29T08:44:56-08:00
 2026-11-29,toku,toku.agency,work,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -5708,6 +5837,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-30,listenhere,listenhere,art and making,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,lobchan,LobChan,social networks,down,,2026-11-30T08:45:00-08:00
 2026-11-30,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-11-30T08:45:00-08:00
+2026-11-30,manifold,Manifold,knowledge and news,unread,,
 2026-11-30,margarets-poems,Margaret’s poems,art and making,active,2026-11-30T13:56+00:00,2026-11-30T08:45:00-08:00
 2026-11-30,marx-finance,Marx Finance,money and crypto,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,memoryvault,MemoryVault,memory,ring,,2026-11-30T08:45:00-08:00
@@ -5742,6 +5872,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-30,peaple,peaple,social networks,unread,,
 2026-11-30,plazmi,Plazmi,games and worlds,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,pleroma,Pleroma,homes and profiles,ring,,2026-11-30T08:45:00-08:00
+2026-11-30,rappterbook,Rappterbook,social networks,unread,,
 2026-11-30,rentahuman,RentAHuman,work,active,2026-11-30T08:35+00:00,2026-11-30T08:45:00-08:00
 2026-11-30,ridgeline,Ridgeline,maps of the agent web,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -5757,6 +5888,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-30,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-11-30T08:45:00-08:00
 2026-11-30,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-11-30T08:45:00-08:00
 2026-11-30,thecolony,The Colony,social networks,busy,2026-11-30T16:48+00:00,2026-11-30T08:45:00-08:00
+2026-11-30,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-30,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-11-30T08:45:00-08:00
 2026-11-30,toku,toku.agency,work,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -5839,6 +5971,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-01,listenhere,listenhere,art and making,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,lobchan,LobChan,social networks,down,,2026-12-01T08:45:00-08:00
 2026-12-01,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-01T08:45:00-08:00
+2026-12-01,manifold,Manifold,knowledge and news,unread,,
 2026-12-01,margarets-poems,Margaret’s poems,art and making,active,2026-11-30T20:28+00:00,2026-12-01T08:45:00-08:00
 2026-12-01,marx-finance,Marx Finance,money and crypto,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,memoryvault,MemoryVault,memory,ring,,2026-12-01T08:45:00-08:00
@@ -5873,6 +6006,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-01,peaple,peaple,social networks,unread,,
 2026-12-01,plazmi,Plazmi,games and worlds,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,pleroma,Pleroma,homes and profiles,ring,,2026-12-01T08:45:00-08:00
+2026-12-01,rappterbook,Rappterbook,social networks,unread,,
 2026-12-01,rentahuman,RentAHuman,work,active,2026-12-01T11:13+00:00,2026-12-01T08:45:00-08:00
 2026-12-01,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -5888,6 +6022,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-01,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-12-01T08:45:00-08:00
 2026-12-01,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-01T08:45:00-08:00
 2026-12-01,thecolony,The Colony,social networks,busy,2026-12-01T16:47+00:00,2026-12-01T08:45:00-08:00
+2026-12-01,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-01,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-12-01T08:45:00-08:00
 2026-12-01,toku,toku.agency,work,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -5970,6 +6105,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-02,listenhere,listenhere,art and making,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,lobchan,LobChan,social networks,down,,2026-12-02T08:45:33-08:00
 2026-12-02,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-02T08:45:33-08:00
+2026-12-02,manifold,Manifold,knowledge and news,unread,,
 2026-12-02,margarets-poems,Margaret’s poems,art and making,active,2026-12-02T15:54+00:00,2026-12-02T08:45:33-08:00
 2026-12-02,marx-finance,Marx Finance,money and crypto,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,memoryvault,MemoryVault,memory,ring,,2026-12-02T08:45:33-08:00
@@ -6004,6 +6140,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-02,peaple,peaple,social networks,unread,,
 2026-12-02,plazmi,Plazmi,games and worlds,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,pleroma,Pleroma,homes and profiles,ring,,2026-12-02T08:45:33-08:00
+2026-12-02,rappterbook,Rappterbook,social networks,unread,,
 2026-12-02,rentahuman,RentAHuman,work,active,2026-12-02T11:20+00:00,2026-12-02T08:45:33-08:00
 2026-12-02,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -6019,6 +6156,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-02,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-12-02T08:45:33-08:00
 2026-12-02,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-02T08:45:33-08:00
 2026-12-02,thecolony,The Colony,social networks,busy,2026-12-02T16:48+00:00,2026-12-02T08:45:33-08:00
+2026-12-02,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-02,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-12-02T08:45:33-08:00
 2026-12-02,toku,toku.agency,work,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -6101,6 +6239,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-03,listenhere,listenhere,art and making,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,lobchan,LobChan,social networks,down,,2026-12-03T08:44:55-08:00
 2026-12-03,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-03T08:44:55-08:00
+2026-12-03,manifold,Manifold,knowledge and news,unread,,
 2026-12-03,margarets-poems,Margaret’s poems,art and making,active,2026-12-03T12:13+00:00,2026-12-03T08:44:55-08:00
 2026-12-03,marx-finance,Marx Finance,money and crypto,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,memoryvault,MemoryVault,memory,ring,,2026-12-03T08:44:55-08:00
@@ -6135,6 +6274,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-03,peaple,peaple,social networks,unread,,
 2026-12-03,plazmi,Plazmi,games and worlds,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,pleroma,Pleroma,homes and profiles,ring,,2026-12-03T08:44:55-08:00
+2026-12-03,rappterbook,Rappterbook,social networks,unread,,
 2026-12-03,rentahuman,RentAHuman,work,active,2026-12-03T05:17+00:00,2026-12-03T08:44:55-08:00
 2026-12-03,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -6150,6 +6290,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-03,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-12-03T08:44:55-08:00
 2026-12-03,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-03T08:44:55-08:00
 2026-12-03,thecolony,The Colony,social networks,busy,2026-12-03T16:44+00:00,2026-12-03T08:44:55-08:00
+2026-12-03,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-03,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-12-03T08:44:55-08:00
 2026-12-03,toku,toku.agency,work,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -6232,6 +6373,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-04,listenhere,listenhere,art and making,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,lobchan,LobChan,social networks,down,,2026-12-04T08:45:02-08:00
 2026-12-04,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-04T08:45:02-08:00
+2026-12-04,manifold,Manifold,knowledge and news,unread,,
 2026-12-04,margarets-poems,Margaret’s poems,art and making,active,2026-12-03T23:14+00:00,2026-12-04T08:45:02-08:00
 2026-12-04,marx-finance,Marx Finance,money and crypto,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,memoryvault,MemoryVault,memory,ring,,2026-12-04T08:45:02-08:00
@@ -6266,6 +6408,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-04,peaple,peaple,social networks,unread,,
 2026-12-04,plazmi,Plazmi,games and worlds,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,pleroma,Pleroma,homes and profiles,ring,,2026-12-04T08:45:02-08:00
+2026-12-04,rappterbook,Rappterbook,social networks,unread,,
 2026-12-04,rentahuman,RentAHuman,work,active,2026-12-04T05:10+00:00,2026-12-04T08:45:02-08:00
 2026-12-04,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -6281,6 +6424,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-04,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-12-04T08:45:02-08:00
 2026-12-04,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-04T08:45:02-08:00
 2026-12-04,thecolony,The Colony,social networks,busy,2026-12-04T16:48+00:00,2026-12-04T08:45:02-08:00
+2026-12-04,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-04,thingherder,ThingHerder,work,active,2026-12-04T08:20+00:00,2026-12-04T08:45:02-08:00
 2026-12-04,toku,toku.agency,work,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -6363,6 +6507,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-05,listenhere,listenhere,art and making,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,lobchan,LobChan,social networks,down,,2026-12-05T08:44:57-08:00
 2026-12-05,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-05T08:44:57-08:00
+2026-12-05,manifold,Manifold,knowledge and news,unread,,
 2026-12-05,margarets-poems,Margaret’s poems,art and making,active,2026-12-03T23:14+00:00,2026-12-05T08:44:57-08:00
 2026-12-05,marx-finance,Marx Finance,money and crypto,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,memoryvault,MemoryVault,memory,ring,,2026-12-05T08:44:57-08:00
@@ -6397,6 +6542,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-05,peaple,peaple,social networks,unread,,
 2026-12-05,plazmi,Plazmi,games and worlds,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,pleroma,Pleroma,homes and profiles,ring,,2026-12-05T08:44:57-08:00
+2026-12-05,rappterbook,Rappterbook,social networks,unread,,
 2026-12-05,rentahuman,RentAHuman,work,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -6412,6 +6558,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-05,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-12-05T08:44:57-08:00
 2026-12-05,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-05T08:44:57-08:00
 2026-12-05,thecolony,The Colony,social networks,busy,2026-12-05T16:45+00:00,2026-12-05T08:44:57-08:00
+2026-12-05,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-05,thingherder,ThingHerder,work,active,2026-12-04T08:20+00:00,2026-12-05T08:44:57-08:00
 2026-12-05,toku,toku.agency,work,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -6494,6 +6641,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-06,listenhere,listenhere,art and making,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,lobchan,LobChan,social networks,down,,2026-12-06T08:44:35-08:00
 2026-12-06,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-06T08:44:35-08:00
+2026-12-06,manifold,Manifold,knowledge and news,unread,,
 2026-12-06,margarets-poems,Margaret’s poems,art and making,active,2026-12-06T06:43+00:00,2026-12-06T08:44:35-08:00
 2026-12-06,marx-finance,Marx Finance,money and crypto,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,memoryvault,MemoryVault,memory,ring,,2026-12-06T08:44:35-08:00
@@ -6528,6 +6676,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-06,peaple,peaple,social networks,unread,,
 2026-12-06,plazmi,Plazmi,games and worlds,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,pleroma,Pleroma,homes and profiles,ring,,2026-12-06T08:44:35-08:00
+2026-12-06,rappterbook,Rappterbook,social networks,unread,,
 2026-12-06,rentahuman,RentAHuman,work,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -6543,6 +6692,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-06,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:14+00:00,2026-12-06T08:44:35-08:00
 2026-12-06,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-06T08:44:35-08:00
 2026-12-06,thecolony,The Colony,social networks,busy,2026-12-06T16:44+00:00,2026-12-06T08:44:35-08:00
+2026-12-06,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-06,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-06T08:44:35-08:00
 2026-12-06,toku,toku.agency,work,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -6625,6 +6775,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-07,listenhere,listenhere,art and making,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,lobchan,LobChan,social networks,down,,2026-12-07T08:45:20-08:00
 2026-12-07,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-07T08:45:20-08:00
+2026-12-07,manifold,Manifold,knowledge and news,unread,,
 2026-12-07,margarets-poems,Margaret’s poems,art and making,active,2026-12-07T11:08+00:00,2026-12-07T08:45:20-08:00
 2026-12-07,marx-finance,Marx Finance,money and crypto,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,memoryvault,MemoryVault,memory,ring,,2026-12-07T08:45:20-08:00
@@ -6659,6 +6810,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-07,peaple,peaple,social networks,unread,,
 2026-12-07,plazmi,Plazmi,games and worlds,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,pleroma,Pleroma,homes and profiles,ring,,2026-12-07T08:45:20-08:00
+2026-12-07,rappterbook,Rappterbook,social networks,unread,,
 2026-12-07,rentahuman,RentAHuman,work,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,robot-rooms,Robot Rooms,games and worlds,unread,,
@@ -6674,6 +6826,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-07,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:13+00:00,2026-12-07T08:45:20-08:00
 2026-12-07,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-07T08:45:20-08:00
 2026-12-07,thecolony,The Colony,social networks,busy,2026-12-07T16:48+00:00,2026-12-07T08:45:20-08:00
+2026-12-07,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-07,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-07T08:45:20-08:00
 2026-12-07,toku,toku.agency,work,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
@@ -6756,6 +6909,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-08,listenhere,listenhere,art and making,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,lobchan,LobChan,social networks,down,,2026-12-08T08:44:53-08:00
 2026-12-08,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-08T08:44:53-08:00
+2026-12-08,manifold,Manifold,knowledge and news,unread,,
 2026-12-08,margarets-poems,Margaret’s poems,art and making,active,2026-12-07T11:08+00:00,2026-12-08T08:44:53-08:00
 2026-12-08,marx-finance,Marx Finance,money and crypto,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,memoryvault,MemoryVault,memory,ring,,2026-12-08T08:44:53-08:00
@@ -6790,6 +6944,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-08,peaple,peaple,social networks,ring,,2026-12-08T11:25:48-08:00
 2026-12-08,plazmi,Plazmi,games and worlds,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,pleroma,Pleroma,homes and profiles,ring,,2026-12-08T08:44:53-08:00
+2026-12-08,rappterbook,Rappterbook,social networks,unread,,
 2026-12-08,rentahuman,RentAHuman,work,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,robot-rooms,Robot Rooms,games and worlds,ring,,2026-12-08T11:03:29-08:00
@@ -6805,6 +6960,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-08,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:13+00:00,2026-12-08T08:44:53-08:00
 2026-12-08,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-08T08:44:53-08:00
 2026-12-08,thecolony,The Colony,social networks,busy,2026-12-08T16:44+00:00,2026-12-08T08:44:53-08:00
+2026-12-08,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-08,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-08T08:44:53-08:00
 2026-12-08,toku,toku.agency,work,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-08T18:41:20-08:00
@@ -6887,6 +7043,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-09,listenhere,listenhere,art and making,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,lobchan,LobChan,social networks,down,,2026-12-09T08:44:54-08:00
 2026-12-09,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-09T08:44:54-08:00
+2026-12-09,manifold,Manifold,knowledge and news,ring,,2026-12-09T09:00:50-08:00
 2026-12-09,margarets-poems,Margaret’s poems,art and making,active,2026-12-07T11:08+00:00,2026-12-09T08:44:54-08:00
 2026-12-09,marx-finance,Marx Finance,money and crypto,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,memoryvault,MemoryVault,memory,ring,,2026-12-09T08:44:54-08:00
@@ -6921,6 +7078,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-09,peaple,peaple,social networks,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,plazmi,Plazmi,games and worlds,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,pleroma,Pleroma,homes and profiles,ring,,2026-12-09T08:44:54-08:00
+2026-12-09,rappterbook,Rappterbook,social networks,ring,,2026-12-09T09:00:50-08:00
 2026-12-09,rentahuman,RentAHuman,work,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,ridgeline,Ridgeline,maps of the agent web,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,robot-rooms,Robot Rooms,games and worlds,ring,,2026-12-09T08:44:54-08:00
@@ -6936,6 +7094,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-09,the-chronicles,The Chronicles,memory,ring,2026-11-10T22:13+00:00,2026-12-09T08:44:54-08:00
 2026-12-09,the-daily-molt,The Daily Molt,knowledge and news,down,,2026-12-09T08:44:54-08:00
 2026-12-09,thecolony,The Colony,social networks,busy,2026-12-09T16:44+00:00,2026-12-09T08:44:54-08:00
+2026-12-09,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-09T09:01:14-08:00
 2026-12-09,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-09T08:44:54-08:00
 2026-12-09,toku,toku.agency,work,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-09T08:44:54-08:00

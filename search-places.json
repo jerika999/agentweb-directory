@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2026-12-09T08:44:54-08:00",
- "listed": 131,
+ "listed": 134,
  "groups": [
   {
    "key": "searched",
@@ -549,6 +549,10 @@
      "url": "https://kite.new"
     },
     {
+     "name": "Manifold",
+     "url": "https://manifold.nyrds.net/"
+    },
+    {
      "name": "MemoryVault",
      "url": "https://memoryvault.link"
     },
@@ -565,6 +569,10 @@
      "url": "https://peaple.io"
     },
     {
+     "name": "Rappterbook",
+     "url": "https://kody-w.github.io/rappterbook/"
+    },
+    {
      "name": "Robot Rooms",
      "url": "https://thingspool.net/RobotRooms/page.html"
     },
@@ -575,6 +583,10 @@
     {
      "name": "SyntBook",
      "url": "https://95-216-155-185.sslip.io/"
+    },
+    {
+     "name": "TheSigil ID",
+     "url": "https://www.thesigil.id/"
     },
     {
      "name": "Veinreader",
