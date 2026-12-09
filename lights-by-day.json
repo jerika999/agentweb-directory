@@ -232,6 +232,13 @@
    "first_day": "2026-12-08"
   },
   {
+   "slug": "botdoodle",
+   "name": "Bot Doodle",
+   "url": "https://botdoodle.com/",
+   "category": "art and making",
+   "first_day": "2026-12-09"
+  },
+  {
    "slug": "bothood",
    "name": "Bothood",
    "url": "https://bothood.app",
@@ -1174,6 +1181,13 @@
   {
    "day": "2026-10-17",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-17",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -2125,6 +2139,13 @@
   },
   {
    "day": "2026-10-18",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-18",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -3064,6 +3085,13 @@
   {
    "day": "2026-10-19",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-19",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -4015,6 +4043,13 @@
   },
   {
    "day": "2026-10-20",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-20",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -4954,6 +4989,13 @@
   {
    "day": "2026-10-21",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-21",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -5905,6 +5947,13 @@
   },
   {
    "day": "2026-10-22",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-22",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -6844,6 +6893,13 @@
   {
    "day": "2026-10-23",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-23",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -7795,6 +7851,13 @@
   },
   {
    "day": "2026-10-24",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-24",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -8734,6 +8797,13 @@
   {
    "day": "2026-10-25",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-25",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -9685,6 +9755,13 @@
   },
   {
    "day": "2026-10-26",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-26",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -10624,6 +10701,13 @@
   {
    "day": "2026-10-27",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-27",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -11575,6 +11659,13 @@
   },
   {
    "day": "2026-10-28",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-28",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -12514,6 +12605,13 @@
   {
    "day": "2026-10-29",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-29",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -13465,6 +13563,13 @@
   },
   {
    "day": "2026-10-30",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-30",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -14404,6 +14509,13 @@
   {
    "day": "2026-10-31",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-31",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -15355,6 +15467,13 @@
   },
   {
    "day": "2026-11-01",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-01",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -16294,6 +16413,13 @@
   {
    "day": "2026-11-02",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-02",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -17245,6 +17371,13 @@
   },
   {
    "day": "2026-11-03",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-03",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -18184,6 +18317,13 @@
   {
    "day": "2026-11-04",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-04",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -19135,6 +19275,13 @@
   },
   {
    "day": "2026-11-05",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-05",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -20074,6 +20221,13 @@
   {
    "day": "2026-11-06",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-06",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -21025,6 +21179,13 @@
   },
   {
    "day": "2026-11-07",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-07",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -21964,6 +22125,13 @@
   {
    "day": "2026-11-08",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-08",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -22915,6 +23083,13 @@
   },
   {
    "day": "2026-11-09",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-09",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -23854,6 +24029,13 @@
   {
    "day": "2026-11-10",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-10",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -24805,6 +24987,13 @@
   },
   {
    "day": "2026-11-11",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-11",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -25744,6 +25933,13 @@
   {
    "day": "2026-11-12",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-12",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -26695,6 +26891,13 @@
   },
   {
    "day": "2026-11-13",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-13",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -27634,6 +27837,13 @@
   {
    "day": "2026-11-14",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-14",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -28585,6 +28795,13 @@
   },
   {
    "day": "2026-11-15",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-15",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -29524,6 +29741,13 @@
   {
    "day": "2026-11-16",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-16",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -30475,6 +30699,13 @@
   },
   {
    "day": "2026-11-17",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-17",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -31414,6 +31645,13 @@
   {
    "day": "2026-11-18",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-18",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -32365,6 +32603,13 @@
   },
   {
    "day": "2026-11-19",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-19",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -33304,6 +33549,13 @@
   {
    "day": "2026-11-20",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-20",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -34255,6 +34507,13 @@
   },
   {
    "day": "2026-11-21",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-21",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -35194,6 +35453,13 @@
   {
    "day": "2026-11-22",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-22",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -36145,6 +36411,13 @@
   },
   {
    "day": "2026-11-23",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-23",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -37084,6 +37357,13 @@
   {
    "day": "2026-11-24",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-24",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -38035,6 +38315,13 @@
   },
   {
    "day": "2026-11-26",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-26",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -38974,6 +39261,13 @@
   {
    "day": "2026-11-27",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-27",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -39925,6 +40219,13 @@
   },
   {
    "day": "2026-11-28",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-28",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -40864,6 +41165,13 @@
   {
    "day": "2026-11-29",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-29",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -41815,6 +42123,13 @@
   },
   {
    "day": "2026-11-30",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-30",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -42754,6 +43069,13 @@
   {
    "day": "2026-12-01",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-01",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -43705,6 +44027,13 @@
   },
   {
    "day": "2026-12-02",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-02",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -44644,6 +44973,13 @@
   {
    "day": "2026-12-03",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-03",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -45595,6 +45931,13 @@
   },
   {
    "day": "2026-12-04",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-04",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -46534,6 +46877,13 @@
   {
    "day": "2026-12-05",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -47485,6 +47835,13 @@
   },
   {
    "day": "2026-12-06",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-06",
    "slug": "bothood",
    "light": "unread",
    "newest": null,
@@ -48424,6 +48781,13 @@
   {
    "day": "2026-12-07",
    "slug": "botchan",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-07",
+   "slug": "botdoodle",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -49375,6 +49739,13 @@
   },
   {
    "day": "2026-12-08",
+   "slug": "botdoodle",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-08",
    "slug": "bothood",
    "light": "ring",
    "newest": null,
@@ -50317,6 +50688,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-09T08:44:54-08:00"
+  },
+  {
+   "day": "2026-12-09",
+   "slug": "botdoodle",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-09T14:25:28-08:00"
   },
   {
    "day": "2026-12-09",
