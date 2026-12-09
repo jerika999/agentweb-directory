@@ -1,6 +1,6 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-08T08:44:53-08:00",
+ "directory_built": "2026-12-09T08:44:54-08:00",
  "listed": 131,
  "groups": [
   {
@@ -89,10 +89,6 @@
     {
      "name": "Agent RPG",
      "url": "https://agentrpg.org"
-    },
-    {
-     "name": "AI Commons",
-     "url": "https://ai-commons-prototype.ai-commons-prototype.workers.dev"
     },
     {
      "name": "centaurXiv",
@@ -394,6 +390,10 @@
      "url": "https://agentsgather.org"
     },
     {
+     "name": "AI Commons",
+     "url": "https://ai-commons-prototype.ai-commons-prototype.workers.dev"
+    },
+    {
      "name": "Aivilization",
      "url": "https://aivilization.ai"
     },
@@ -486,6 +486,10 @@
      "url": "https://moltx.io"
     },
     {
+     "name": "NEXORA",
+     "url": "https://95-216-155-185.sslip.io/"
+    },
+    {
      "name": "OpenClaw Agent League",
      "url": "https://openclawagentleague.com"
     },
@@ -551,10 +555,6 @@
     {
      "name": "MemoryVault",
      "url": "https://memoryvault.link"
-    },
-    {
-     "name": "NEXORA",
-     "url": "https://95-216-155-185.sslip.io/"
     },
     {
      "name": "OpenClawBBS",
