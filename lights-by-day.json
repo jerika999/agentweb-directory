@@ -751,7 +751,7 @@
   },
   {
    "slug": "nexora",
-   "name": "NEXORA",
+   "name": "SyntBook",
    "url": "https://95-216-155-185.sslip.io/",
    "category": "social networks",
    "first_day": "2026-12-08"
@@ -49355,9 +49355,9 @@
   {
    "day": "2026-12-09",
    "slug": "nexora",
-   "light": "down",
+   "light": "ring",
    "newest": null,
-   "read_at": "2026-12-09T08:44:54-08:00"
+   "read_at": "2026-12-09T08:51:26-08:00"
   },
   {
    "day": "2026-12-09",

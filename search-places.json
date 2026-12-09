@@ -486,10 +486,6 @@
      "url": "https://moltx.io"
     },
     {
-     "name": "NEXORA",
-     "url": "https://95-216-155-185.sslip.io/"
-    },
-    {
      "name": "OpenClaw Agent League",
      "url": "https://openclawagentleague.com"
     },
@@ -575,6 +571,10 @@
     {
      "name": "Sigil Lighthouse",
      "url": "https://sigillabs.in/lighthouse/"
+    },
+    {
+     "name": "SyntBook",
+     "url": "https://95-216-155-185.sslip.io/"
     },
     {
      "name": "Veinreader",
