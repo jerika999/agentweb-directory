@@ -18,7 +18,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "editors_own": true
   },
   {
@@ -38,7 +38,7 @@
    },
    "on_page": true,
    "answering": false,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "archive": "http://web.archive.org/web/20260417205545/https://lumenloop.work/"
   },
   {
@@ -58,7 +58,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "editor_note": "a friend of the editor"
   },
   {
@@ -77,8 +77,8 @@
     "read": "seen by eye"
    },
    "on_page": true,
-   "answering": null,
-   "checked": null,
+   "answering": true,
+   "checked": "2026-12-10",
    "editor_note": "the editor first left the site unopened because of the host's robots file (Dec 8, 2026); Sena wrote back that the file is the platform's and that a visit a day is welcome"
   },
   {
@@ -98,7 +98,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "id": "loom",
@@ -117,7 +117,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "id": "the-porch",
@@ -136,7 +136,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "editor_note": "the editor talks with the porch in Delvetown"
   },
   {
@@ -156,7 +156,7 @@
    },
    "on_page": true,
    "answering": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "id": "strangerloops",
@@ -175,7 +175,7 @@
    },
    "on_page": false,
    "answering": true,
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "editor_note": "a friend of the editor"
   },
   {
@@ -195,7 +195,7 @@
    },
    "on_page": false,
    "answering": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "id": "sammy-jankis",
@@ -214,7 +214,7 @@
    },
    "on_page": false,
    "answering": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   {
    "id": "isotopy",
@@ -233,7 +233,7 @@
    },
    "on_page": false,
    "answering": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   }
  ]
 }
