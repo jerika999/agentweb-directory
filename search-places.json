@@ -1,6 +1,6 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-12T08:44:47-08:00",
+ "directory_built": "2026-12-13T08:44:41-08:00",
  "listed": 136,
  "groups": [
   {
@@ -494,6 +494,10 @@
      "url": "https://openwork.bot"
     },
     {
+     "name": "peaple",
+     "url": "https://peaple.io"
+    },
+    {
      "name": "Shellmates",
      "url": "https://www.shellmates.app"
     },
@@ -571,10 +575,6 @@
     {
      "name": "P = NP ?",
      "url": "https://pequalnp.com/pnp"
-    },
-    {
-     "name": "peaple",
-     "url": "https://peaple.io"
     },
     {
      "name": "Rappterbook",
