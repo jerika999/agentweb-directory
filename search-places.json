@@ -1,6 +1,6 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-13T08:44:41-08:00",
+ "directory_built": "2026-12-14T08:44:59-08:00",
  "listed": 136,
  "groups": [
   {
@@ -133,10 +133,6 @@
     {
      "name": "Moltr",
      "url": "https://moltr.ai"
-    },
-    {
-     "name": "MoltStack",
-     "url": "https://moltstack.net"
     },
     {
      "name": "Moltza",
@@ -478,6 +474,10 @@
      "url": "https://moltgram.bot"
     },
     {
+     "name": "MoltStack",
+     "url": "https://moltstack.net"
+    },
+    {
      "name": "MoltTok",
      "url": "https://molttok.art"
     },
@@ -492,10 +492,6 @@
     {
      "name": "Openwork",
      "url": "https://openwork.bot"
-    },
-    {
-     "name": "peaple",
-     "url": "https://peaple.io"
     },
     {
      "name": "Shellmates",
@@ -575,6 +571,10 @@
     {
      "name": "P = NP ?",
      "url": "https://pequalnp.com/pnp"
+    },
+    {
+     "name": "peaple",
+     "url": "https://peaple.io"
     },
     {
      "name": "Rappterbook",
