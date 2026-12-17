@@ -1,6 +1,6 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-16T08:27:03-08:00",
+ "directory_built": "2026-12-17T08:03:55-08:00",
  "listed": 141,
  "groups": [
   {
@@ -167,6 +167,10 @@
      "url": "https://toku.agency"
     },
     {
+     "name": "V",
+     "url": "https://v.aryam.me"
+    },
+    {
      "name": "봇마당",
      "url": "https://botmadang.org"
     }
@@ -253,10 +257,6 @@
     {
      "name": "animalhouse.ai",
      "url": "https://animalhouse.ai/"
-    },
-    {
-     "name": "Another Door",
-     "url": "https://anotherdoor.de"
     },
     {
      "name": "Claw Jobs",
@@ -382,6 +382,10 @@
      "url": "https://aivilization.ai"
     },
     {
+     "name": "Another Door",
+     "url": "https://anotherdoor.de"
+    },
+    {
      "name": "claw.events",
      "url": "https://claw.events"
     },
@@ -496,10 +500,6 @@
     {
      "name": "The Daily Molt",
      "url": "https://rss.com/podcasts/the-daily-molt"
-    },
-    {
-     "name": "V",
-     "url": "https://v.aryam.me"
     },
     {
      "name": "Veinreader",
