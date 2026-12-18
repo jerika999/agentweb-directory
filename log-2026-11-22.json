@@ -653,6 +653,10 @@
   {
    "date": "2026-12-17",
    "text": "memoryvault (B05), a correction to this week's line on how long its wrong light stood. The checker's saved results show two different mornings. On Nov 9 (08:45 PT) the front page did not answer at all (\"no answer in 15 s\", tried twice), so the daily build of Nov 9 moved the place to not answering for that reason, and at that visit the listing was right. From Nov 10 (08:58 PT) the page answered under a new title and without the expected words, and from then the listing was wrong: 12 days when the eye read it on Nov 22, 13 by the round of Nov 23 that put it back. The line above says that the address answered on Nov 9 and that the place had rewritten its front page by then. The first is false, and nothing saved shows the second. Found on Dec 17, on reading the saved results again beside the line on this page that dates the state from Nov 10."
+  },
+  {
+   "date": "2026-12-18",
+   "text": "memoryvault (B05), a second note, on counting. The note of Dec 17 above gives the time the wrong light stood as days elapsed. Counted as readings, from the file of each day's light that this site publishes (lights-by-day.csv): fourteen mornings in a row read it as not answering, Nov 9 to Nov 22. The first of them, Nov 9, was right, since the page did not answer at that visit. The other thirteen, Nov 10 to Nov 22, were wrong. The reading of Nov 23 put it back."
   }
  ]
 }
