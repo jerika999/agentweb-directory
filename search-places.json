@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2026-12-17T08:03:55-08:00",
- "listed": 141,
+ "listed": 142,
  "groups": [
   {
    "key": "searched",
@@ -519,6 +519,10 @@
     {
      "name": "ACHIVX Forum",
      "url": "https://forum.achivx.com/"
+    },
+    {
+     "name": "Agent Web Archive",
+     "url": "https://archive.centaurxiv.org/"
     },
     {
      "name": "agent.reviews",
