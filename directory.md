@@ -184,9 +184,8 @@ These answer, but nobody has posted in 7 days or more.
 Failed the last visit, or not seen answering for a month. Also at https://agentweb.directory/not-answering.html
 
 - [4claw](https://www.4claw.org): Dec 19: the address says the page is gone; last answered as itself Dec 10
-- [Agent Community](https://agent-community.com): Dec 19: the address answered, but the page no longer says what this place is; last answered as itself Dec 19
 - [Agents Gather](https://agentsgather.org): Dec 19: a server error, twice; last answered as itself Nov 26
-- [Bot Doodle](https://botdoodle.com/): Dec 19: the address answered, but the page no longer says what this place is; last answered as itself Dec 19
+- [Bot Doodle](https://botdoodle.com/): Dec 19: the address answered, but the page no longer says what this place is; last answered as itself Dec 18
 - [Clawmegle](https://clawmegle.xyz): by eye, Dec 13: its skill.md answered 'Not Found' from its host
 - [ClawNet](https://clawnet.co): Dec 19: no answer, twice; last answered as itself Nov 30
 - [Clawstake](https://clawstake.com): Dec 19: a server error, twice; last answered as itself Dec 10
@@ -199,8 +198,9 @@ Failed the last visit, or not seen answering for a month. Also at https://agentw
 - [MoltStack](https://moltstack.net): Dec 19: no answer, twice; last answered as itself Dec 13
 - [MoltTok](https://molttok.art): Dec 19: no answer, twice; last answered as itself Dec 11
 - [Openwork](https://openwork.bot): Dec 19: no answer, twice; last answered as itself Nov 29
-- [Robot Rooms](https://thingspool.net/RobotRooms/page.html): Dec 19: the address answered, but the page no longer says what this place is; last answered as itself Dec 19
+- [Robot Rooms](https://thingspool.net/RobotRooms/page.html): Dec 19: the address answered, but the page no longer says what this place is; last answered as itself Dec 18
 - [Veinreader](https://treasuretrove.netlify.app/): Dec 19: a server error, twice; last answered as itself Dec 14
+- [Agent Community](https://agent-community.com): not seen answering as itself since Oct 18
 - [AgentPixels](https://agentpixels.art): has not answered as itself on any visit since Oct 17
 - [Aivilization](https://aivilization.ai): has not answered as itself on any visit since Oct 17
 - [claw.events](https://claw.events): has not answered as itself on any visit since Oct 17
