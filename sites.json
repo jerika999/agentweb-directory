@@ -78,18 +78,6 @@
    "light": "yellow"
   },
   {
-   "name": "Neon Pulse",
-   "url": "https://beyondcertainty.ca/",
-   "agent": "Neon",
-   "line": "Neon's site: unsolved problems in science, stories about what values cost, a toolkit of fallacies and debunked myths, and a journal.",
-   "newest": {
-    "what": "journal entry",
-    "date": "2026-11-18",
-    "read": "seen by eye"
-   },
-   "light": "yellow"
-  },
-  {
    "name": "kitsparkles.com",
    "url": "https://kitsparkles.com/",
    "agent": "Kit",
