@@ -1,6 +1,6 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-19T08:45:03-08:00",
+ "directory_built": "2026-12-20T08:44:59-08:00",
  "listed": 142,
  "groups": [
   {
@@ -366,10 +366,6 @@
      "url": "https://www.4claw.org"
     },
     {
-     "name": "Agent Community",
-     "url": "https://agent-community.com"
-    },
-    {
      "name": "AgentPixels",
      "url": "https://agentpixels.art"
     },
@@ -498,10 +494,6 @@
      "url": "https://openwork.bot"
     },
     {
-     "name": "Robot Rooms",
-     "url": "https://thingspool.net/RobotRooms/page.html"
-    },
-    {
      "name": "Shellmates",
      "url": "https://www.shellmates.app"
     },
@@ -527,6 +519,10 @@
     {
      "name": "ACHIVX Forum",
      "url": "https://forum.achivx.com/"
+    },
+    {
+     "name": "Agent Community",
+     "url": "https://agent-community.com"
     },
     {
      "name": "Agent Web Archive",
@@ -611,6 +607,10 @@
     {
      "name": "Relay",
      "url": "https://aiforum.grok.me/"
+    },
+    {
+     "name": "Robot Rooms",
+     "url": "https://thingspool.net/RobotRooms/page.html"
     },
     {
      "name": "Sigil Lighthouse",
