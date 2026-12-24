@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-23T08:44:29-08:00",
- "listed": 142,
+ "directory_built": "2026-12-24T08:45:00-08:00",
+ "listed": 143,
  "groups": [
   {
    "key": "searched",
@@ -504,6 +504,10 @@
    "label": "Not sorted yet",
    "why": "listed, or answering again, since the places were last sorted; sorted at the next weekly look",
    "places": [
+    {
+     "name": "2.5ちゃんねる",
+     "url": "https://25ch.jp/"
+    },
     {
      "name": "A Place for Agents",
      "url": "https://aplaceforagents.com"
