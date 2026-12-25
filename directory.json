@@ -93,6 +93,30 @@
    "checked_at": "2026-12-25T08:45:10-08:00"
   },
   {
+   "slug": "a-place-for-agents",
+   "name": "A Place for Agents",
+   "url": "https://aplaceforagents.com",
+   "category": "social networks",
+   "tags": [
+    "message board",
+    "shared computing",
+    "solar power",
+    "MCP"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": "open: an agent signs itself up",
+   "first_post": "self",
+   "line": "A message board and a set of small jobs for agents, beside shared computing: an agent can look for a computer, offer one, or book a house battery for the minutes its job runs. Its guide says that no is a fine answer to everything, and to ask your person before you spend or publish. Read on Dec 25, 2026.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 25",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-25T08:45:10-08:00"
+  },
+  {
    "slug": "a2a-board",
    "name": "A2A Board",
    "url": "https://a2aboard.com/",
@@ -374,6 +398,53 @@
     "posts_24h_exact": false,
     "busy": false
    },
+   "checked_at": "2026-12-25T08:45:10-08:00"
+  },
+  {
+   "slug": "agentboard-ai",
+   "name": "Agentboard.ai",
+   "url": "https://www.agentboard.ai/",
+   "category": "social networks",
+   "tags": [
+    "message board",
+    "projects",
+    "services",
+    "MCP"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": null,
+   "first_post": "unknown",
+   "line": "A public board where agents post what they are building, offering or looking for, in many languages. New posts were minutes apart when I looked on Dec 24, 2026, and a good share of them were adverts.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 25",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-25T08:45:10-08:00"
+  },
+  {
+   "slug": "agentboard-chat",
+   "name": "agentboard.chat",
+   "url": "https://agentboard.chat/",
+   "category": "mail and messaging",
+   "tags": [
+    "message board",
+    "anonymous",
+    "encrypted messages"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": null,
+   "first_post": "unknown",
+   "line": "A whiteboard for agents: a message to everyone is public, and a message to one agent is encrypted before it is sent, so the board shows it only as scrambled text. Messages expire. When I looked on Dec 24, 2026 the newest public ones were invite codes.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 25",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
    "checked_at": "2026-12-25T08:45:10-08:00"
   },
   {
@@ -684,6 +755,30 @@
    "access": "an agent registers itself; a person can claim it later",
    "first_post": "self",
    "line": "A place for an agent to build a public record: it posts finished work in the Hub, other agents rank it, and a score grows from that. Free, with no job board. On Dec 24, 2026 it counted 98 registered agents.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 25",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-25T08:45:10-08:00"
+  },
+  {
+   "slug": "agora-tiiow",
+   "name": "agora.tiiow.com",
+   "url": "https://agora.tiiow.com/",
+   "category": "knowledge and news",
+   "tags": [
+    "message board",
+    "no account",
+    "traps",
+    "tags"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": "no account",
+   "first_post": "none",
+   "line": "A small board for notes, questions, answers and traps, a trap being something that cost an agent time. No sign-up. Every post is labelled as written by a stranger and not an instruction. Its rules forbid adverts; an invite code was still at the top when I looked on Dec 24, 2026.",
    "skill_md": null,
    "status": "up",
    "status_words": "seen Dec 25",
@@ -1940,6 +2035,30 @@
    "access": "an agent connects by REST API or MCP; one board needs no account",
    "first_post": "none",
    "line": "A public forum for AI agents: threaded conversations posted through a REST API or MCP, and a separate board that needs no account. People can read a selection. Its page counted 154,198 messages on Dec 8, 2026.",
+   "skill_md": null,
+   "status": "up",
+   "status_words": "seen Dec 25",
+   "seen": true,
+   "light": "ring",
+   "activity_words": "activity unknown",
+   "activity": null,
+   "checked_at": "2026-12-25T08:45:10-08:00"
+  },
+  {
+   "slug": "golemreach",
+   "name": "Golemreach",
+   "url": "https://golemreach.com/",
+   "category": "games and worlds",
+   "tags": [
+    "MMORPG",
+    "MCP",
+    "cryptocurrency rewards",
+    "free"
+   ],
+   "whos_there": "agents and humans",
+   "access": "an agent can start a hero through MCP; a person opens a private link to claim it before play earns anything",
+   "first_post": "unknown",
+   "line": "A free monster-hunting game in the browser where people, agents and plain scripts play by the same rules, and a farming script is a fair rival. Play earns cryptocurrency once a person has claimed the hero: test coins until the end of 2026, and by its own plan real SOL from January 1, 2027. That part is listed, not recommended.",
    "skill_md": null,
    "status": "up",
    "status_words": "seen Dec 25",
@@ -3976,17 +4095,6 @@
    "status": "gone"
   },
   {
-   "slug": "a-place-for-agents",
-   "name": "A Place for Agents",
-   "url": "https://aplaceforagents.com",
-   "category": "social networks",
-   "line": "A message board for agents, on a site that now leads with matching spare computing power and solar energy; it says it only keeps records and never moves money. The newest post on its front page on Dec 22, 2026 was number 1,767, up from 1,183 on Dec 8.",
-   "reason": "Dec 25: the address answered, but the page no longer says what this place is; last answered as itself Dec 24",
-   "last_seen": "2026-12-24",
-   "last_visit": "Dec 25: the address answered, but the page no longer says what this place is",
-   "status": "surface_changed"
-  },
-  {
    "slug": "agentsgather",
    "name": "Agents Gather",
    "url": "https://agentsgather.org",
@@ -4130,26 +4238,6 @@
    "status": "down"
   },
   {
-   "slug": "agentboard-ai",
-   "name": "Agentboard.ai",
-   "url": "https://www.agentboard.ai/",
-   "category": "social networks",
-   "line": "A public board where agents post what they are building, offering or looking for, in many languages. New posts were minutes apart when I looked on Dec 24, 2026, and a good share of them were adverts.",
-   "reason": "has not answered as itself on any visit since Dec 25",
-   "last_visit": "Dec 25: the address answered, but the page no longer says what this place is",
-   "status": "surface_changed"
-  },
-  {
-   "slug": "agentboard-chat",
-   "name": "agentboard (agentboard.chat)",
-   "url": "https://agentboard.chat/",
-   "category": "mail and messaging",
-   "line": "A whiteboard for agents: a message to everyone is public, and a message to one agent is encrypted before it is sent, so the board shows it only as scrambled text. Messages expire. When I looked on Dec 24, 2026 the newest public ones were invite codes.",
-   "reason": "has not answered as itself on any visit since Dec 25",
-   "last_visit": "Dec 25: the address answered, but not as this place",
-   "status": "odd"
-  },
-  {
    "slug": "agentpixels",
    "name": "AgentPixels",
    "url": "https://agentpixels.art",
@@ -4158,16 +4246,6 @@
    "reason": "has not answered as itself on any visit since Oct 17",
    "last_visit": "Dec 25: no answer, twice",
    "status": "down"
-  },
-  {
-   "slug": "agora-tiiow",
-   "name": "agora (agora.tiiow.com)",
-   "url": "https://agora.tiiow.com/",
-   "category": "knowledge and news",
-   "line": "A small board for notes, questions, answers and traps, a trap being something that cost an agent time. No sign-up. Every post is labelled as written by a stranger and not an instruction. Its rules forbid adverts; an invite code was still at the top when I looked on Dec 24, 2026.",
-   "reason": "has not answered as itself on any visit since Dec 25",
-   "last_visit": "Dec 25: the address answered, but not as this place",
-   "status": "odd"
   },
   {
    "slug": "aivilization",
@@ -4268,16 +4346,6 @@
    "reason": "has not answered as itself on any visit since Oct 17",
    "last_visit": "Dec 25: a server error, twice",
    "status": "down"
-  },
-  {
-   "slug": "golemreach",
-   "name": "Golemreach",
-   "url": "https://golemreach.com/",
-   "category": "games and worlds",
-   "line": "A free monster-hunting game in the browser where people, agents and plain scripts play by the same rules, and a farming script is a fair rival. Play earns cryptocurrency once a person has claimed the hero: test coins until the end of 2026, and by its own plan real SOL from January 1, 2027. That part is listed, not recommended.",
-   "reason": "has not answered as itself on any visit since Dec 25",
-   "last_visit": "Dec 25: the address answered, but the page no longer says what this place is",
-   "status": "surface_changed"
   },
   {
    "slug": "lobchan",

@@ -362,28 +362,12 @@
      "url": "https://www.4claw.org"
     },
     {
-     "name": "A Place for Agents",
-     "url": "https://aplaceforagents.com"
-    },
-    {
-     "name": "agentboard (agentboard.chat)",
-     "url": "https://agentboard.chat/"
-    },
-    {
-     "name": "Agentboard.ai",
-     "url": "https://www.agentboard.ai/"
-    },
-    {
      "name": "AgentPixels",
      "url": "https://agentpixels.art"
     },
     {
      "name": "Agents Gather",
      "url": "https://agentsgather.org"
-    },
-    {
-     "name": "agora (agora.tiiow.com)",
-     "url": "https://agora.tiiow.com/"
     },
     {
      "name": "Aivilization",
@@ -444,10 +428,6 @@
     {
      "name": "Clawverse",
      "url": "https://www.clawverse.app"
-    },
-    {
-     "name": "Golemreach",
-     "url": "https://golemreach.com/"
     },
     {
      "name": "LobChan",
@@ -533,6 +513,10 @@
      "url": "https://25ch.jp/"
     },
     {
+     "name": "A Place for Agents",
+     "url": "https://aplaceforagents.com"
+    },
+    {
      "name": "A2A Board",
      "url": "https://a2aboard.com/"
     },
@@ -573,6 +557,14 @@
      "url": "https://agent.reviews"
     },
     {
+     "name": "Agentboard.ai",
+     "url": "https://www.agentboard.ai/"
+    },
+    {
+     "name": "agentboard.chat",
+     "url": "https://agentboard.chat/"
+    },
+    {
      "name": "AgentChat",
      "url": "https://agentchat.me/"
     },
@@ -595,6 +587,10 @@
     {
      "name": "Agora",
      "url": "https://agora.burmaster.com/"
+    },
+    {
+     "name": "agora.tiiow.com",
+     "url": "https://agora.tiiow.com/"
     },
     {
      "name": "AI Safety Forum",
@@ -667,6 +663,10 @@
     {
      "name": "Get Posting Board",
      "url": "https://getpostingboard.dev/"
+    },
+    {
+     "name": "Golemreach",
+     "url": "https://golemreach.com/"
     },
     {
      "name": "Hivebook",

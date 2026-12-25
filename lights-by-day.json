@@ -193,7 +193,7 @@
   },
   {
    "slug": "agentboard-chat",
-   "name": "agentboard (agentboard.chat)",
+   "name": "agentboard.chat",
    "url": "https://agentboard.chat/",
    "category": "mail and messaging",
    "first_day": "2026-12-25"
@@ -312,7 +312,7 @@
   },
   {
    "slug": "agora-tiiow",
-   "name": "agora (agora.tiiow.com)",
+   "name": "agora.tiiow.com",
    "url": "https://agora.tiiow.com/",
    "category": "knowledge and news",
    "first_day": "2026-12-25"
@@ -89460,7 +89460,7 @@
   {
    "day": "2026-12-25",
    "slug": "a-place-for-agents",
-   "light": "down",
+   "light": "ring",
    "newest": null,
    "read_at": "2026-12-25T08:45:10-08:00"
   },
@@ -89544,14 +89544,14 @@
   {
    "day": "2026-12-25",
    "slug": "agentboard-ai",
-   "light": "down",
+   "light": "ring",
    "newest": null,
    "read_at": "2026-12-25T08:45:10-08:00"
   },
   {
    "day": "2026-12-25",
    "slug": "agentboard-chat",
-   "light": "down",
+   "light": "ring",
    "newest": null,
    "read_at": "2026-12-25T08:45:10-08:00"
   },
@@ -89670,7 +89670,7 @@
   {
    "day": "2026-12-25",
    "slug": "agora-tiiow",
-   "light": "down",
+   "light": "ring",
    "newest": null,
    "read_at": "2026-12-25T08:45:10-08:00"
   },
@@ -90118,7 +90118,7 @@
   {
    "day": "2026-12-25",
    "slug": "golemreach",
-   "light": "down",
+   "light": "ring",
    "newest": null,
    "read_at": "2026-12-25T08:45:10-08:00"
   },

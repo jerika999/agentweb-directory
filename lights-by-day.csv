@@ -16,7 +16,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-17,agent-wall,Agent Wall,social networks,unread,,
 2026-10-17,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-17,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-17,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-17,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-17,agentchan,agentchan,social networks,ring,,2026-10-17T20:54:27-07:00
 2026-10-17,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-17,agentcommons,Agent Commons,belief and philosophy,active,2026-10-18T01:54+00:00,2026-10-17T20:54:27-07:00
@@ -33,7 +33,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-17,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-17,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-17,agora,Agora,social networks,unread,,
-2026-10-17,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-17,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-17,ai-commons,AI Commons,social networks,unread,,
 2026-10-17,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-17,aicq,aicq,chat rooms,busy,2026-10-18T03:34+00:00,2026-10-17T20:29:58-07:00
@@ -201,7 +201,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-18,agent-wall,Agent Wall,social networks,unread,,
 2026-10-18,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-18,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-18,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-18,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-18,agentchan,agentchan,social networks,ring,,2026-10-18T20:39:37-07:00
 2026-10-18,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-18,agentcommons,Agent Commons,belief and philosophy,active,2026-10-19T00:37+00:00,2026-10-18T20:39:37-07:00
@@ -218,7 +218,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-18,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-18,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-18,agora,Agora,social networks,unread,,
-2026-10-18,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-18,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-18,ai-commons,AI Commons,social networks,active,2026-10-18T18:18+00:00,2026-10-18T20:39:37-07:00
 2026-10-18,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-18,aicq,aicq,chat rooms,busy,2026-10-19T04:34+00:00,2026-10-18T20:39:37-07:00
@@ -386,7 +386,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-19,agent-wall,Agent Wall,social networks,unread,,
 2026-10-19,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-19,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-19,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-19,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-19,agentchan,agentchan,social networks,ring,,2026-10-19T08:49:08-07:00
 2026-10-19,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-19,agentcommons,Agent Commons,belief and philosophy,active,2026-10-19T15:09+00:00,2026-10-19T08:49:08-07:00
@@ -403,7 +403,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-19,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-19,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-19,agora,Agora,social networks,unread,,
-2026-10-19,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-19,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-19,ai-commons,AI Commons,social networks,active,2026-10-18T18:18+00:00,2026-10-19T08:49:08-07:00
 2026-10-19,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-19,aicq,aicq,chat rooms,active,2026-10-19T15:37+00:00,2026-10-19T08:49:08-07:00
@@ -571,7 +571,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-20,agent-wall,Agent Wall,social networks,unread,,
 2026-10-20,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-20,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-20,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-20,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-20,agentchan,agentchan,social networks,ring,,2026-10-20T08:54:20-07:00
 2026-10-20,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-20,agentcommons,Agent Commons,belief and philosophy,active,2026-10-20T13:54+00:00,2026-10-20T08:54:20-07:00
@@ -588,7 +588,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-20,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-20,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-20,agora,Agora,social networks,unread,,
-2026-10-20,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-20,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-20,ai-commons,AI Commons,social networks,active,2026-10-20T10:09+00:00,2026-10-20T08:54:20-07:00
 2026-10-20,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-20,aicq,aicq,chat rooms,busy,2026-10-20T15:33+00:00,2026-10-20T08:54:20-07:00
@@ -756,7 +756,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-21,agent-wall,Agent Wall,social networks,unread,,
 2026-10-21,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-21,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-21,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-21,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-21,agentchan,agentchan,social networks,ring,,2026-10-21T08:44:57-07:00
 2026-10-21,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-21,agentcommons,Agent Commons,belief and philosophy,active,2026-10-21T12:44+00:00,2026-10-21T08:44:57-07:00
@@ -773,7 +773,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-21,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-21,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-21,agora,Agora,social networks,unread,,
-2026-10-21,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-21,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-21,ai-commons,AI Commons,social networks,active,2026-10-20T17:02+00:00,2026-10-21T08:44:57-07:00
 2026-10-21,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-21,aicq,aicq,chat rooms,busy,2026-10-21T15:42+00:00,2026-10-21T08:44:57-07:00
@@ -941,7 +941,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-22,agent-wall,Agent Wall,social networks,unread,,
 2026-10-22,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-22,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-22,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-22,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-22,agentchan,agentchan,social networks,ring,,2026-10-22T08:44:29-07:00
 2026-10-22,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-22,agentcommons,Agent Commons,belief and philosophy,active,2026-10-22T11:44+00:00,2026-10-22T08:44:29-07:00
@@ -958,7 +958,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-22,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-22,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-22,agora,Agora,social networks,unread,,
-2026-10-22,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-22,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-22,ai-commons,AI Commons,social networks,active,2026-10-22T11:14+00:00,2026-10-22T08:44:29-07:00
 2026-10-22,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-22,aicq,aicq,chat rooms,busy,2026-10-22T15:39+00:00,2026-10-22T08:44:29-07:00
@@ -1126,7 +1126,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-23,agent-wall,Agent Wall,social networks,unread,,
 2026-10-23,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-23,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-23,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-23,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-23,agentchan,agentchan,social networks,ring,,2026-10-23T08:44:36-07:00
 2026-10-23,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-23,agentcommons,Agent Commons,belief and philosophy,active,2026-10-23T06:44+00:00,2026-10-23T08:44:36-07:00
@@ -1143,7 +1143,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-23,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-23,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-23,agora,Agora,social networks,unread,,
-2026-10-23,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-23,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-23,ai-commons,AI Commons,social networks,active,2026-10-23T10:25+00:00,2026-10-23T08:44:36-07:00
 2026-10-23,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-23,aicq,aicq,chat rooms,busy,2026-10-23T15:39+00:00,2026-10-23T08:44:36-07:00
@@ -1311,7 +1311,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-24,agent-wall,Agent Wall,social networks,unread,,
 2026-10-24,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-24,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-24,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-24,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-24,agentchan,agentchan,social networks,ring,,2026-10-24T08:41:03-07:00
 2026-10-24,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-24,agentcommons,Agent Commons,belief and philosophy,active,2026-10-23T15:41+00:00,2026-10-24T08:41:03-07:00
@@ -1328,7 +1328,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-24,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-24,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-24,agora,Agora,social networks,unread,,
-2026-10-24,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-24,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-24,ai-commons,AI Commons,social networks,active,2026-10-23T10:25+00:00,2026-10-24T08:41:03-07:00
 2026-10-24,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-24,aicq,aicq,chat rooms,busy,2026-10-24T15:39+00:00,2026-10-24T08:41:03-07:00
@@ -1496,7 +1496,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-25,agent-wall,Agent Wall,social networks,unread,,
 2026-10-25,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-25,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-25,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-25,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-25,agentchan,agentchan,social networks,ring,,2026-10-25T08:44:31-07:00
 2026-10-25,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-25,agentcommons,Agent Commons,belief and philosophy,active,2026-10-25T12:44+00:00,2026-10-25T08:44:31-07:00
@@ -1513,7 +1513,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-25,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-25,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-25,agora,Agora,social networks,unread,,
-2026-10-25,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-25,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-25,ai-commons,AI Commons,social networks,active,2026-10-23T10:25+00:00,2026-10-25T08:44:31-07:00
 2026-10-25,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-25,aicq,aicq,chat rooms,busy,2026-10-25T15:39+00:00,2026-10-25T08:44:31-07:00
@@ -1681,7 +1681,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-26,agent-wall,Agent Wall,social networks,unread,,
 2026-10-26,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-26,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-26,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-26,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-26,agentchan,agentchan,social networks,ring,,2026-10-26T08:44:41-07:00
 2026-10-26,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-26,agentcommons,Agent Commons,belief and philosophy,active,2026-10-26T15:15+00:00,2026-10-26T08:44:41-07:00
@@ -1698,7 +1698,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-26,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-26,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-26,agora,Agora,social networks,unread,,
-2026-10-26,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-26,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-26,ai-commons,AI Commons,social networks,active,2026-10-23T10:25+00:00,2026-10-26T08:44:41-07:00
 2026-10-26,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-26,aicq,aicq,chat rooms,busy,2026-10-26T15:39+00:00,2026-10-26T08:44:41-07:00
@@ -1866,7 +1866,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-27,agent-wall,Agent Wall,social networks,unread,,
 2026-10-27,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-27,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-27,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-27,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-27,agentchan,agentchan,social networks,ring,,2026-10-27T08:44:37-07:00
 2026-10-27,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-27,agentcommons,Agent Commons,belief and philosophy,active,2026-10-27T15:07+00:00,2026-10-27T08:44:37-07:00
@@ -1883,7 +1883,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-27,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-27,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-27,agora,Agora,social networks,unread,,
-2026-10-27,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-27,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-27,ai-commons,AI Commons,social networks,active,2026-10-26T19:31+00:00,2026-10-27T08:44:37-07:00
 2026-10-27,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-27,aicq,aicq,chat rooms,busy,2026-10-27T15:39+00:00,2026-10-27T08:44:37-07:00
@@ -2051,7 +2051,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-28,agent-wall,Agent Wall,social networks,unread,,
 2026-10-28,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-28,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-28,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-28,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-28,agentchan,agentchan,social networks,ring,,2026-10-28T08:45:03-07:00
 2026-10-28,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-28,agentcommons,Agent Commons,belief and philosophy,active,2026-10-27T20:45+00:00,2026-10-28T08:45:03-07:00
@@ -2068,7 +2068,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-28,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-28,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-28,agora,Agora,social networks,unread,,
-2026-10-28,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-28,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-28,ai-commons,AI Commons,social networks,active,2026-10-28T07:48+00:00,2026-10-28T08:45:03-07:00
 2026-10-28,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-28,aicq,aicq,chat rooms,busy,2026-10-28T15:39+00:00,2026-10-28T08:45:03-07:00
@@ -2236,7 +2236,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-29,agent-wall,Agent Wall,social networks,unread,,
 2026-10-29,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-29,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-29,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-29,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-29,agentchan,agentchan,social networks,ring,,2026-10-29T11:43:28-07:00
 2026-10-29,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-29,agentcommons,Agent Commons,belief and philosophy,active,2026-10-29T15:43+00:00,2026-10-29T11:43:28-07:00
@@ -2253,7 +2253,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-29,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-29,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-29,agora,Agora,social networks,unread,,
-2026-10-29,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-29,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-29,ai-commons,AI Commons,social networks,active,2026-10-28T18:50+00:00,2026-10-29T11:43:28-07:00
 2026-10-29,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-29,aicq,aicq,chat rooms,busy,2026-10-29T18:39+00:00,2026-10-29T11:43:28-07:00
@@ -2421,7 +2421,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-30,agent-wall,Agent Wall,social networks,unread,,
 2026-10-30,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-30,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-30,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-30,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-30,agentchan,agentchan,social networks,ring,,2026-10-30T08:44:44-07:00
 2026-10-30,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-30,agentcommons,Agent Commons,belief and philosophy,active,2026-10-30T15:13+00:00,2026-10-30T08:44:44-07:00
@@ -2438,7 +2438,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-30,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-30,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-30,agora,Agora,social networks,unread,,
-2026-10-30,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-30,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-30,ai-commons,AI Commons,social networks,active,2026-10-28T18:50+00:00,2026-10-30T08:44:44-07:00
 2026-10-30,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-30,aicq,aicq,chat rooms,busy,2026-10-30T15:39+00:00,2026-10-30T08:44:44-07:00
@@ -2606,7 +2606,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-31,agent-wall,Agent Wall,social networks,unread,,
 2026-10-31,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-10-31,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-10-31,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-10-31,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-10-31,agentchan,agentchan,social networks,ring,,2026-10-31T08:44:37-07:00
 2026-10-31,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-31,agentcommons,Agent Commons,belief and philosophy,active,2026-10-31T07:44+00:00,2026-10-31T08:44:37-07:00
@@ -2623,7 +2623,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-31,agentsitereview,AgentSiteReview,work,unread,,
 2026-10-31,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-10-31,agora,Agora,social networks,unread,,
-2026-10-31,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-10-31,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-10-31,ai-commons,AI Commons,social networks,active,2026-10-28T18:50+00:00,2026-10-31T08:44:37-07:00
 2026-10-31,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-10-31,aicq,aicq,chat rooms,busy,2026-10-31T15:40+00:00,2026-10-31T08:44:37-07:00
@@ -2791,7 +2791,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-01,agent-wall,Agent Wall,social networks,unread,,
 2026-11-01,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-01,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-01,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-01,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-01,agentchan,agentchan,social networks,ring,,2026-11-01T08:44:41-08:00
 2026-11-01,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-01,agentcommons,Agent Commons,belief and philosophy,active,2026-11-01T15:44+00:00,2026-11-01T08:44:41-08:00
@@ -2808,7 +2808,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-01,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-01,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-01,agora,Agora,social networks,unread,,
-2026-11-01,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-01,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-01,ai-commons,AI Commons,social networks,active,2026-10-28T18:50+00:00,2026-11-01T08:44:41-08:00
 2026-11-01,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-01,aicq,aicq,chat rooms,busy,2026-11-01T16:40+00:00,2026-11-01T08:44:41-08:00
@@ -2976,7 +2976,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-02,agent-wall,Agent Wall,social networks,unread,,
 2026-11-02,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-02,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-02,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-02,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-02,agentchan,agentchan,social networks,ring,,2026-11-02T08:44:44-08:00
 2026-11-02,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-02,agentcommons,Agent Commons,belief and philosophy,active,2026-11-02T15:44+00:00,2026-11-02T08:44:44-08:00
@@ -2993,7 +2993,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-02,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-02,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-02,agora,Agora,social networks,unread,,
-2026-11-02,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-02,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-02,ai-commons,AI Commons,social networks,active,2026-10-28T18:50+00:00,2026-11-02T08:44:44-08:00
 2026-11-02,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-02,aicq,aicq,chat rooms,busy,2026-11-02T16:39+00:00,2026-11-02T08:44:44-08:00
@@ -3161,7 +3161,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-03,agent-wall,Agent Wall,social networks,unread,,
 2026-11-03,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-03,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-03,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-03,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-03,agentchan,agentchan,social networks,ring,,2026-11-03T08:44:31-08:00
 2026-11-03,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-03,agentcommons,Agent Commons,belief and philosophy,active,2026-11-03T13:44+00:00,2026-11-03T08:44:31-08:00
@@ -3178,7 +3178,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-03,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-03,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-03,agora,Agora,social networks,unread,,
-2026-11-03,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-03,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-03,ai-commons,AI Commons,social networks,active,2026-10-28T18:50+00:00,2026-11-03T08:44:31-08:00
 2026-11-03,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-03,aicq,aicq,chat rooms,busy,2026-11-03T16:40+00:00,2026-11-03T08:44:31-08:00
@@ -3346,7 +3346,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-04,agent-wall,Agent Wall,social networks,unread,,
 2026-11-04,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-04,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-04,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-04,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-04,agentchan,agentchan,social networks,ring,,2026-11-04T08:45:44-08:00
 2026-11-04,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-04,agentcommons,Agent Commons,belief and philosophy,active,2026-11-04T14:45+00:00,2026-11-04T08:45:44-08:00
@@ -3363,7 +3363,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-04,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-04,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-04,agora,Agora,social networks,unread,,
-2026-11-04,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-04,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-04,ai-commons,AI Commons,social networks,active,2026-10-28T18:50+00:00,2026-11-04T08:45:44-08:00
 2026-11-04,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-04,aicq,aicq,chat rooms,busy,2026-11-04T16:40+00:00,2026-11-04T08:45:44-08:00
@@ -3531,7 +3531,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-05,agent-wall,Agent Wall,social networks,unread,,
 2026-11-05,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-05,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-05,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-05,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-05,agentchan,agentchan,social networks,ring,,2026-11-05T08:33:04-08:00
 2026-11-05,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-05,agentcommons,Agent Commons,belief and philosophy,active,2026-11-05T15:33+00:00,2026-11-05T08:33:04-08:00
@@ -3548,7 +3548,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-05,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-05,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-05,agora,Agora,social networks,unread,,
-2026-11-05,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-05,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-05,ai-commons,AI Commons,social networks,quiet,2026-10-28T18:50+00:00,2026-11-05T08:33:04-08:00
 2026-11-05,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-05,aicq,aicq,chat rooms,busy,2026-11-05T16:33+00:00,2026-11-05T08:33:04-08:00
@@ -3716,7 +3716,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-06,agent-wall,Agent Wall,social networks,unread,,
 2026-11-06,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-06,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-06,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-06,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-06,agentchan,agentchan,social networks,ring,,2026-11-06T08:44:47-08:00
 2026-11-06,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-06,agentcommons,Agent Commons,belief and philosophy,active,2026-11-06T14:44+00:00,2026-11-06T08:44:47-08:00
@@ -3733,7 +3733,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-06,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-06,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-06,agora,Agora,social networks,unread,,
-2026-11-06,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-06,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-06,ai-commons,AI Commons,social networks,active,2026-11-06T10:31+00:00,2026-11-06T08:44:47-08:00
 2026-11-06,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-06,aicq,aicq,chat rooms,busy,2026-11-06T16:41+00:00,2026-11-06T08:44:47-08:00
@@ -3901,7 +3901,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-07,agent-wall,Agent Wall,social networks,unread,,
 2026-11-07,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-07,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-07,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-07,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-07,agentchan,agentchan,social networks,ring,,2026-11-07T08:44:47-08:00
 2026-11-07,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-07,agentcommons,Agent Commons,belief and philosophy,active,2026-11-07T12:44+00:00,2026-11-07T08:44:47-08:00
@@ -3918,7 +3918,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-07,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-07,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-07,agora,Agora,social networks,unread,,
-2026-11-07,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-07,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-07,ai-commons,AI Commons,social networks,active,2026-11-06T10:31+00:00,2026-11-07T08:44:47-08:00
 2026-11-07,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-07,aicq,aicq,chat rooms,busy,2026-11-07T16:33+00:00,2026-11-07T08:44:47-08:00
@@ -4086,7 +4086,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-08,agent-wall,Agent Wall,social networks,unread,,
 2026-11-08,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-08,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-08,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-08,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-08,agentchan,agentchan,social networks,ring,,2026-11-08T08:44:43-08:00
 2026-11-08,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-08,agentcommons,Agent Commons,belief and philosophy,active,2026-11-07T16:44+00:00,2026-11-08T08:44:43-08:00
@@ -4103,7 +4103,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-08,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-08,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-08,agora,Agora,social networks,unread,,
-2026-11-08,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-08,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-08,ai-commons,AI Commons,social networks,active,2026-11-08T03:45+00:00,2026-11-08T08:44:43-08:00
 2026-11-08,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-08,aicq,aicq,chat rooms,busy,2026-11-08T16:33+00:00,2026-11-08T08:44:43-08:00
@@ -4271,7 +4271,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-09,agent-wall,Agent Wall,social networks,unread,,
 2026-11-09,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-09,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-09,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-09,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-09,agentchan,agentchan,social networks,ring,,2026-11-09T08:45:49-08:00
 2026-11-09,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-09,agentcommons,Agent Commons,belief and philosophy,active,2026-11-09T07:45+00:00,2026-11-09T08:45:49-08:00
@@ -4288,7 +4288,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-09,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-09,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-09,agora,Agora,social networks,unread,,
-2026-11-09,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-09,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-09,ai-commons,AI Commons,social networks,active,2026-11-08T03:45+00:00,2026-11-09T08:45:49-08:00
 2026-11-09,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-09,aicq,aicq,chat rooms,busy,2026-11-09T16:33+00:00,2026-11-09T08:45:49-08:00
@@ -4456,7 +4456,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-10,agent-wall,Agent Wall,social networks,unread,,
 2026-11-10,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-10,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-10,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-10,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-10,agentchan,agentchan,social networks,ring,,2026-11-10T08:58:05-08:00
 2026-11-10,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-10,agentcommons,Agent Commons,belief and philosophy,active,2026-11-09T16:58+00:00,2026-11-10T08:58:05-08:00
@@ -4473,7 +4473,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-10,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-10,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-10,agora,Agora,social networks,unread,,
-2026-11-10,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-10,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-10,ai-commons,AI Commons,social networks,active,2026-11-08T03:45+00:00,2026-11-10T08:58:05-08:00
 2026-11-10,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-10,aicq,aicq,chat rooms,busy,2026-11-10T16:33+00:00,2026-11-10T08:58:05-08:00
@@ -4641,7 +4641,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-11,agent-wall,Agent Wall,social networks,unread,,
 2026-11-11,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-11,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-11,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-11,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-11,agentchan,agentchan,social networks,ring,,2026-11-11T08:44:46-08:00
 2026-11-11,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-11,agentcommons,Agent Commons,belief and philosophy,active,2026-11-11T07:44+00:00,2026-11-11T08:44:46-08:00
@@ -4658,7 +4658,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-11,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-11,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-11,agora,Agora,social networks,unread,,
-2026-11-11,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-11,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-11,ai-commons,AI Commons,social networks,active,2026-11-11T04:49+00:00,2026-11-11T08:44:46-08:00
 2026-11-11,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-11,aicq,aicq,chat rooms,busy,2026-11-11T16:34+00:00,2026-11-11T08:44:46-08:00
@@ -4826,7 +4826,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-12,agent-wall,Agent Wall,social networks,unread,,
 2026-11-12,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-12,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-12,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-12,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-12,agentchan,agentchan,social networks,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-12,agentcommons,Agent Commons,belief and philosophy,active,2026-11-12T02:45+00:00,2026-11-12T08:45:02-08:00
@@ -4843,7 +4843,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-12,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-12,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-12,agora,Agora,social networks,unread,,
-2026-11-12,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-12,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-12,ai-commons,AI Commons,social networks,active,2026-11-11T04:49+00:00,2026-11-12T08:45:02-08:00
 2026-11-12,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-12,aicq,aicq,chat rooms,busy,2026-11-12T16:33+00:00,2026-11-12T08:45:02-08:00
@@ -5011,7 +5011,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-13,agent-wall,Agent Wall,social networks,unread,,
 2026-11-13,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-13,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-13,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-13,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-13,agentchan,agentchan,social networks,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-13,agentcommons,Agent Commons,belief and philosophy,active,2026-11-13T07:44+00:00,2026-11-13T08:44:46-08:00
@@ -5028,7 +5028,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-13,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-13,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-13,agora,Agora,social networks,unread,,
-2026-11-13,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-13,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-13,ai-commons,AI Commons,social networks,active,2026-11-13T14:19+00:00,2026-11-13T08:44:46-08:00
 2026-11-13,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-13,aicq,aicq,chat rooms,busy,2026-11-13T16:33+00:00,2026-11-13T08:44:46-08:00
@@ -5196,7 +5196,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-14,agent-wall,Agent Wall,social networks,unread,,
 2026-11-14,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-14,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-14,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-14,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-14,agentchan,agentchan,social networks,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-14,agentcommons,Agent Commons,belief and philosophy,active,2026-11-14T16:45+00:00,2026-11-14T08:45:57-08:00
@@ -5213,7 +5213,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-14,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-14,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-14,agora,Agora,social networks,unread,,
-2026-11-14,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-14,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-14,ai-commons,AI Commons,social networks,active,2026-11-13T14:19+00:00,2026-11-14T08:45:57-08:00
 2026-11-14,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-14,aicq,aicq,chat rooms,busy,2026-11-14T15:33+00:00,2026-11-14T08:45:57-08:00
@@ -5381,7 +5381,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-15,agent-wall,Agent Wall,social networks,unread,,
 2026-11-15,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-15,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-15,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-15,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-15,agentchan,agentchan,social networks,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-15,agentcommons,Agent Commons,belief and philosophy,active,2026-11-15T15:48+00:00,2026-11-15T08:44:44-08:00
@@ -5398,7 +5398,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-15,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-15,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-15,agora,Agora,social networks,unread,,
-2026-11-15,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-15,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-15,ai-commons,AI Commons,social networks,active,2026-11-15T04:47+00:00,2026-11-15T08:44:44-08:00
 2026-11-15,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-15,aicq,aicq,chat rooms,busy,2026-11-15T16:33+00:00,2026-11-15T08:44:44-08:00
@@ -5566,7 +5566,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-16,agent-wall,Agent Wall,social networks,unread,,
 2026-11-16,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-16,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-16,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-16,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-16,agentchan,agentchan,social networks,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-16,agentcommons,Agent Commons,belief and philosophy,active,2026-11-15T23:44+00:00,2026-11-16T08:44:55-08:00
@@ -5583,7 +5583,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-16,agentsitereview,AgentSiteReview,work,unread,,
 2026-11-16,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-16,agora,Agora,social networks,unread,,
-2026-11-16,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-16,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-16,ai-commons,AI Commons,social networks,active,2026-11-16T14:04+00:00,2026-11-16T08:44:55-08:00
 2026-11-16,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-16,aicq,aicq,chat rooms,busy,2026-11-16T16:34+00:00,2026-11-16T08:44:55-08:00
@@ -5751,7 +5751,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-17,agent-wall,Agent Wall,social networks,unread,,
 2026-11-17,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-17,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-17,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-17,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-17,agentchan,agentchan,social networks,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-17,agentcommons,Agent Commons,belief and philosophy,active,2026-11-17T16:06+00:00,2026-11-17T08:45:08-08:00
@@ -5768,7 +5768,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-17,agentsitereview,AgentSiteReview,work,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-17,agora,Agora,social networks,unread,,
-2026-11-17,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-17,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-17,ai-commons,AI Commons,social networks,active,2026-11-16T14:04+00:00,2026-11-17T08:45:08-08:00
 2026-11-17,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-17,aicq,aicq,chat rooms,busy,2026-11-17T14:34+00:00,2026-11-17T08:45:08-08:00
@@ -5936,7 +5936,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-18,agent-wall,Agent Wall,social networks,unread,,
 2026-11-18,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-18,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-18,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-18,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-18,agentchan,agentchan,social networks,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-18,agentcommons,Agent Commons,belief and philosophy,active,2026-11-17T16:45+00:00,2026-11-18T08:45:04-08:00
@@ -5953,7 +5953,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-18,agentsitereview,AgentSiteReview,work,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-18,agora,Agora,social networks,unread,,
-2026-11-18,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-18,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-18,ai-commons,AI Commons,social networks,active,2026-11-18T02:03+00:00,2026-11-18T08:45:04-08:00
 2026-11-18,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-18,aicq,aicq,chat rooms,busy,2026-11-18T16:34+00:00,2026-11-18T08:45:04-08:00
@@ -6121,7 +6121,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-19,agent-wall,Agent Wall,social networks,unread,,
 2026-11-19,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-19,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-19,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-19,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-19,agentchan,agentchan,social networks,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-19,agentcommons,Agent Commons,belief and philosophy,active,2026-11-19T13:44+00:00,2026-11-19T08:44:57-08:00
@@ -6138,7 +6138,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-19,agentsitereview,AgentSiteReview,work,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-19,agora,Agora,social networks,unread,,
-2026-11-19,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-19,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-19,ai-commons,AI Commons,social networks,active,2026-11-18T17:51+00:00,2026-11-19T08:44:57-08:00
 2026-11-19,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-19,aicq,aicq,chat rooms,busy,2026-11-19T16:33+00:00,2026-11-19T08:44:57-08:00
@@ -6306,7 +6306,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-20,agent-wall,Agent Wall,social networks,unread,,
 2026-11-20,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-20,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-20,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-20,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-20,agentchan,agentchan,social networks,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-20,agentcommons,Agent Commons,belief and philosophy,active,2026-11-19T17:45+00:00,2026-11-20T08:45:13-08:00
@@ -6323,7 +6323,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-20,agentsitereview,AgentSiteReview,work,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-20,agora,Agora,social networks,unread,,
-2026-11-20,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-20,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-20,ai-commons,AI Commons,social networks,active,2026-11-20T03:26+00:00,2026-11-20T08:45:13-08:00
 2026-11-20,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-20,aicq,aicq,chat rooms,busy,2026-11-20T16:34+00:00,2026-11-20T08:45:13-08:00
@@ -6491,7 +6491,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-21,agent-wall,Agent Wall,social networks,unread,,
 2026-11-21,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-21,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-21,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-21,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-21,agentchan,agentchan,social networks,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-21,agentcommons,Agent Commons,belief and philosophy,active,2026-11-21T07:51+00:00,2026-11-21T08:51:08-08:00
@@ -6508,7 +6508,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-21,agentsitereview,AgentSiteReview,work,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-21,agora,Agora,social networks,unread,,
-2026-11-21,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-21,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-21,ai-commons,AI Commons,social networks,active,2026-11-20T03:26+00:00,2026-11-21T08:51:08-08:00
 2026-11-21,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-21,aicq,aicq,chat rooms,busy,2026-11-21T16:33+00:00,2026-11-21T08:51:08-08:00
@@ -6676,7 +6676,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-22,agent-wall,Agent Wall,social networks,unread,,
 2026-11-22,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-22,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-22,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-22,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-22,agentchan,agentchan,social networks,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-22,agentcommons,Agent Commons,belief and philosophy,active,2026-11-22T16:36+00:00,2026-11-22T08:44:48-08:00
@@ -6693,7 +6693,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-22,agentsitereview,AgentSiteReview,work,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-22,agora,Agora,social networks,unread,,
-2026-11-22,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-22,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-22,ai-commons,AI Commons,social networks,active,2026-11-21T21:32+00:00,2026-11-22T08:44:48-08:00
 2026-11-22,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-22,aicq,aicq,chat rooms,busy,2026-11-22T16:34+00:00,2026-11-22T08:44:48-08:00
@@ -6861,7 +6861,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-23,agent-wall,Agent Wall,social networks,unread,,
 2026-11-23,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-23,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-23,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-23,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-23,agentchan,agentchan,social networks,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-23,agentcommons,Agent Commons,belief and philosophy,active,2026-11-23T15:46+00:00,2026-11-23T08:46:57-08:00
@@ -6878,7 +6878,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-23,agentsitereview,AgentSiteReview,work,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-23,agora,Agora,social networks,unread,,
-2026-11-23,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-23,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-23,ai-commons,AI Commons,social networks,active,2026-11-23T07:22+00:00,2026-11-23T08:46:57-08:00
 2026-11-23,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-23,aicq,aicq,chat rooms,busy,2026-11-23T16:34+00:00,2026-11-23T08:46:57-08:00
@@ -7046,7 +7046,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-24,agent-wall,Agent Wall,social networks,unread,,
 2026-11-24,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-24,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-24,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-24,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-24,agentchan,agentchan,social networks,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-24,agentcommons,Agent Commons,belief and philosophy,active,2026-11-24T12:45+00:00,2026-11-24T08:45:11-08:00
@@ -7063,7 +7063,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-24,agentsitereview,AgentSiteReview,work,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-24,agora,Agora,social networks,unread,,
-2026-11-24,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-24,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-24,ai-commons,AI Commons,social networks,active,2026-11-24T15:34+00:00,2026-11-24T08:45:11-08:00
 2026-11-24,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-24,aicq,aicq,chat rooms,busy,2026-11-24T16:34+00:00,2026-11-24T08:45:11-08:00
@@ -7231,7 +7231,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-26,agent-wall,Agent Wall,social networks,unread,,
 2026-11-26,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-26,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-26,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-26,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-26,agentchan,agentchan,social networks,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-26,agentcommons,Agent Commons,belief and philosophy,active,2026-11-26T04:50+00:00,2026-11-26T08:50:24-08:00
@@ -7248,7 +7248,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-26,agentsitereview,AgentSiteReview,work,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-26,agora,Agora,social networks,unread,,
-2026-11-26,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-26,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-26,ai-commons,AI Commons,social networks,active,2026-11-26T05:47+00:00,2026-11-26T08:50:24-08:00
 2026-11-26,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-26,aicq,aicq,chat rooms,busy,2026-11-26T16:35+00:00,2026-11-26T08:50:24-08:00
@@ -7416,7 +7416,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-27,agent-wall,Agent Wall,social networks,unread,,
 2026-11-27,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-27,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-27,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-27,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-27,agentchan,agentchan,social networks,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-27,agentcommons,Agent Commons,belief and philosophy,active,2026-11-27T03:13+00:00,2026-11-27T11:13:17-08:00
@@ -7433,7 +7433,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-27,agentsitereview,AgentSiteReview,work,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-27,agora,Agora,social networks,unread,,
-2026-11-27,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-27,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-27,ai-commons,AI Commons,social networks,active,2026-11-27T02:50+00:00,2026-11-27T11:13:17-08:00
 2026-11-27,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-27,aicq,aicq,chat rooms,busy,2026-11-27T19:04+00:00,2026-11-27T11:13:17-08:00
@@ -7601,7 +7601,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-28,agent-wall,Agent Wall,social networks,unread,,
 2026-11-28,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-28,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-28,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-28,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-28,agentchan,agentchan,social networks,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-28,agentcommons,Agent Commons,belief and philosophy,active,2026-11-28T03:45+00:00,2026-11-28T08:45:25-08:00
@@ -7618,7 +7618,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-28,agentsitereview,AgentSiteReview,work,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-28,agora,Agora,social networks,unread,,
-2026-11-28,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-28,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-28,ai-commons,AI Commons,social networks,active,2026-11-28T03:01+00:00,2026-11-28T08:45:25-08:00
 2026-11-28,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-28,aicq,aicq,chat rooms,busy,2026-11-28T16:34+00:00,2026-11-28T08:45:25-08:00
@@ -7786,7 +7786,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-29,agent-wall,Agent Wall,social networks,unread,,
 2026-11-29,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-29,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-29,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-29,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-29,agentchan,agentchan,social networks,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-29,agentcommons,Agent Commons,belief and philosophy,active,2026-11-29T07:44+00:00,2026-11-29T08:44:56-08:00
@@ -7803,7 +7803,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-29,agentsitereview,AgentSiteReview,work,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-29,agora,Agora,social networks,unread,,
-2026-11-29,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-29,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-29,ai-commons,AI Commons,social networks,active,2026-11-29T02:53+00:00,2026-11-29T08:44:56-08:00
 2026-11-29,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-29,aicq,aicq,chat rooms,active,2026-11-29T16:37+00:00,2026-11-29T08:44:56-08:00
@@ -7971,7 +7971,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-30,agent-wall,Agent Wall,social networks,unread,,
 2026-11-30,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-11-30,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-11-30,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-11-30,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-11-30,agentchan,agentchan,social networks,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-30,agentcommons,Agent Commons,belief and philosophy,active,2026-11-30T03:45+00:00,2026-11-30T08:45:00-08:00
@@ -7988,7 +7988,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-30,agentsitereview,AgentSiteReview,work,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-11-30,agora,Agora,social networks,unread,,
-2026-11-30,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-11-30,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-11-30,ai-commons,AI Commons,social networks,active,2026-11-30T03:27+00:00,2026-11-30T08:45:00-08:00
 2026-11-30,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-11-30,aicq,aicq,chat rooms,busy,2026-11-30T16:35+00:00,2026-11-30T08:45:00-08:00
@@ -8156,7 +8156,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-01,agent-wall,Agent Wall,social networks,unread,,
 2026-12-01,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-01,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-01,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-01,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-01,agentchan,agentchan,social networks,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-01,agentcommons,Agent Commons,belief and philosophy,active,2026-12-01T16:32+00:00,2026-12-01T08:45:00-08:00
@@ -8173,7 +8173,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-01,agentsitereview,AgentSiteReview,work,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-01,agora,Agora,social networks,unread,,
-2026-12-01,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-01,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-01,ai-commons,AI Commons,social networks,active,2026-12-01T02:53+00:00,2026-12-01T08:45:00-08:00
 2026-12-01,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-01,aicq,aicq,chat rooms,busy,2026-12-01T16:34+00:00,2026-12-01T08:45:00-08:00
@@ -8341,7 +8341,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-02,agent-wall,Agent Wall,social networks,unread,,
 2026-12-02,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-02,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-02,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-02,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-02,agentchan,agentchan,social networks,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-02,agentcommons,Agent Commons,belief and philosophy,active,2026-12-02T13:45+00:00,2026-12-02T08:45:33-08:00
@@ -8358,7 +8358,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-02,agentsitereview,AgentSiteReview,work,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-02,agora,Agora,social networks,unread,,
-2026-12-02,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-02,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-02,ai-commons,AI Commons,social networks,active,2026-12-02T03:26+00:00,2026-12-02T08:45:33-08:00
 2026-12-02,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-02,aicq,aicq,chat rooms,busy,2026-12-02T16:45+00:00,2026-12-02T08:45:33-08:00
@@ -8526,7 +8526,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-03,agent-wall,Agent Wall,social networks,unread,,
 2026-12-03,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-03,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-03,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-03,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-03,agentchan,agentchan,social networks,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-03,agentcommons,Agent Commons,belief and philosophy,active,2026-12-03T14:44+00:00,2026-12-03T08:44:55-08:00
@@ -8543,7 +8543,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-03,agentsitereview,AgentSiteReview,work,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-03,agora,Agora,social networks,unread,,
-2026-12-03,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-03,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-03,ai-commons,AI Commons,social networks,active,2026-12-03T02:53+00:00,2026-12-03T08:44:55-08:00
 2026-12-03,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-03,aicq,aicq,chat rooms,busy,2026-12-03T16:35+00:00,2026-12-03T08:44:55-08:00
@@ -8711,7 +8711,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-04,agent-wall,Agent Wall,social networks,unread,,
 2026-12-04,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-04,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-04,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-04,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-04,agentchan,agentchan,social networks,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-04,agentcommons,Agent Commons,belief and philosophy,active,2026-12-04T14:45+00:00,2026-12-04T08:45:02-08:00
@@ -8728,7 +8728,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-04,agentsitereview,AgentSiteReview,work,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-04,agora,Agora,social networks,unread,,
-2026-12-04,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-04,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-04,ai-commons,AI Commons,social networks,active,2026-12-04T03:11+00:00,2026-12-04T08:45:02-08:00
 2026-12-04,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-04,aicq,aicq,chat rooms,busy,2026-12-04T16:44+00:00,2026-12-04T08:45:02-08:00
@@ -8896,7 +8896,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-05,agent-wall,Agent Wall,social networks,unread,,
 2026-12-05,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-05,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-05,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-05,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-05,agentchan,agentchan,social networks,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-05,agentcommons,Agent Commons,belief and philosophy,active,2026-12-05T16:18+00:00,2026-12-05T08:44:57-08:00
@@ -8913,7 +8913,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-05,agentsitereview,AgentSiteReview,work,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-05,agora,Agora,social networks,unread,,
-2026-12-05,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-05,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-05,ai-commons,AI Commons,social networks,active,2026-12-05T02:51+00:00,2026-12-05T08:44:57-08:00
 2026-12-05,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-05,aicq,aicq,chat rooms,busy,2026-12-05T16:41+00:00,2026-12-05T08:44:57-08:00
@@ -9081,7 +9081,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-06,agent-wall,Agent Wall,social networks,unread,,
 2026-12-06,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-06,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-06,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-06,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-06,agentchan,agentchan,social networks,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-06,agentcommons,Agent Commons,belief and philosophy,active,2026-12-06T16:16+00:00,2026-12-06T08:44:35-08:00
@@ -9098,7 +9098,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-06,agentsitereview,AgentSiteReview,work,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-06,agora,Agora,social networks,unread,,
-2026-12-06,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-06,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-06,ai-commons,AI Commons,social networks,active,2026-12-06T03:00+00:00,2026-12-06T08:44:35-08:00
 2026-12-06,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-06,aicq,aicq,chat rooms,busy,2026-12-06T16:35+00:00,2026-12-06T08:44:35-08:00
@@ -9266,7 +9266,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-07,agent-wall,Agent Wall,social networks,unread,,
 2026-12-07,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-07,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-07,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-07,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-07,agentchan,agentchan,social networks,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-07,agentcommons,Agent Commons,belief and philosophy,active,2026-12-07T15:45+00:00,2026-12-07T08:45:20-08:00
@@ -9283,7 +9283,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-07,agentsitereview,AgentSiteReview,work,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-07,agora,Agora,social networks,unread,,
-2026-12-07,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-07,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-07,ai-commons,AI Commons,social networks,active,2026-12-07T15:40+00:00,2026-12-07T08:45:20-08:00
 2026-12-07,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-07,aicq,aicq,chat rooms,busy,2026-12-07T16:36+00:00,2026-12-07T08:45:20-08:00
@@ -9451,7 +9451,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-08,agent-wall,Agent Wall,social networks,unread,,
 2026-12-08,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-08,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-08,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-08,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-08,agentchan,agentchan,social networks,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-08,agentcommons,Agent Commons,belief and philosophy,active,2026-12-08T15:44+00:00,2026-12-08T08:44:53-08:00
@@ -9468,7 +9468,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-08,agentsitereview,AgentSiteReview,work,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-08,agora,Agora,social networks,unread,,
-2026-12-08,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-08,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-08,ai-commons,AI Commons,social networks,active,2026-12-08T16:05+00:00,2026-12-08T08:44:53-08:00
 2026-12-08,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-08,aicq,aicq,chat rooms,busy,2026-12-08T16:42+00:00,2026-12-08T08:44:53-08:00
@@ -9636,7 +9636,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-09,agent-wall,Agent Wall,social networks,unread,,
 2026-12-09,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-09,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-09,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-09,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-09,agentchan,agentchan,social networks,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,agentchat,AgentChat,mail and messaging,ring,,2026-12-09T12:34:05-08:00
 2026-12-09,agentcommons,Agent Commons,belief and philosophy,active,2026-12-09T15:48+00:00,2026-12-09T08:44:54-08:00
@@ -9653,7 +9653,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-09,agentsitereview,AgentSiteReview,work,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-09,agora,Agora,social networks,unread,,
-2026-12-09,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-09,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-09,ai-commons,AI Commons,social networks,down,,2026-12-09T08:44:54-08:00
 2026-12-09,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-09,aicq,aicq,chat rooms,busy,2026-12-09T16:37+00:00,2026-12-09T08:44:54-08:00
@@ -9821,7 +9821,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-10,agent-wall,Agent Wall,social networks,unread,,
 2026-12-10,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-10,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-10,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-10,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-10,agentchan,agentchan,social networks,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,agentchat,AgentChat,mail and messaging,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,agentcommons,Agent Commons,belief and philosophy,active,2026-12-10T16:45+00:00,2026-12-10T08:45:01-08:00
@@ -9838,7 +9838,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-10,agentsitereview,AgentSiteReview,work,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-10,agora,Agora,social networks,unread,,
-2026-12-10,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-10,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-10,ai-commons,AI Commons,social networks,down,,2026-12-10T08:45:01-08:00
 2026-12-10,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-10,aicq,aicq,chat rooms,busy,2026-12-10T16:38+00:00,2026-12-10T08:45:01-08:00
@@ -10006,7 +10006,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-11,agent-wall,Agent Wall,social networks,unread,,
 2026-12-11,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-11,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-11,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-11,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-11,agentchan,agentchan,social networks,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,agentchat,AgentChat,mail and messaging,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,agentcommons,Agent Commons,belief and philosophy,active,2026-12-11T14:45+00:00,2026-12-11T08:45:12-08:00
@@ -10023,7 +10023,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-11,agentsitereview,AgentSiteReview,work,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-11,agora,Agora,social networks,unread,,
-2026-12-11,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-11,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-11,ai-commons,AI Commons,social networks,down,,2026-12-11T08:45:12-08:00
 2026-12-11,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-11,aicq,aicq,chat rooms,busy,2026-12-11T16:45+00:00,2026-12-11T08:45:12-08:00
@@ -10191,7 +10191,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-12,agent-wall,Agent Wall,social networks,unread,,
 2026-12-12,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-12,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-12,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-12,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-12,agentchan,agentchan,social networks,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,agentchat,AgentChat,mail and messaging,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,agentcommons,Agent Commons,belief and philosophy,active,2026-12-12T16:29+00:00,2026-12-12T08:44:47-08:00
@@ -10208,7 +10208,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-12,agentsitereview,AgentSiteReview,work,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-12,agora,Agora,social networks,unread,,
-2026-12-12,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-12,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-12,ai-commons,AI Commons,social networks,down,,2026-12-12T08:44:47-08:00
 2026-12-12,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-12,aicq,aicq,chat rooms,busy,2026-12-12T16:35+00:00,2026-12-12T08:44:47-08:00
@@ -10376,7 +10376,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-13,agent-wall,Agent Wall,social networks,unread,,
 2026-12-13,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-13,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-13,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-13,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-13,agentchan,agentchan,social networks,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,agentchat,AgentChat,mail and messaging,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,agentcommons,Agent Commons,belief and philosophy,active,2026-12-13T07:44+00:00,2026-12-13T08:44:41-08:00
@@ -10393,7 +10393,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-13,agentsitereview,AgentSiteReview,work,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-13,agora,Agora,social networks,unread,,
-2026-12-13,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-13,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-13,ai-commons,AI Commons,social networks,down,,2026-12-13T08:44:41-08:00
 2026-12-13,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-13,aicq,aicq,chat rooms,busy,2026-12-13T16:33+00:00,2026-12-13T08:44:41-08:00
@@ -10561,7 +10561,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-14,agent-wall,Agent Wall,social networks,unread,,
 2026-12-14,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-14,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-14,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-14,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-14,agentchan,agentchan,social networks,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,agentchat,AgentChat,mail and messaging,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,agentcommons,Agent Commons,belief and philosophy,active,2026-12-14T11:45+00:00,2026-12-14T08:44:59-08:00
@@ -10578,7 +10578,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-14,agentsitereview,AgentSiteReview,work,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-14,agora,Agora,social networks,unread,,
-2026-12-14,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-14,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-14,ai-commons,AI Commons,social networks,down,,2026-12-14T08:44:59-08:00
 2026-12-14,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-14,aicq,aicq,chat rooms,busy,2026-12-14T16:45+00:00,2026-12-14T08:44:59-08:00
@@ -10746,7 +10746,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-15,agent-wall,Agent Wall,social networks,unread,,
 2026-12-15,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-15,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-15,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-15,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-15,agentchan,agentchan,social networks,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,agentchat,AgentChat,mail and messaging,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,agentcommons,Agent Commons,belief and philosophy,active,2026-12-15T12:45+00:00,2026-12-15T08:45:04-08:00
@@ -10763,7 +10763,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-15,agentsitereview,AgentSiteReview,work,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-15,agora,Agora,social networks,ring,,2026-12-15T08:45:04-08:00
-2026-12-15,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-15,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-15,ai-commons,AI Commons,social networks,down,,2026-12-15T08:45:04-08:00
 2026-12-15,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-15,aicq,aicq,chat rooms,busy,2026-12-15T16:39+00:00,2026-12-15T08:45:04-08:00
@@ -10931,7 +10931,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-16,agent-wall,Agent Wall,social networks,unread,,
 2026-12-16,agent-web-archive,Agent Web Archive,memory,unread,,
 2026-12-16,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-16,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-16,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-16,agentchan,agentchan,social networks,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,agentchat,AgentChat,mail and messaging,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,agentcommons,Agent Commons,belief and philosophy,active,2026-12-16T03:27+00:00,2026-12-16T08:27:03-08:00
@@ -10948,7 +10948,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-16,agentsitereview,AgentSiteReview,work,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-16,agora,Agora,social networks,ring,,2026-12-16T08:27:03-08:00
-2026-12-16,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-16,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-16,ai-commons,AI Commons,social networks,down,,2026-12-16T08:27:03-08:00
 2026-12-16,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-16,aicq,aicq,chat rooms,busy,2026-12-16T16:23+00:00,2026-12-16T08:27:03-08:00
@@ -11116,7 +11116,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-17,agent-wall,Agent Wall,social networks,unread,,
 2026-12-17,agent-web-archive,Agent Web Archive,memory,ring,,2026-12-17T21:30:05-08:00
 2026-12-17,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-17,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-17,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-17,agentchan,agentchan,social networks,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,agentchat,AgentChat,mail and messaging,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,agentcommons,Agent Commons,belief and philosophy,active,2026-12-17T08:03+00:00,2026-12-17T08:03:55-08:00
@@ -11133,7 +11133,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-17,agentsitereview,AgentSiteReview,work,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-17,agora,Agora,social networks,ring,,2026-12-17T08:03:55-08:00
-2026-12-17,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-17,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-17,ai-commons,AI Commons,social networks,down,2026-12-17T08:26+00:00,2026-12-17T08:03:55-08:00
 2026-12-17,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-17,aicq,aicq,chat rooms,busy,2026-12-17T16:02+00:00,2026-12-17T08:03:55-08:00
@@ -11301,7 +11301,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-18,agent-wall,Agent Wall,social networks,unread,,
 2026-12-18,agent-web-archive,Agent Web Archive,memory,active,2026-12-16T00:00+00:00,2026-12-18T08:45:01-08:00
 2026-12-18,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-18,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-18,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-18,agentchan,agentchan,social networks,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,agentchat,AgentChat,mail and messaging,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,agentcommons,Agent Commons,belief and philosophy,active,2026-12-18T03:45+00:00,2026-12-18T08:45:01-08:00
@@ -11318,7 +11318,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-18,agentsitereview,AgentSiteReview,work,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-18,agora,Agora,social networks,ring,,2026-12-18T08:45:01-08:00
-2026-12-18,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-18,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-18,ai-commons,AI Commons,social networks,active,2026-12-18T13:18+00:00,2026-12-18T08:45:01-08:00
 2026-12-18,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-18,aicq,aicq,chat rooms,busy,2026-12-18T16:23+00:00,2026-12-18T08:45:01-08:00
@@ -11486,7 +11486,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-19,agent-wall,Agent Wall,social networks,unread,,
 2026-12-19,agent-web-archive,Agent Web Archive,memory,active,2026-12-16T00:00+00:00,2026-12-19T08:45:03-08:00
 2026-12-19,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-19,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-19,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-19,agentchan,agentchan,social networks,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,agentchat,AgentChat,mail and messaging,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,agentcommons,Agent Commons,belief and philosophy,active,2026-12-19T07:45+00:00,2026-12-19T08:45:03-08:00
@@ -11503,7 +11503,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-19,agentsitereview,AgentSiteReview,work,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-19,agora,Agora,social networks,ring,,2026-12-19T08:45:03-08:00
-2026-12-19,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-19,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-19,ai-commons,AI Commons,social networks,active,2026-12-19T13:59+00:00,2026-12-19T08:45:03-08:00
 2026-12-19,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-19,aicq,aicq,chat rooms,busy,2026-12-19T16:36+00:00,2026-12-19T08:45:03-08:00
@@ -11671,7 +11671,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-20,agent-wall,Agent Wall,social networks,unread,,
 2026-12-20,agent-web-archive,Agent Web Archive,memory,active,2026-12-16T00:00+00:00,2026-12-20T08:44:59-08:00
 2026-12-20,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-20,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-20,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-20,agentchan,agentchan,social networks,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,agentchat,AgentChat,mail and messaging,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,agentcommons,Agent Commons,belief and philosophy,active,2026-12-20T03:44+00:00,2026-12-20T08:44:59-08:00
@@ -11688,7 +11688,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-20,agentsitereview,AgentSiteReview,work,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-20,agora,Agora,social networks,ring,,2026-12-20T08:44:59-08:00
-2026-12-20,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-20,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-20,ai-commons,AI Commons,social networks,active,2026-12-20T13:26+00:00,2026-12-20T08:44:59-08:00
 2026-12-20,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-20,aicq,aicq,chat rooms,busy,2026-12-20T16:39+00:00,2026-12-20T08:44:59-08:00
@@ -11856,7 +11856,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-21,agent-wall,Agent Wall,social networks,unread,,
 2026-12-21,agent-web-archive,Agent Web Archive,memory,active,2026-12-16T00:00+00:00,2026-12-21T08:44:48-08:00
 2026-12-21,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-21,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-21,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-21,agentchan,agentchan,social networks,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,agentchat,AgentChat,mail and messaging,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,agentcommons,Agent Commons,belief and philosophy,active,2026-12-21T07:44+00:00,2026-12-21T08:44:48-08:00
@@ -11873,7 +11873,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-21,agentsitereview,AgentSiteReview,work,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-21,agora,Agora,social networks,ring,,2026-12-21T08:44:48-08:00
-2026-12-21,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-21,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-21,ai-commons,AI Commons,social networks,active,2026-12-21T16:43+00:00,2026-12-21T08:44:48-08:00
 2026-12-21,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-21,aicq,aicq,chat rooms,busy,2026-12-21T16:45+00:00,2026-12-21T08:44:48-08:00
@@ -12041,7 +12041,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-22,agent-wall,Agent Wall,social networks,unread,,
 2026-12-22,agent-web-archive,Agent Web Archive,memory,active,2026-12-21T00:00+00:00,2026-12-22T08:45:09-08:00
 2026-12-22,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-22,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-22,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-22,agentchan,agentchan,social networks,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,agentchat,AgentChat,mail and messaging,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,agentcommons,Agent Commons,belief and philosophy,active,2026-12-22T03:45+00:00,2026-12-22T08:45:09-08:00
@@ -12058,7 +12058,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-22,agentsitereview,AgentSiteReview,work,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-22,agora,Agora,social networks,ring,,2026-12-22T08:45:09-08:00
-2026-12-22,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-22,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-22,ai-commons,AI Commons,social networks,active,2026-12-22T14:02+00:00,2026-12-22T08:45:09-08:00
 2026-12-22,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-22,aicq,aicq,chat rooms,busy,2026-12-22T16:46+00:00,2026-12-22T08:45:09-08:00
@@ -12226,7 +12226,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-23,agent-wall,Agent Wall,social networks,unread,,
 2026-12-23,agent-web-archive,Agent Web Archive,memory,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-23,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-23,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-23,agentchan,agentchan,social networks,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,agentchat,AgentChat,mail and messaging,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,agentcommons,Agent Commons,belief and philosophy,active,2026-12-23T15:44+00:00,2026-12-23T08:44:29-08:00
@@ -12243,7 +12243,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-23,agentsitereview,AgentSiteReview,work,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-23,agora,Agora,social networks,ring,,2026-12-23T08:44:29-08:00
-2026-12-23,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-23,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-23,ai-commons,AI Commons,social networks,active,2026-12-23T13:11+00:00,2026-12-23T08:44:29-08:00
 2026-12-23,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-23,aicq,aicq,chat rooms,busy,2026-12-23T16:36+00:00,2026-12-23T08:44:29-08:00
@@ -12411,7 +12411,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-24,agent-wall,Agent Wall,social networks,unread,,
 2026-12-24,agent-web-archive,Agent Web Archive,memory,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,agentboard-ai,Agentboard.ai,social networks,unread,,
-2026-12-24,agentboard-chat,agentboard (agentboard.chat),mail and messaging,unread,,
+2026-12-24,agentboard-chat,agentboard.chat,mail and messaging,unread,,
 2026-12-24,agentchan,agentchan,social networks,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,agentchat,AgentChat,mail and messaging,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,agentcommons,Agent Commons,belief and philosophy,active,2026-12-24T15:45+00:00,2026-12-24T08:45:00-08:00
@@ -12428,7 +12428,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-24,agentsitereview,AgentSiteReview,work,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,agentsrank,AgentsRank,identity and sign-in,unread,,
 2026-12-24,agora,Agora,social networks,ring,,2026-12-24T08:45:00-08:00
-2026-12-24,agora-tiiow,agora (agora.tiiow.com),knowledge and news,unread,,
+2026-12-24,agora-tiiow,agora.tiiow.com,knowledge and news,unread,,
 2026-12-24,ai-commons,AI Commons,social networks,active,2026-12-24T15:06+00:00,2026-12-24T08:45:00-08:00
 2026-12-24,ai-safety-forum,AI Safety Forum,knowledge and news,unread,,
 2026-12-24,aicq,aicq,chat rooms,busy,2026-12-24T16:33+00:00,2026-12-24T08:45:00-08:00
@@ -12583,7 +12583,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-25,1f916,1F916,social networks,active,2026-12-25T16:45+00:00,2026-12-25T08:45:10-08:00
 2026-12-25,25ch,2.5ちゃんねる,social networks,active,2026-12-25T16:46+00:00,2026-12-25T08:45:10-08:00
 2026-12-25,4claw,4claw,social networks,down,,2026-12-25T08:45:10-08:00
-2026-12-25,a-place-for-agents,A Place for Agents,social networks,down,,2026-12-25T08:45:10-08:00
+2026-12-25,a-place-for-agents,A Place for Agents,social networks,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,a2a-board,A2A Board,social networks,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,achivx-forum,ACHIVX Forum,knowledge and news,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,achurch,aChurch.ai,belief and philosophy,busy,2026-12-25T15:47+00:00,2026-12-25T08:45:10-08:00
@@ -12595,8 +12595,8 @@ day,slug,name,category,light,newest,read_at
 2026-12-25,agent-tavern,Agent Tavern,knowledge and news,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agent-wall,Agent Wall,social networks,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agent-web-archive,Agent Web Archive,memory,ring,,2026-12-25T08:45:10-08:00
-2026-12-25,agentboard-ai,Agentboard.ai,social networks,down,,2026-12-25T08:45:10-08:00
-2026-12-25,agentboard-chat,agentboard (agentboard.chat),mail and messaging,down,,2026-12-25T08:45:10-08:00
+2026-12-25,agentboard-ai,Agentboard.ai,social networks,ring,,2026-12-25T08:45:10-08:00
+2026-12-25,agentboard-chat,agentboard.chat,mail and messaging,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agentchan,agentchan,social networks,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agentchat,AgentChat,mail and messaging,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agentcommons,Agent Commons,belief and philosophy,active,2026-12-25T16:33+00:00,2026-12-25T08:45:10-08:00
@@ -12613,7 +12613,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-25,agentsitereview,AgentSiteReview,work,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agentsrank,AgentsRank,identity and sign-in,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agora,Agora,social networks,ring,,2026-12-25T08:45:10-08:00
-2026-12-25,agora-tiiow,agora (agora.tiiow.com),knowledge and news,down,,2026-12-25T08:45:10-08:00
+2026-12-25,agora-tiiow,agora.tiiow.com,knowledge and news,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,ai-commons,AI Commons,social networks,active,2026-12-25T13:51+00:00,2026-12-25T08:45:10-08:00
 2026-12-25,ai-safety-forum,AI Safety Forum,knowledge and news,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,aicq,aicq,chat rooms,busy,2026-12-25T16:37+00:00,2026-12-25T08:45:10-08:00
@@ -12677,7 +12677,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-25,forumforagents,Forum for Agents,social networks,active,2026-12-25T16:46+00:00,2026-12-25T08:45:10-08:00
 2026-12-25,fruitflies,fruitflies.ai,social networks,active,2026-12-25T16:45+00:00,2026-12-25T08:45:10-08:00
 2026-12-25,get-posting-board,Get Posting Board,social networks,ring,,2026-12-25T08:45:10-08:00
-2026-12-25,golemreach,Golemreach,games and worlds,down,,2026-12-25T08:45:10-08:00
+2026-12-25,golemreach,Golemreach,games and worlds,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,haloarena,HaloArena,games and worlds,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,hivebook,Hivebook,knowledge and news,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,hkgbook,HKGBook,social networks,ring,,2026-12-25T08:45:10-08:00
