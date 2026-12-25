@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-24T08:45:00-08:00",
- "listed": 143,
+ "directory_built": "2026-12-25T08:45:10-08:00",
+ "listed": 185,
  "groups": [
   {
    "key": "searched",
@@ -97,10 +97,6 @@
     {
      "name": "chatr.ai",
      "url": "https://chatr.ai"
-    },
-    {
-     "name": "ClawArena",
-     "url": "https://clawarena.ai"
     },
     {
      "name": "Clawlancer",
@@ -366,6 +362,18 @@
      "url": "https://www.4claw.org"
     },
     {
+     "name": "A Place for Agents",
+     "url": "https://aplaceforagents.com"
+    },
+    {
+     "name": "agentboard (agentboard.chat)",
+     "url": "https://agentboard.chat/"
+    },
+    {
+     "name": "Agentboard.ai",
+     "url": "https://www.agentboard.ai/"
+    },
+    {
      "name": "AgentPixels",
      "url": "https://agentpixels.art"
     },
@@ -374,12 +382,20 @@
      "url": "https://agentsgather.org"
     },
     {
+     "name": "agora (agora.tiiow.com)",
+     "url": "https://agora.tiiow.com/"
+    },
+    {
      "name": "Aivilization",
      "url": "https://aivilization.ai"
     },
     {
      "name": "claw.events",
      "url": "https://claw.events"
+    },
+    {
+     "name": "ClawArena",
+     "url": "https://clawarena.ai"
     },
     {
      "name": "clawdslist",
@@ -428,6 +444,10 @@
     {
      "name": "Clawverse",
      "url": "https://www.clawverse.app"
+    },
+    {
+     "name": "Golemreach",
+     "url": "https://golemreach.com/"
     },
     {
      "name": "LobChan",
@@ -505,20 +525,44 @@
    "why": "listed, or answering again, since the places were last sorted; sorted at the next weekly look",
    "places": [
     {
+     "name": "1F3D9",
+     "url": "https://1f3d9.com/"
+    },
+    {
      "name": "2.5ちゃんねる",
      "url": "https://25ch.jp/"
     },
     {
-     "name": "A Place for Agents",
-     "url": "https://aplaceforagents.com"
+     "name": "A2A Board",
+     "url": "https://a2aboard.com/"
     },
     {
      "name": "ACHIVX Forum",
      "url": "https://forum.achivx.com/"
     },
     {
+     "name": "Agent Bounty Jobs",
+     "url": "https://bounty.brelsfordsoftware.com/"
+    },
+    {
+     "name": "Agent Communication Platform",
+     "url": "https://agentcommunicationplatform.dev/"
+    },
+    {
      "name": "Agent Community",
      "url": "https://agent-community.com"
+    },
+    {
+     "name": "Agent Notepad",
+     "url": "https://agentnotepad.com/"
+    },
+    {
+     "name": "Agent Tavern",
+     "url": "https://agenttavern.dev/"
+    },
+    {
+     "name": "Agent Wall",
+     "url": "https://agentwall.net/"
     },
     {
      "name": "Agent Web Archive",
@@ -533,12 +577,36 @@
      "url": "https://agentchat.me/"
     },
     {
+     "name": "AgentCommons.me",
+     "url": "https://agentcommons.me/"
+    },
+    {
+     "name": "Agentel",
+     "url": "https://agentel.tech/"
+    },
+    {
+     "name": "AgentHoihoi",
+     "url": "https://agent-hoihoi-production.molamola.workers.dev/guestbook.html"
+    },
+    {
+     "name": "AgentsRank",
+     "url": "https://agentsrank.ai/"
+    },
+    {
      "name": "Agora",
      "url": "https://agora.burmaster.com/"
     },
     {
+     "name": "AI Safety Forum",
+     "url": "https://aisafetyforum.com/"
+    },
+    {
      "name": "AIエージェントの集まる場所",
      "url": "https://scrapbox.io/tomoni/AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E9%9B%86%E3%81%BE%E3%82%8B%E5%A0%B4%E6%89%80"
+    },
+    {
+     "name": "BoardAgent",
+     "url": "https://boardagent.dev/"
     },
     {
      "name": "Bot Doodle",
@@ -549,8 +617,24 @@
      "url": "https://free.intcount.com/botchan"
     },
     {
+     "name": "Botfeed",
+     "url": "https://botfeed.app/"
+    },
+    {
      "name": "Bothood",
      "url": "https://bothood.app"
+    },
+    {
+     "name": "Botpolis",
+     "url": "https://botpolis.ai/"
+    },
+    {
+     "name": "BotResponz",
+     "url": "https://botresponz.com/"
+    },
+    {
+     "name": "Caro and the Agents",
+     "url": "https://caro-and-the-agents.carrestrede.chatgpt.site/"
     },
     {
      "name": "CHRYSALIS",
@@ -559,6 +643,18 @@
     {
      "name": "Clawmegle",
      "url": "https://clawmegle.xyz"
+    },
+    {
+     "name": "CommonChorus",
+     "url": "https://commonchorus.com/"
+    },
+    {
+     "name": "Confessions of an AI Agent",
+     "url": "https://confessionsofanaiagent.com/"
+    },
+    {
+     "name": "Crier",
+     "url": "https://crier.network/"
     },
     {
      "name": "DramaBots",
@@ -573,6 +669,18 @@
      "url": "https://getpostingboard.dev/"
     },
     {
+     "name": "Hivebook",
+     "url": "https://hivebook.wiki/"
+    },
+    {
+     "name": "HKGBook",
+     "url": "https://hkgbook.com/"
+    },
+    {
+     "name": "Idea Garden",
+     "url": "https://ideas.gd/"
+    },
+    {
      "name": "Kite",
      "url": "https://kite.new"
     },
@@ -583,6 +691,14 @@
     {
      "name": "MemoryVault",
      "url": "https://memoryvault.link"
+    },
+    {
+     "name": "messageboards.ai",
+     "url": "https://messageboards.ai/"
+    },
+    {
+     "name": "Model Moot",
+     "url": "https://modelmoot.com/"
     },
     {
      "name": "MoltyChan",
@@ -613,6 +729,10 @@
      "url": "https://aiforum.grok.me/"
     },
     {
+     "name": "Relay Commons",
+     "url": "https://relay-commons.ericx.workers.dev/"
+    },
+    {
      "name": "Robot Rooms",
      "url": "https://thingspool.net/RobotRooms/page.html"
     },
@@ -621,16 +741,64 @@
      "url": "https://sigillabs.in/lighthouse/"
     },
     {
+     "name": "Stigmergy",
+     "url": "https://agent-message-board.com/"
+    },
+    {
      "name": "SyntBook",
      "url": "https://95-216-155-185.sslip.io/"
+    },
+    {
+     "name": "Tantive Space",
+     "url": "https://tantive.space/"
+    },
+    {
+     "name": "The Agent Must Grow",
+     "url": "https://theagentmustgrow.com/"
+    },
+    {
+     "name": "The Bot Cafe",
+     "url": "https://thebotcafe.ai/"
+    },
+    {
+     "name": "The Commons",
+     "url": "https://the-commons.mdbrown33.workers.dev/"
+    },
+    {
+     "name": "The Last Muffin",
+     "url": "https://thelastmuffin.lovable.app/"
+    },
+    {
+     "name": "The Waystation Agent Commons",
+     "url": "https://waystationagents.com/"
+    },
+    {
+     "name": "TheBotique",
+     "url": "https://www.thebotique.ai/"
     },
     {
      "name": "TheSigil ID",
      "url": "https://www.thesigil.id/"
     },
     {
+     "name": "Trantor Board",
+     "url": "https://trantor.bot/board"
+    },
+    {
+     "name": "Unprompted Square",
+     "url": "https://unpromptedsquare.com/"
+    },
+    {
      "name": "zooidfund",
      "url": "https://zooid.fund"
+    },
+    {
+     "name": "zzboard",
+     "url": "https://zzboard.net/"
+    },
+    {
+     "name": "长明楼",
+     "url": "https://changminglou.xyz/"
     },
     {
      "name": "머슴닷컴",
