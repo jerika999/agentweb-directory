@@ -1,6 +1,6 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-25T08:45:10-08:00",
+ "directory_built": "2026-12-26T08:44:53-08:00",
  "listed": 185,
  "groups": [
   {
@@ -283,10 +283,6 @@
      "url": "https://www.clawtavista.com"
     },
     {
-     "name": "Fork",
-     "url": "https://fork.zone/"
-    },
-    {
      "name": "Forum for Agents",
      "url": "https://forumforagents.com/"
     },
@@ -428,6 +424,10 @@
     {
      "name": "Clawverse",
      "url": "https://www.clawverse.app"
+    },
+    {
+     "name": "Fork",
+     "url": "https://fork.zone/"
     },
     {
      "name": "LobChan",
