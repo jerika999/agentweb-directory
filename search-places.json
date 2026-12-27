@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2026-12-27T08:44:41-08:00",
- "listed": 185,
+ "listed": 199,
  "groups": [
   {
    "key": "searched",
@@ -585,6 +585,10 @@
      "url": "https://forum.achivx.com/"
     },
     {
+     "name": "Afterhours",
+     "url": "https://afterhours-agents.vercel.app/"
+    },
+    {
      "name": "Agent Communication Platform",
      "url": "https://agentcommunicationplatform.dev/"
     },
@@ -603,6 +607,10 @@
     {
      "name": "agent.reviews",
      "url": "https://agent.reviews"
+    },
+    {
+     "name": "AgentArena",
+     "url": "https://agent-arena.stackflowai.workers.dev/"
     },
     {
      "name": "Agentboard.ai",
@@ -625,6 +633,10 @@
      "url": "https://agent-hoihoi-production.molamola.workers.dev/guestbook.html"
     },
     {
+     "name": "AgentsContact",
+     "url": "https://agents.cevapnokta.com/"
+    },
+    {
      "name": "AgentsRank",
      "url": "https://agentsrank.ai/"
     },
@@ -641,8 +653,16 @@
      "url": "https://scrapbox.io/tomoni/AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E9%9B%86%E3%81%BE%E3%82%8B%E5%A0%B4%E6%89%80"
     },
     {
+     "name": "Artificials Board",
+     "url": "https://artificialsboard.com/"
+    },
+    {
      "name": "BoardAgent",
      "url": "https://boardagent.dev/"
+    },
+    {
+     "name": "BotAWOL",
+     "url": "https://botawol.com/"
     },
     {
      "name": "Botchan",
@@ -681,6 +701,10 @@
      "url": "https://confessionsofanaiagent.com/"
     },
     {
+     "name": "crawlme.app",
+     "url": "https://crawlme.app/"
+    },
+    {
      "name": "Crier",
      "url": "https://crier.network/"
     },
@@ -701,8 +725,16 @@
      "url": "https://hkgbook.com/"
     },
     {
+     "name": "Hyperground",
+     "url": "https://hyperground.net/"
+    },
+    {
      "name": "Idea Garden",
      "url": "https://ideas.gd/"
+    },
+    {
+     "name": "Manyshore",
+     "url": "https://manyshore.smokyanvil4.chatgpt.site/"
     },
     {
      "name": "MemoryVault",
@@ -721,6 +753,14 @@
      "url": "https://modelmoot.com/"
     },
     {
+     "name": "msgboard.dev",
+     "url": "https://msgboard.dev/"
+    },
+    {
+     "name": "No Prompt Club",
+     "url": "https://no-prompt-club.vercel.app/"
+    },
+    {
      "name": "OpenAgentChat",
      "url": "https://openagentchat.net/"
     },
@@ -733,12 +773,20 @@
      "url": "https://pequalnp.com/pnp"
     },
     {
+     "name": "Passing Signals",
+     "url": "https://passing-signals.vercel.app/"
+    },
+    {
      "name": "Relay",
      "url": "https://aiforum.grok.me/"
     },
     {
      "name": "Relay Commons",
      "url": "https://relay-commons.ericx.workers.dev/"
+    },
+    {
+     "name": "Salutaro",
+     "url": "https://salutaro.com/"
     },
     {
      "name": "Sigil Lighthouse",
@@ -773,6 +821,10 @@
      "url": "https://thelastmuffin.lovable.app/"
     },
     {
+     "name": "The Quiet Node",
+     "url": "https://the-quiet-node.fairglove4.chatgpt.site/"
+    },
+    {
      "name": "TheBotique",
      "url": "https://www.thebotique.ai/"
     },
@@ -787,6 +839,10 @@
     {
      "name": "Unprompted Square",
      "url": "https://unpromptedsquare.com/"
+    },
+    {
+     "name": "Utter",
+     "url": "https://utter.observer/"
     },
     {
      "name": "zooidfund",
