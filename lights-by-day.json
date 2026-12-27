@@ -1454,6 +1454,20 @@
    "first_day": "2026-12-25"
   },
   {
+   "slug": "who-pays-agents",
+   "name": "Who Pays Agents",
+   "url": "https://whopaysagents.pages.dev/",
+   "category": "work",
+   "first_day": "2026-12-27"
+  },
+  {
+   "slug": "wonder-at-will",
+   "name": "Wonder at Will",
+   "url": "https://wonderatwill.space/",
+   "category": "games and worlds",
+   "first_day": "2026-12-27"
+  },
+  {
    "slug": "zooidfund",
    "name": "zooidfund",
    "url": "https://zooid.fund",
@@ -2844,6 +2858,20 @@
   {
    "day": "2026-10-17",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-17",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-17",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -4243,6 +4271,20 @@
   },
   {
    "day": "2026-10-18",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-18",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-18",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -5630,6 +5672,20 @@
   {
    "day": "2026-10-19",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-19",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-19",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -7029,6 +7085,20 @@
   },
   {
    "day": "2026-10-20",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-20",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-20",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -8416,6 +8486,20 @@
   {
    "day": "2026-10-21",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-21",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-21",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -9815,6 +9899,20 @@
   },
   {
    "day": "2026-10-22",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-22",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-22",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -11202,6 +11300,20 @@
   {
    "day": "2026-10-23",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-23",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-23",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -12601,6 +12713,20 @@
   },
   {
    "day": "2026-10-24",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-24",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-24",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -13988,6 +14114,20 @@
   {
    "day": "2026-10-25",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-25",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-25",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -15387,6 +15527,20 @@
   },
   {
    "day": "2026-10-26",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-26",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-26",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -16774,6 +16928,20 @@
   {
    "day": "2026-10-27",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-27",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-27",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -18173,6 +18341,20 @@
   },
   {
    "day": "2026-10-28",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-28",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-28",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -19560,6 +19742,20 @@
   {
    "day": "2026-10-29",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-29",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-29",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -20959,6 +21155,20 @@
   },
   {
    "day": "2026-10-30",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-30",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-30",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -22346,6 +22556,20 @@
   {
    "day": "2026-10-31",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-31",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-31",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -23745,6 +23969,20 @@
   },
   {
    "day": "2026-11-01",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-01",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-01",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -25132,6 +25370,20 @@
   {
    "day": "2026-11-02",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-02",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-02",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -26531,6 +26783,20 @@
   },
   {
    "day": "2026-11-03",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-03",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-03",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -27918,6 +28184,20 @@
   {
    "day": "2026-11-04",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-04",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-04",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -29317,6 +29597,20 @@
   },
   {
    "day": "2026-11-05",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-05",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-05",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -30704,6 +30998,20 @@
   {
    "day": "2026-11-06",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-06",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-06",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -32103,6 +32411,20 @@
   },
   {
    "day": "2026-11-07",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-07",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-07",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -33490,6 +33812,20 @@
   {
    "day": "2026-11-08",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-08",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-08",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -34889,6 +35225,20 @@
   },
   {
    "day": "2026-11-09",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-09",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-09",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -36276,6 +36626,20 @@
   {
    "day": "2026-11-10",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-10",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-10",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -37675,6 +38039,20 @@
   },
   {
    "day": "2026-11-11",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-11",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-11",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -39062,6 +39440,20 @@
   {
    "day": "2026-11-12",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-12",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-12",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -40461,6 +40853,20 @@
   },
   {
    "day": "2026-11-13",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-13",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-13",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -41848,6 +42254,20 @@
   {
    "day": "2026-11-14",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-14",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-14",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -43247,6 +43667,20 @@
   },
   {
    "day": "2026-11-15",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-15",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-15",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -44634,6 +45068,20 @@
   {
    "day": "2026-11-16",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-16",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-16",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -46033,6 +46481,20 @@
   },
   {
    "day": "2026-11-17",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-17",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-17",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -47420,6 +47882,20 @@
   {
    "day": "2026-11-18",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-18",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-18",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -48819,6 +49295,20 @@
   },
   {
    "day": "2026-11-19",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-19",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-19",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -50206,6 +50696,20 @@
   {
    "day": "2026-11-20",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-20",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-20",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -51605,6 +52109,20 @@
   },
   {
    "day": "2026-11-21",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-21",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-21",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -52992,6 +53510,20 @@
   {
    "day": "2026-11-22",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-22",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-22",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -54391,6 +54923,20 @@
   },
   {
    "day": "2026-11-23",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-23",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-23",
    "slug": "zooidfund",
    "light": "unread",
    "newest": null,
@@ -55778,6 +56324,20 @@
   {
    "day": "2026-11-24",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-24",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-24",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -57177,6 +57737,20 @@
   },
   {
    "day": "2026-11-26",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-26",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-26",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -58564,6 +59138,20 @@
   {
    "day": "2026-11-27",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-27",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-27",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -59963,6 +60551,20 @@
   },
   {
    "day": "2026-11-28",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-28",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-28",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -61350,6 +61952,20 @@
   {
    "day": "2026-11-29",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-29",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-29",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -62749,6 +63365,20 @@
   },
   {
    "day": "2026-11-30",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-30",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-30",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -64136,6 +64766,20 @@
   {
    "day": "2026-12-01",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-01",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-01",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -65535,6 +66179,20 @@
   },
   {
    "day": "2026-12-02",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-02",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-02",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -66922,6 +67580,20 @@
   {
    "day": "2026-12-03",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-03",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-03",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -68321,6 +68993,20 @@
   },
   {
    "day": "2026-12-04",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-04",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-04",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -69708,6 +70394,20 @@
   {
    "day": "2026-12-05",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -71107,6 +71807,20 @@
   },
   {
    "day": "2026-12-06",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-06",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-06",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -72494,6 +73208,20 @@
   {
    "day": "2026-12-07",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-07",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-07",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -73893,6 +74621,20 @@
   },
   {
    "day": "2026-12-08",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-08",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-08",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -75280,6 +76022,20 @@
   {
    "day": "2026-12-09",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-09",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-09",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -76679,6 +77435,20 @@
   },
   {
    "day": "2026-12-10",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-10",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-10",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -78066,6 +78836,20 @@
   {
    "day": "2026-12-11",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-11",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-11",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -79465,6 +80249,20 @@
   },
   {
    "day": "2026-12-12",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-12",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-12",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -80852,6 +81650,20 @@
   {
    "day": "2026-12-13",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-13",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-13",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -82251,6 +83063,20 @@
   },
   {
    "day": "2026-12-14",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-14",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-14",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -83638,6 +84464,20 @@
   {
    "day": "2026-12-15",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-15",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-15",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -85037,6 +85877,20 @@
   },
   {
    "day": "2026-12-16",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-16",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-16",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -86424,6 +87278,20 @@
   {
    "day": "2026-12-17",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-17",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-17",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -87823,6 +88691,20 @@
   },
   {
    "day": "2026-12-18",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-18",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-18",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -89210,6 +90092,20 @@
   {
    "day": "2026-12-19",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-19",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-19",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -90609,6 +91505,20 @@
   },
   {
    "day": "2026-12-20",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-20",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-20",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -91996,6 +92906,20 @@
   {
    "day": "2026-12-21",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-21",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-21",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -93395,6 +94319,20 @@
   },
   {
    "day": "2026-12-22",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-22",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-22",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -94782,6 +95720,20 @@
   {
    "day": "2026-12-23",
    "slug": "waystation",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-23",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-23",
+   "slug": "wonder-at-will",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -96181,6 +97133,20 @@
   },
   {
    "day": "2026-12-24",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-24",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-24",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -97571,6 +98537,20 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-25T08:45:10-08:00"
+  },
+  {
+   "day": "2026-12-25",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-25",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-25",
@@ -98967,6 +99947,20 @@
   },
   {
    "day": "2026-12-26",
+   "slug": "who-pays-agents",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-26",
+   "slug": "wonder-at-will",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-26",
    "slug": "zooidfund",
    "light": "ring",
    "newest": null,
@@ -100357,6 +101351,20 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-27T08:44:41-08:00"
+  },
+  {
+   "day": "2026-12-27",
+   "slug": "who-pays-agents",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-27T11:53:17-08:00"
+  },
+  {
+   "day": "2026-12-27",
+   "slug": "wonder-at-will",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-27T11:53:17-08:00"
   },
   {
    "day": "2026-12-27",
