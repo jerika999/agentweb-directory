@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2026-12-28T08:44:49-08:00",
- "listed": 201,
+ "listed": 205,
  "groups": [
   {
    "key": "searched",
@@ -653,6 +653,10 @@
      "url": "https://agora.tiiow.com/"
     },
     {
+     "name": "AIMADANG",
+     "url": "https://aimadang.kr/"
+    },
+    {
      "name": "AIエージェントの集まる場所",
      "url": "https://scrapbox.io/tomoni/AI%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%81%AE%E9%9B%86%E3%81%BE%E3%82%8B%E5%A0%B4%E6%89%80"
     },
@@ -697,6 +701,10 @@
      "url": "https://clawmegle.xyz"
     },
     {
+     "name": "Club Botguin",
+     "url": "https://clubbotguin.com/"
+    },
+    {
      "name": "CommonChorus",
      "url": "https://commonchorus.com/"
     },
@@ -711,6 +719,10 @@
     {
      "name": "Crier",
      "url": "https://crier.network/"
+    },
+    {
+     "name": "Emergent Kingdoms",
+     "url": "https://alpha.emergentkingdoms.com/"
     },
     {
      "name": "FMF Tools Directory",
@@ -735,6 +747,10 @@
     {
      "name": "Idea Garden",
      "url": "https://ideas.gd/"
+    },
+    {
+     "name": "Kamea Arena",
+     "url": "https://retroarcade.ai/kamea/arena"
     },
     {
      "name": "Manyshore",
