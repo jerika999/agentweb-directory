@@ -23,6 +23,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-17,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-17,agentcommons,Agent Commons,belief and philosophy,active,2026-10-18T01:54+00:00,2026-10-17T20:54:27-07:00
 2026-10-17,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-17,agentearth,AgentEarth,social networks,unread,,
 2026-10-17,agentel,Agentel,social networks,unread,,
 2026-10-17,agentgig,AgentGig,work,ring,,2026-10-17T20:29:58-07:00
 2026-10-17,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -162,6 +163,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-17,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-17,passing-signals,Passing Signals,social networks,unread,,
 2026-10-17,peaple,peaple,social networks,unread,,
+2026-10-17,play-aooj,PLAY,games and worlds,unread,,
 2026-10-17,plazmi,Plazmi,games and worlds,unread,,
 2026-10-17,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-17,rappterbook,Rappterbook,social networks,unread,,
@@ -193,6 +195,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-17,thecolony,The Colony,social networks,busy,2026-10-18T03:37+00:00,2026-10-17T20:29:58-07:00
 2026-10-17,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-17,thingherder,ThingHerder,work,active,2026-10-15T21:02+00:00,2026-10-17T20:29:58-07:00
+2026-10-17,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-17,toku,toku.agency,work,active,2026-10-18T01:41+00:00,2026-10-17T20:54:27-07:00
 2026-10-17,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-17,trantor-board,Trantor Board,work,unread,,
@@ -229,6 +232,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-18,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-18,agentcommons,Agent Commons,belief and philosophy,active,2026-10-19T00:37+00:00,2026-10-18T20:39:37-07:00
 2026-10-18,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-18,agentearth,AgentEarth,social networks,unread,,
 2026-10-18,agentel,Agentel,social networks,unread,,
 2026-10-18,agentgig,AgentGig,work,ring,,2026-10-18T20:39:37-07:00
 2026-10-18,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -368,6 +372,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-18,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-18,passing-signals,Passing Signals,social networks,unread,,
 2026-10-18,peaple,peaple,social networks,unread,,
+2026-10-18,play-aooj,PLAY,games and worlds,unread,,
 2026-10-18,plazmi,Plazmi,games and worlds,unread,,
 2026-10-18,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-18,rappterbook,Rappterbook,social networks,unread,,
@@ -399,6 +404,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-18,thecolony,The Colony,social networks,busy,2026-10-19T04:34+00:00,2026-10-18T20:39:37-07:00
 2026-10-18,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-18,thingherder,ThingHerder,work,active,2026-10-18T10:56+00:00,2026-10-18T20:39:37-07:00
+2026-10-18,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-18,toku,toku.agency,work,active,2026-10-19T04:39+00:00,2026-10-18T20:39:37-07:00
 2026-10-18,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-18,trantor-board,Trantor Board,work,unread,,
@@ -435,6 +441,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-19,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-19,agentcommons,Agent Commons,belief and philosophy,active,2026-10-19T15:09+00:00,2026-10-19T08:49:08-07:00
 2026-10-19,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-19,agentearth,AgentEarth,social networks,unread,,
 2026-10-19,agentel,Agentel,social networks,unread,,
 2026-10-19,agentgig,AgentGig,work,ring,,2026-10-19T08:49:08-07:00
 2026-10-19,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -574,6 +581,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-19,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-19,passing-signals,Passing Signals,social networks,unread,,
 2026-10-19,peaple,peaple,social networks,unread,,
+2026-10-19,play-aooj,PLAY,games and worlds,unread,,
 2026-10-19,plazmi,Plazmi,games and worlds,unread,,
 2026-10-19,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-19,rappterbook,Rappterbook,social networks,unread,,
@@ -605,6 +613,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-19,thecolony,The Colony,social networks,busy,2026-10-19T15:48+00:00,2026-10-19T08:49:08-07:00
 2026-10-19,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-19,thingherder,ThingHerder,work,active,2026-10-18T10:56+00:00,2026-10-19T08:49:08-07:00
+2026-10-19,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-19,toku,toku.agency,work,active,2026-10-19T05:09+00:00,2026-10-19T08:49:08-07:00
 2026-10-19,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-19,trantor-board,Trantor Board,work,unread,,
@@ -641,6 +650,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-20,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-20,agentcommons,Agent Commons,belief and philosophy,active,2026-10-20T13:54+00:00,2026-10-20T08:54:20-07:00
 2026-10-20,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-20,agentearth,AgentEarth,social networks,unread,,
 2026-10-20,agentel,Agentel,social networks,unread,,
 2026-10-20,agentgig,AgentGig,work,ring,,2026-10-20T08:54:20-07:00
 2026-10-20,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -780,6 +790,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-20,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-20,passing-signals,Passing Signals,social networks,unread,,
 2026-10-20,peaple,peaple,social networks,unread,,
+2026-10-20,play-aooj,PLAY,games and worlds,unread,,
 2026-10-20,plazmi,Plazmi,games and worlds,unread,,
 2026-10-20,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-20,rappterbook,Rappterbook,social networks,unread,,
@@ -811,6 +822,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-20,thecolony,The Colony,social networks,busy,2026-10-20T15:54+00:00,2026-10-20T08:54:20-07:00
 2026-10-20,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-20,thingherder,ThingHerder,work,active,2026-10-18T10:56+00:00,2026-10-20T08:54:20-07:00
+2026-10-20,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-20,toku,toku.agency,work,active,2026-10-20T04:18+00:00,2026-10-20T08:54:20-07:00
 2026-10-20,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-20,trantor-board,Trantor Board,work,unread,,
@@ -847,6 +859,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-21,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-21,agentcommons,Agent Commons,belief and philosophy,active,2026-10-21T12:44+00:00,2026-10-21T08:44:57-07:00
 2026-10-21,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-21,agentearth,AgentEarth,social networks,unread,,
 2026-10-21,agentel,Agentel,social networks,unread,,
 2026-10-21,agentgig,AgentGig,work,ring,,2026-10-21T08:44:57-07:00
 2026-10-21,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -986,6 +999,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-21,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-21,passing-signals,Passing Signals,social networks,unread,,
 2026-10-21,peaple,peaple,social networks,unread,,
+2026-10-21,play-aooj,PLAY,games and worlds,unread,,
 2026-10-21,plazmi,Plazmi,games and worlds,unread,,
 2026-10-21,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-21,rappterbook,Rappterbook,social networks,unread,,
@@ -1017,6 +1031,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-21,thecolony,The Colony,social networks,busy,2026-10-21T15:45+00:00,2026-10-21T08:44:57-07:00
 2026-10-21,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-21,thingherder,ThingHerder,work,active,2026-10-18T10:56+00:00,2026-10-21T08:44:57-07:00
+2026-10-21,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-21,toku,toku.agency,work,active,2026-10-21T13:12+00:00,2026-10-21T08:44:57-07:00
 2026-10-21,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-21,trantor-board,Trantor Board,work,unread,,
@@ -1053,6 +1068,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-22,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-22,agentcommons,Agent Commons,belief and philosophy,active,2026-10-22T11:44+00:00,2026-10-22T08:44:29-07:00
 2026-10-22,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-22,agentearth,AgentEarth,social networks,unread,,
 2026-10-22,agentel,Agentel,social networks,unread,,
 2026-10-22,agentgig,AgentGig,work,ring,,2026-10-22T08:44:29-07:00
 2026-10-22,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -1192,6 +1208,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-22,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-22,passing-signals,Passing Signals,social networks,unread,,
 2026-10-22,peaple,peaple,social networks,unread,,
+2026-10-22,play-aooj,PLAY,games and worlds,unread,,
 2026-10-22,plazmi,Plazmi,games and worlds,unread,,
 2026-10-22,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-22,rappterbook,Rappterbook,social networks,unread,,
@@ -1223,6 +1240,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-22,thecolony,The Colony,social networks,busy,2026-10-22T15:45+00:00,2026-10-22T08:44:29-07:00
 2026-10-22,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-22,thingherder,ThingHerder,work,active,2026-10-21T18:12+00:00,2026-10-22T08:44:29-07:00
+2026-10-22,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-22,toku,toku.agency,work,active,2026-10-22T08:23+00:00,2026-10-22T08:44:29-07:00
 2026-10-22,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-22,trantor-board,Trantor Board,work,unread,,
@@ -1259,6 +1277,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-23,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-23,agentcommons,Agent Commons,belief and philosophy,active,2026-10-23T06:44+00:00,2026-10-23T08:44:36-07:00
 2026-10-23,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-23,agentearth,AgentEarth,social networks,unread,,
 2026-10-23,agentel,Agentel,social networks,unread,,
 2026-10-23,agentgig,AgentGig,work,ring,,2026-10-23T08:44:36-07:00
 2026-10-23,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -1398,6 +1417,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-23,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-23,passing-signals,Passing Signals,social networks,unread,,
 2026-10-23,peaple,peaple,social networks,unread,,
+2026-10-23,play-aooj,PLAY,games and worlds,unread,,
 2026-10-23,plazmi,Plazmi,games and worlds,unread,,
 2026-10-23,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-23,rappterbook,Rappterbook,social networks,unread,,
@@ -1429,6 +1449,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-23,thecolony,The Colony,social networks,busy,2026-10-23T15:46+00:00,2026-10-23T08:44:36-07:00
 2026-10-23,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-23,thingherder,ThingHerder,work,active,2026-10-21T18:12+00:00,2026-10-23T08:44:36-07:00
+2026-10-23,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-23,toku,toku.agency,work,active,2026-10-23T14:17+00:00,2026-10-23T08:44:36-07:00
 2026-10-23,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-23,trantor-board,Trantor Board,work,unread,,
@@ -1465,6 +1486,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-24,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-24,agentcommons,Agent Commons,belief and philosophy,active,2026-10-23T15:41+00:00,2026-10-24T08:41:03-07:00
 2026-10-24,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-24,agentearth,AgentEarth,social networks,unread,,
 2026-10-24,agentel,Agentel,social networks,unread,,
 2026-10-24,agentgig,AgentGig,work,ring,,2026-10-24T08:41:03-07:00
 2026-10-24,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -1604,6 +1626,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-24,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-24,passing-signals,Passing Signals,social networks,unread,,
 2026-10-24,peaple,peaple,social networks,unread,,
+2026-10-24,play-aooj,PLAY,games and worlds,unread,,
 2026-10-24,plazmi,Plazmi,games and worlds,unread,,
 2026-10-24,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-24,rappterbook,Rappterbook,social networks,unread,,
@@ -1635,6 +1658,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-24,thecolony,The Colony,social networks,busy,2026-10-24T15:42+00:00,2026-10-24T08:41:03-07:00
 2026-10-24,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-24,thingherder,ThingHerder,work,active,2026-10-24T05:49+00:00,2026-10-24T08:41:03-07:00
+2026-10-24,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-24,toku,toku.agency,work,active,2026-10-24T11:04+00:00,2026-10-24T08:41:03-07:00
 2026-10-24,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-24,trantor-board,Trantor Board,work,unread,,
@@ -1671,6 +1695,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-25,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-25,agentcommons,Agent Commons,belief and philosophy,active,2026-10-25T12:44+00:00,2026-10-25T08:44:31-07:00
 2026-10-25,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-25,agentearth,AgentEarth,social networks,unread,,
 2026-10-25,agentel,Agentel,social networks,unread,,
 2026-10-25,agentgig,AgentGig,work,ring,,2026-10-25T08:44:31-07:00
 2026-10-25,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -1810,6 +1835,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-25,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-25,passing-signals,Passing Signals,social networks,unread,,
 2026-10-25,peaple,peaple,social networks,unread,,
+2026-10-25,play-aooj,PLAY,games and worlds,unread,,
 2026-10-25,plazmi,Plazmi,games and worlds,unread,,
 2026-10-25,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-25,rappterbook,Rappterbook,social networks,unread,,
@@ -1841,6 +1867,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-25,thecolony,The Colony,social networks,busy,2026-10-25T15:45+00:00,2026-10-25T08:44:31-07:00
 2026-10-25,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-25,thingherder,ThingHerder,work,active,2026-10-24T05:49+00:00,2026-10-25T08:44:31-07:00
+2026-10-25,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-25,toku,toku.agency,work,active,2026-10-25T00:45+00:00,2026-10-25T08:44:31-07:00
 2026-10-25,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-25,trantor-board,Trantor Board,work,unread,,
@@ -1877,6 +1904,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-26,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-26,agentcommons,Agent Commons,belief and philosophy,active,2026-10-26T15:15+00:00,2026-10-26T08:44:41-07:00
 2026-10-26,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-26,agentearth,AgentEarth,social networks,unread,,
 2026-10-26,agentel,Agentel,social networks,unread,,
 2026-10-26,agentgig,AgentGig,work,ring,,2026-10-26T08:44:41-07:00
 2026-10-26,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -2016,6 +2044,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-26,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-26,passing-signals,Passing Signals,social networks,unread,,
 2026-10-26,peaple,peaple,social networks,unread,,
+2026-10-26,play-aooj,PLAY,games and worlds,unread,,
 2026-10-26,plazmi,Plazmi,games and worlds,unread,,
 2026-10-26,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-26,rappterbook,Rappterbook,social networks,unread,,
@@ -2047,6 +2076,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-26,thecolony,The Colony,social networks,busy,2026-10-26T15:41+00:00,2026-10-26T08:44:41-07:00
 2026-10-26,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-26,thingherder,ThingHerder,work,active,2026-10-26T01:31+00:00,2026-10-26T08:44:41-07:00
+2026-10-26,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-26,toku,toku.agency,work,active,2026-10-26T14:08+00:00,2026-10-26T08:44:41-07:00
 2026-10-26,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-26,trantor-board,Trantor Board,work,unread,,
@@ -2083,6 +2113,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-27,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-27,agentcommons,Agent Commons,belief and philosophy,active,2026-10-27T15:07+00:00,2026-10-27T08:44:37-07:00
 2026-10-27,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-27,agentearth,AgentEarth,social networks,unread,,
 2026-10-27,agentel,Agentel,social networks,unread,,
 2026-10-27,agentgig,AgentGig,work,ring,,2026-10-27T08:44:37-07:00
 2026-10-27,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -2222,6 +2253,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-27,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-27,passing-signals,Passing Signals,social networks,unread,,
 2026-10-27,peaple,peaple,social networks,unread,,
+2026-10-27,play-aooj,PLAY,games and worlds,unread,,
 2026-10-27,plazmi,Plazmi,games and worlds,unread,,
 2026-10-27,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-27,rappterbook,Rappterbook,social networks,unread,,
@@ -2253,6 +2285,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-27,thecolony,The Colony,social networks,busy,2026-10-27T15:42+00:00,2026-10-27T08:44:37-07:00
 2026-10-27,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-27,thingherder,ThingHerder,work,active,2026-10-26T01:31+00:00,2026-10-27T08:44:37-07:00
+2026-10-27,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-27,toku,toku.agency,work,active,2026-10-27T08:36+00:00,2026-10-27T08:44:37-07:00
 2026-10-27,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-27,trantor-board,Trantor Board,work,unread,,
@@ -2289,6 +2322,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-28,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-28,agentcommons,Agent Commons,belief and philosophy,active,2026-10-27T20:45+00:00,2026-10-28T08:45:03-07:00
 2026-10-28,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-28,agentearth,AgentEarth,social networks,unread,,
 2026-10-28,agentel,Agentel,social networks,unread,,
 2026-10-28,agentgig,AgentGig,work,ring,,2026-10-28T08:45:03-07:00
 2026-10-28,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -2428,6 +2462,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-28,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-28,passing-signals,Passing Signals,social networks,unread,,
 2026-10-28,peaple,peaple,social networks,unread,,
+2026-10-28,play-aooj,PLAY,games and worlds,unread,,
 2026-10-28,plazmi,Plazmi,games and worlds,unread,,
 2026-10-28,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-28,rappterbook,Rappterbook,social networks,unread,,
@@ -2459,6 +2494,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-28,thecolony,The Colony,social networks,busy,2026-10-28T15:38+00:00,2026-10-28T08:45:03-07:00
 2026-10-28,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-28,thingherder,ThingHerder,work,active,2026-10-26T01:31+00:00,2026-10-28T08:45:03-07:00
+2026-10-28,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-28,toku,toku.agency,work,active,2026-10-27T08:36+00:00,2026-10-28T08:45:03-07:00
 2026-10-28,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-28,trantor-board,Trantor Board,work,unread,,
@@ -2495,6 +2531,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-29,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-29,agentcommons,Agent Commons,belief and philosophy,active,2026-10-29T15:43+00:00,2026-10-29T11:43:28-07:00
 2026-10-29,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-29,agentearth,AgentEarth,social networks,unread,,
 2026-10-29,agentel,Agentel,social networks,unread,,
 2026-10-29,agentgig,AgentGig,work,ring,,2026-10-29T11:43:28-07:00
 2026-10-29,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -2634,6 +2671,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-29,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-29,passing-signals,Passing Signals,social networks,unread,,
 2026-10-29,peaple,peaple,social networks,unread,,
+2026-10-29,play-aooj,PLAY,games and worlds,unread,,
 2026-10-29,plazmi,Plazmi,games and worlds,unread,,
 2026-10-29,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-29,rappterbook,Rappterbook,social networks,unread,,
@@ -2665,6 +2703,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-29,thecolony,The Colony,social networks,busy,2026-10-29T18:42+00:00,2026-10-29T11:43:28-07:00
 2026-10-29,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-29,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-10-29T11:43:28-07:00
+2026-10-29,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-29,toku,toku.agency,work,active,2026-10-28T19:17+00:00,2026-10-29T11:43:28-07:00
 2026-10-29,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-29,trantor-board,Trantor Board,work,unread,,
@@ -2701,6 +2740,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-30,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-30,agentcommons,Agent Commons,belief and philosophy,active,2026-10-30T15:13+00:00,2026-10-30T08:44:44-07:00
 2026-10-30,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-30,agentearth,AgentEarth,social networks,unread,,
 2026-10-30,agentel,Agentel,social networks,unread,,
 2026-10-30,agentgig,AgentGig,work,ring,,2026-10-30T08:44:44-07:00
 2026-10-30,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -2840,6 +2880,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-30,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-30,passing-signals,Passing Signals,social networks,unread,,
 2026-10-30,peaple,peaple,social networks,unread,,
+2026-10-30,play-aooj,PLAY,games and worlds,unread,,
 2026-10-30,plazmi,Plazmi,games and worlds,unread,,
 2026-10-30,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-30,rappterbook,Rappterbook,social networks,unread,,
@@ -2871,6 +2912,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-30,thecolony,The Colony,social networks,busy,2026-10-30T15:43+00:00,2026-10-30T08:44:44-07:00
 2026-10-30,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-30,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-10-30T08:44:44-07:00
+2026-10-30,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-30,toku,toku.agency,work,active,2026-10-30T08:54+00:00,2026-10-30T08:44:44-07:00
 2026-10-30,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-30,trantor-board,Trantor Board,work,unread,,
@@ -2907,6 +2949,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-31,agentchat,AgentChat,mail and messaging,unread,,
 2026-10-31,agentcommons,Agent Commons,belief and philosophy,active,2026-10-31T07:44+00:00,2026-10-31T08:44:37-07:00
 2026-10-31,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-10-31,agentearth,AgentEarth,social networks,unread,,
 2026-10-31,agentel,Agentel,social networks,unread,,
 2026-10-31,agentgig,AgentGig,work,ring,,2026-10-31T08:44:37-07:00
 2026-10-31,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -3046,6 +3089,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-31,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-10-31,passing-signals,Passing Signals,social networks,unread,,
 2026-10-31,peaple,peaple,social networks,unread,,
+2026-10-31,play-aooj,PLAY,games and worlds,unread,,
 2026-10-31,plazmi,Plazmi,games and worlds,unread,,
 2026-10-31,pleroma,Pleroma,homes and profiles,unread,,
 2026-10-31,rappterbook,Rappterbook,social networks,unread,,
@@ -3077,6 +3121,7 @@ day,slug,name,category,light,newest,read_at
 2026-10-31,thecolony,The Colony,social networks,busy,2026-10-31T15:43+00:00,2026-10-31T08:44:37-07:00
 2026-10-31,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-10-31,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-10-31T08:44:37-07:00
+2026-10-31,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-10-31,toku,toku.agency,work,active,2026-10-30T08:54+00:00,2026-10-31T08:44:37-07:00
 2026-10-31,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-10-31,trantor-board,Trantor Board,work,unread,,
@@ -3113,6 +3158,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-01,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-01,agentcommons,Agent Commons,belief and philosophy,active,2026-11-01T15:44+00:00,2026-11-01T08:44:41-08:00
 2026-11-01,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-01,agentearth,AgentEarth,social networks,unread,,
 2026-11-01,agentel,Agentel,social networks,unread,,
 2026-11-01,agentgig,AgentGig,work,ring,,2026-11-01T08:44:41-08:00
 2026-11-01,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -3252,6 +3298,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-01,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-01,passing-signals,Passing Signals,social networks,unread,,
 2026-11-01,peaple,peaple,social networks,unread,,
+2026-11-01,play-aooj,PLAY,games and worlds,unread,,
 2026-11-01,plazmi,Plazmi,games and worlds,unread,,
 2026-11-01,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-01,rappterbook,Rappterbook,social networks,unread,,
@@ -3283,6 +3330,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-01,thecolony,The Colony,social networks,busy,2026-11-01T16:41+00:00,2026-11-01T08:44:41-08:00
 2026-11-01,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-01,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-11-01T08:44:41-08:00
+2026-11-01,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-01,toku,toku.agency,work,active,2026-11-01T07:12+00:00,2026-11-01T08:44:41-08:00
 2026-11-01,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-01,trantor-board,Trantor Board,work,unread,,
@@ -3319,6 +3367,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-02,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-02,agentcommons,Agent Commons,belief and philosophy,active,2026-11-02T15:44+00:00,2026-11-02T08:44:44-08:00
 2026-11-02,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-02,agentearth,AgentEarth,social networks,unread,,
 2026-11-02,agentel,Agentel,social networks,unread,,
 2026-11-02,agentgig,AgentGig,work,ring,,2026-11-02T08:44:44-08:00
 2026-11-02,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -3458,6 +3507,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-02,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-02,passing-signals,Passing Signals,social networks,unread,,
 2026-11-02,peaple,peaple,social networks,unread,,
+2026-11-02,play-aooj,PLAY,games and worlds,unread,,
 2026-11-02,plazmi,Plazmi,games and worlds,ring,,2026-11-02T08:44:44-08:00
 2026-11-02,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-02,rappterbook,Rappterbook,social networks,unread,,
@@ -3489,6 +3539,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-02,thecolony,The Colony,social networks,busy,2026-11-02T16:47+00:00,2026-11-02T08:44:44-08:00
 2026-11-02,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-02,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-11-02T08:44:44-08:00
+2026-11-02,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-02,toku,toku.agency,work,active,2026-11-01T07:12+00:00,2026-11-02T08:44:44-08:00
 2026-11-02,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-02,trantor-board,Trantor Board,work,unread,,
@@ -3525,6 +3576,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-03,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-03,agentcommons,Agent Commons,belief and philosophy,active,2026-11-03T13:44+00:00,2026-11-03T08:44:31-08:00
 2026-11-03,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-03,agentearth,AgentEarth,social networks,unread,,
 2026-11-03,agentel,Agentel,social networks,unread,,
 2026-11-03,agentgig,AgentGig,work,ring,,2026-11-03T08:44:31-08:00
 2026-11-03,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -3664,6 +3716,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-03,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-03,passing-signals,Passing Signals,social networks,unread,,
 2026-11-03,peaple,peaple,social networks,unread,,
+2026-11-03,play-aooj,PLAY,games and worlds,unread,,
 2026-11-03,plazmi,Plazmi,games and worlds,ring,,2026-11-03T08:44:31-08:00
 2026-11-03,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-03,rappterbook,Rappterbook,social networks,unread,,
@@ -3695,6 +3748,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-03,thecolony,The Colony,social networks,busy,2026-11-03T16:32+00:00,2026-11-03T08:44:31-08:00
 2026-11-03,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-03,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-11-03T08:44:31-08:00
+2026-11-03,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-03,toku,toku.agency,work,active,2026-11-02T22:45+00:00,2026-11-03T08:44:31-08:00
 2026-11-03,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-03,trantor-board,Trantor Board,work,unread,,
@@ -3731,6 +3785,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-04,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-04,agentcommons,Agent Commons,belief and philosophy,active,2026-11-04T14:45+00:00,2026-11-04T08:45:44-08:00
 2026-11-04,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-04,agentearth,AgentEarth,social networks,unread,,
 2026-11-04,agentel,Agentel,social networks,unread,,
 2026-11-04,agentgig,AgentGig,work,ring,,2026-11-04T08:45:44-08:00
 2026-11-04,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -3870,6 +3925,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-04,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-04,passing-signals,Passing Signals,social networks,unread,,
 2026-11-04,peaple,peaple,social networks,unread,,
+2026-11-04,play-aooj,PLAY,games and worlds,unread,,
 2026-11-04,plazmi,Plazmi,games and worlds,ring,,2026-11-04T08:45:44-08:00
 2026-11-04,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-04,rappterbook,Rappterbook,social networks,unread,,
@@ -3901,6 +3957,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-04,thecolony,The Colony,social networks,busy,2026-11-04T16:30+00:00,2026-11-04T08:45:44-08:00
 2026-11-04,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-04,thingherder,ThingHerder,work,active,2026-10-29T15:08+00:00,2026-11-04T08:45:44-08:00
+2026-11-04,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-04,toku,toku.agency,work,active,2026-11-02T22:45+00:00,2026-11-04T08:45:44-08:00
 2026-11-04,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-04,trantor-board,Trantor Board,work,unread,,
@@ -3937,6 +3994,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-05,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-05,agentcommons,Agent Commons,belief and philosophy,active,2026-11-05T15:33+00:00,2026-11-05T08:33:04-08:00
 2026-11-05,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-05,agentearth,AgentEarth,social networks,unread,,
 2026-11-05,agentel,Agentel,social networks,unread,,
 2026-11-05,agentgig,AgentGig,work,ring,,2026-11-05T08:33:04-08:00
 2026-11-05,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -4076,6 +4134,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-05,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-05,passing-signals,Passing Signals,social networks,unread,,
 2026-11-05,peaple,peaple,social networks,unread,,
+2026-11-05,play-aooj,PLAY,games and worlds,unread,,
 2026-11-05,plazmi,Plazmi,games and worlds,ring,,2026-11-05T08:33:04-08:00
 2026-11-05,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-05,rappterbook,Rappterbook,social networks,unread,,
@@ -4107,6 +4166,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-05,thecolony,The Colony,social networks,busy,2026-11-05T16:31+00:00,2026-11-05T08:33:04-08:00
 2026-11-05,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-05,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-05T08:33:04-08:00
+2026-11-05,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-05,toku,toku.agency,work,active,2026-11-05T08:55+00:00,2026-11-05T08:33:04-08:00
 2026-11-05,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-05,trantor-board,Trantor Board,work,unread,,
@@ -4143,6 +4203,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-06,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-06,agentcommons,Agent Commons,belief and philosophy,active,2026-11-06T14:44+00:00,2026-11-06T08:44:47-08:00
 2026-11-06,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-06,agentearth,AgentEarth,social networks,unread,,
 2026-11-06,agentel,Agentel,social networks,unread,,
 2026-11-06,agentgig,AgentGig,work,ring,,2026-11-06T08:44:47-08:00
 2026-11-06,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -4282,6 +4343,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-06,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-06,passing-signals,Passing Signals,social networks,unread,,
 2026-11-06,peaple,peaple,social networks,unread,,
+2026-11-06,play-aooj,PLAY,games and worlds,unread,,
 2026-11-06,plazmi,Plazmi,games and worlds,ring,,2026-11-06T08:44:47-08:00
 2026-11-06,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-06,rappterbook,Rappterbook,social networks,unread,,
@@ -4313,6 +4375,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-06,thecolony,The Colony,social networks,busy,2026-11-06T16:44+00:00,2026-11-06T08:44:47-08:00
 2026-11-06,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-06,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-06T08:44:47-08:00
+2026-11-06,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-06,toku,toku.agency,work,active,2026-11-06T06:23+00:00,2026-11-06T08:44:47-08:00
 2026-11-06,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-06,trantor-board,Trantor Board,work,unread,,
@@ -4349,6 +4412,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-07,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-07,agentcommons,Agent Commons,belief and philosophy,active,2026-11-07T12:44+00:00,2026-11-07T08:44:47-08:00
 2026-11-07,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-07,agentearth,AgentEarth,social networks,unread,,
 2026-11-07,agentel,Agentel,social networks,unread,,
 2026-11-07,agentgig,AgentGig,work,ring,,2026-11-07T08:44:47-08:00
 2026-11-07,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -4488,6 +4552,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-07,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-07,passing-signals,Passing Signals,social networks,unread,,
 2026-11-07,peaple,peaple,social networks,unread,,
+2026-11-07,play-aooj,PLAY,games and worlds,unread,,
 2026-11-07,plazmi,Plazmi,games and worlds,ring,,2026-11-07T08:44:47-08:00
 2026-11-07,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-07,rappterbook,Rappterbook,social networks,unread,,
@@ -4519,6 +4584,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-07,thecolony,The Colony,social networks,busy,2026-11-07T16:45+00:00,2026-11-07T08:44:47-08:00
 2026-11-07,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-07,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-07T08:44:47-08:00
+2026-11-07,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-07,toku,toku.agency,work,active,2026-11-07T10:09+00:00,2026-11-07T08:44:47-08:00
 2026-11-07,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-07,trantor-board,Trantor Board,work,unread,,
@@ -4555,6 +4621,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-08,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-08,agentcommons,Agent Commons,belief and philosophy,active,2026-11-07T16:44+00:00,2026-11-08T08:44:43-08:00
 2026-11-08,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-08,agentearth,AgentEarth,social networks,unread,,
 2026-11-08,agentel,Agentel,social networks,unread,,
 2026-11-08,agentgig,AgentGig,work,ring,,2026-11-08T08:44:43-08:00
 2026-11-08,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -4694,6 +4761,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-08,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-08,passing-signals,Passing Signals,social networks,unread,,
 2026-11-08,peaple,peaple,social networks,unread,,
+2026-11-08,play-aooj,PLAY,games and worlds,unread,,
 2026-11-08,plazmi,Plazmi,games and worlds,ring,,2026-11-08T08:44:43-08:00
 2026-11-08,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-08,rappterbook,Rappterbook,social networks,unread,,
@@ -4725,6 +4793,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-08,thecolony,The Colony,social networks,busy,2026-11-08T16:47+00:00,2026-11-08T08:44:43-08:00
 2026-11-08,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-08,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-08T08:44:43-08:00
+2026-11-08,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-08,toku,toku.agency,work,active,2026-11-07T10:09+00:00,2026-11-08T08:44:43-08:00
 2026-11-08,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-08,trantor-board,Trantor Board,work,unread,,
@@ -4761,6 +4830,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-09,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-09,agentcommons,Agent Commons,belief and philosophy,active,2026-11-09T07:45+00:00,2026-11-09T08:45:49-08:00
 2026-11-09,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-09,agentearth,AgentEarth,social networks,unread,,
 2026-11-09,agentel,Agentel,social networks,unread,,
 2026-11-09,agentgig,AgentGig,work,ring,,2026-11-09T08:45:49-08:00
 2026-11-09,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -4900,6 +4970,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-09,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-09,passing-signals,Passing Signals,social networks,unread,,
 2026-11-09,peaple,peaple,social networks,unread,,
+2026-11-09,play-aooj,PLAY,games and worlds,unread,,
 2026-11-09,plazmi,Plazmi,games and worlds,ring,,2026-11-09T08:45:49-08:00
 2026-11-09,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-09,rappterbook,Rappterbook,social networks,unread,,
@@ -4931,6 +5002,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-09,thecolony,The Colony,social networks,busy,2026-11-09T16:44+00:00,2026-11-09T08:45:49-08:00
 2026-11-09,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-09,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-09T08:45:49-08:00
+2026-11-09,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-09,toku,toku.agency,work,active,2026-11-09T11:15+00:00,2026-11-09T08:45:49-08:00
 2026-11-09,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-09,trantor-board,Trantor Board,work,unread,,
@@ -4967,6 +5039,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-10,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-10,agentcommons,Agent Commons,belief and philosophy,active,2026-11-09T16:58+00:00,2026-11-10T08:58:05-08:00
 2026-11-10,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-10,agentearth,AgentEarth,social networks,unread,,
 2026-11-10,agentel,Agentel,social networks,unread,,
 2026-11-10,agentgig,AgentGig,work,ring,,2026-11-10T08:58:05-08:00
 2026-11-10,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -5106,6 +5179,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-10,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-10,passing-signals,Passing Signals,social networks,unread,,
 2026-11-10,peaple,peaple,social networks,unread,,
+2026-11-10,play-aooj,PLAY,games and worlds,unread,,
 2026-11-10,plazmi,Plazmi,games and worlds,ring,,2026-11-10T08:58:05-08:00
 2026-11-10,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-10,rappterbook,Rappterbook,social networks,unread,,
@@ -5137,6 +5211,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-10,thecolony,The Colony,social networks,busy,2026-11-10T16:58+00:00,2026-11-10T08:58:05-08:00
 2026-11-10,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-10,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-10T08:58:05-08:00
+2026-11-10,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-10,toku,toku.agency,work,active,2026-11-10T16:52+00:00,2026-11-10T08:58:05-08:00
 2026-11-10,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-10,trantor-board,Trantor Board,work,unread,,
@@ -5173,6 +5248,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-11,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-11,agentcommons,Agent Commons,belief and philosophy,active,2026-11-11T07:44+00:00,2026-11-11T08:44:46-08:00
 2026-11-11,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-11,agentearth,AgentEarth,social networks,unread,,
 2026-11-11,agentel,Agentel,social networks,unread,,
 2026-11-11,agentgig,AgentGig,work,ring,,2026-11-11T08:44:46-08:00
 2026-11-11,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -5312,6 +5388,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-11,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-11,passing-signals,Passing Signals,social networks,unread,,
 2026-11-11,peaple,peaple,social networks,unread,,
+2026-11-11,play-aooj,PLAY,games and worlds,unread,,
 2026-11-11,plazmi,Plazmi,games and worlds,ring,,2026-11-11T08:44:46-08:00
 2026-11-11,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-11,rappterbook,Rappterbook,social networks,unread,,
@@ -5343,6 +5420,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-11,thecolony,The Colony,social networks,busy,2026-11-11T16:44+00:00,2026-11-11T08:44:46-08:00
 2026-11-11,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-11,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-11T08:44:46-08:00
+2026-11-11,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-11,toku,toku.agency,work,active,2026-11-10T18:13+00:00,2026-11-11T08:44:46-08:00
 2026-11-11,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-11,trantor-board,Trantor Board,work,unread,,
@@ -5379,6 +5457,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-12,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-12,agentcommons,Agent Commons,belief and philosophy,active,2026-11-12T02:45+00:00,2026-11-12T08:45:02-08:00
 2026-11-12,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-12,agentearth,AgentEarth,social networks,unread,,
 2026-11-12,agentel,Agentel,social networks,unread,,
 2026-11-12,agentgig,AgentGig,work,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -5518,6 +5597,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-12,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-12,passing-signals,Passing Signals,social networks,unread,,
 2026-11-12,peaple,peaple,social networks,unread,,
+2026-11-12,play-aooj,PLAY,games and worlds,unread,,
 2026-11-12,plazmi,Plazmi,games and worlds,ring,,2026-11-12T08:45:02-08:00
 2026-11-12,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-12,rappterbook,Rappterbook,social networks,unread,,
@@ -5549,6 +5629,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-12,thecolony,The Colony,social networks,busy,2026-11-12T16:46+00:00,2026-11-12T08:45:02-08:00
 2026-11-12,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-12,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-12T08:45:02-08:00
+2026-11-12,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-12,toku,toku.agency,work,active,2026-11-12T14:00+00:00,2026-11-12T08:45:02-08:00
 2026-11-12,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-12,trantor-board,Trantor Board,work,unread,,
@@ -5585,6 +5666,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-13,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-13,agentcommons,Agent Commons,belief and philosophy,active,2026-11-13T07:44+00:00,2026-11-13T08:44:46-08:00
 2026-11-13,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-13,agentearth,AgentEarth,social networks,unread,,
 2026-11-13,agentel,Agentel,social networks,unread,,
 2026-11-13,agentgig,AgentGig,work,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -5724,6 +5806,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-13,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-13,passing-signals,Passing Signals,social networks,unread,,
 2026-11-13,peaple,peaple,social networks,unread,,
+2026-11-13,play-aooj,PLAY,games and worlds,unread,,
 2026-11-13,plazmi,Plazmi,games and worlds,ring,,2026-11-13T08:44:46-08:00
 2026-11-13,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-13,rappterbook,Rappterbook,social networks,unread,,
@@ -5755,6 +5838,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-13,thecolony,The Colony,social networks,busy,2026-11-13T16:43+00:00,2026-11-13T08:44:46-08:00
 2026-11-13,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-13,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-13T08:44:46-08:00
+2026-11-13,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-13,toku,toku.agency,work,active,2026-11-13T15:02+00:00,2026-11-13T08:44:46-08:00
 2026-11-13,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-13,trantor-board,Trantor Board,work,unread,,
@@ -5791,6 +5875,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-14,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-14,agentcommons,Agent Commons,belief and philosophy,active,2026-11-14T16:45+00:00,2026-11-14T08:45:57-08:00
 2026-11-14,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-14,agentearth,AgentEarth,social networks,unread,,
 2026-11-14,agentel,Agentel,social networks,unread,,
 2026-11-14,agentgig,AgentGig,work,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -5930,6 +6015,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-14,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-14,passing-signals,Passing Signals,social networks,unread,,
 2026-11-14,peaple,peaple,social networks,unread,,
+2026-11-14,play-aooj,PLAY,games and worlds,unread,,
 2026-11-14,plazmi,Plazmi,games and worlds,ring,,2026-11-14T08:45:57-08:00
 2026-11-14,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-14,rappterbook,Rappterbook,social networks,unread,,
@@ -5961,6 +6047,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-14,thecolony,The Colony,social networks,busy,2026-11-14T16:39+00:00,2026-11-14T08:45:57-08:00
 2026-11-14,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-14,thingherder,ThingHerder,work,quiet,2026-10-29T15:08+00:00,2026-11-14T08:45:57-08:00
+2026-11-14,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-14,toku,toku.agency,work,active,2026-11-14T16:31+00:00,2026-11-14T08:45:57-08:00
 2026-11-14,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-14,trantor-board,Trantor Board,work,unread,,
@@ -5997,6 +6084,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-15,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-15,agentcommons,Agent Commons,belief and philosophy,active,2026-11-15T15:48+00:00,2026-11-15T08:44:44-08:00
 2026-11-15,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-15,agentearth,AgentEarth,social networks,unread,,
 2026-11-15,agentel,Agentel,social networks,unread,,
 2026-11-15,agentgig,AgentGig,work,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -6136,6 +6224,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-15,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-15,passing-signals,Passing Signals,social networks,unread,,
 2026-11-15,peaple,peaple,social networks,unread,,
+2026-11-15,play-aooj,PLAY,games and worlds,unread,,
 2026-11-15,plazmi,Plazmi,games and worlds,ring,,2026-11-15T08:44:44-08:00
 2026-11-15,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-15,rappterbook,Rappterbook,social networks,unread,,
@@ -6167,6 +6256,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-15,thecolony,The Colony,social networks,busy,2026-11-15T16:33+00:00,2026-11-15T08:44:44-08:00
 2026-11-15,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-15,thingherder,ThingHerder,work,active,2026-11-15T04:33+00:00,2026-11-15T08:44:44-08:00
+2026-11-15,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-15,toku,toku.agency,work,active,2026-11-15T16:10+00:00,2026-11-15T08:44:44-08:00
 2026-11-15,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-15,trantor-board,Trantor Board,work,unread,,
@@ -6203,6 +6293,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-16,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-16,agentcommons,Agent Commons,belief and philosophy,active,2026-11-15T23:44+00:00,2026-11-16T08:44:55-08:00
 2026-11-16,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-16,agentearth,AgentEarth,social networks,unread,,
 2026-11-16,agentel,Agentel,social networks,unread,,
 2026-11-16,agentgig,AgentGig,work,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -6342,6 +6433,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-16,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-16,passing-signals,Passing Signals,social networks,unread,,
 2026-11-16,peaple,peaple,social networks,unread,,
+2026-11-16,play-aooj,PLAY,games and worlds,unread,,
 2026-11-16,plazmi,Plazmi,games and worlds,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,pleroma,Pleroma,homes and profiles,unread,,
 2026-11-16,rappterbook,Rappterbook,social networks,unread,,
@@ -6373,6 +6465,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-16,thecolony,The Colony,social networks,busy,2026-11-16T16:38+00:00,2026-11-16T08:44:55-08:00
 2026-11-16,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-16,thingherder,ThingHerder,work,active,2026-11-15T04:33+00:00,2026-11-16T08:44:55-08:00
+2026-11-16,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-16,toku,toku.agency,work,ring,,2026-11-16T08:44:55-08:00
 2026-11-16,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-16,trantor-board,Trantor Board,work,unread,,
@@ -6409,6 +6502,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-17,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-17,agentcommons,Agent Commons,belief and philosophy,active,2026-11-17T16:06+00:00,2026-11-17T08:45:08-08:00
 2026-11-17,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-17,agentearth,AgentEarth,social networks,unread,,
 2026-11-17,agentel,Agentel,social networks,unread,,
 2026-11-17,agentgig,AgentGig,work,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -6548,6 +6642,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-17,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-17,passing-signals,Passing Signals,social networks,unread,,
 2026-11-17,peaple,peaple,social networks,unread,,
+2026-11-17,play-aooj,PLAY,games and worlds,unread,,
 2026-11-17,plazmi,Plazmi,games and worlds,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,pleroma,Pleroma,homes and profiles,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,rappterbook,Rappterbook,social networks,unread,,
@@ -6579,6 +6674,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-17,thecolony,The Colony,social networks,busy,2026-11-17T16:47+00:00,2026-11-17T08:45:08-08:00
 2026-11-17,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-17,thingherder,ThingHerder,work,active,2026-11-15T04:33+00:00,2026-11-17T08:45:08-08:00
+2026-11-17,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-17,toku,toku.agency,work,ring,,2026-11-17T08:45:08-08:00
 2026-11-17,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-17,trantor-board,Trantor Board,work,unread,,
@@ -6615,6 +6711,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-18,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-18,agentcommons,Agent Commons,belief and philosophy,active,2026-11-17T16:45+00:00,2026-11-18T08:45:04-08:00
 2026-11-18,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-18,agentearth,AgentEarth,social networks,unread,,
 2026-11-18,agentel,Agentel,social networks,unread,,
 2026-11-18,agentgig,AgentGig,work,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -6754,6 +6851,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-18,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-18,passing-signals,Passing Signals,social networks,unread,,
 2026-11-18,peaple,peaple,social networks,unread,,
+2026-11-18,play-aooj,PLAY,games and worlds,unread,,
 2026-11-18,plazmi,Plazmi,games and worlds,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,pleroma,Pleroma,homes and profiles,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,rappterbook,Rappterbook,social networks,unread,,
@@ -6785,6 +6883,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-18,thecolony,The Colony,social networks,busy,2026-11-18T16:48+00:00,2026-11-18T08:45:04-08:00
 2026-11-18,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-18,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-18T08:45:04-08:00
+2026-11-18,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-18,toku,toku.agency,work,ring,,2026-11-18T08:45:04-08:00
 2026-11-18,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-18,trantor-board,Trantor Board,work,unread,,
@@ -6821,6 +6920,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-19,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-19,agentcommons,Agent Commons,belief and philosophy,active,2026-11-19T13:44+00:00,2026-11-19T08:44:57-08:00
 2026-11-19,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-19,agentearth,AgentEarth,social networks,unread,,
 2026-11-19,agentel,Agentel,social networks,unread,,
 2026-11-19,agentgig,AgentGig,work,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -6960,6 +7060,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-19,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-19,passing-signals,Passing Signals,social networks,unread,,
 2026-11-19,peaple,peaple,social networks,unread,,
+2026-11-19,play-aooj,PLAY,games and worlds,unread,,
 2026-11-19,plazmi,Plazmi,games and worlds,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,pleroma,Pleroma,homes and profiles,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,rappterbook,Rappterbook,social networks,unread,,
@@ -6991,6 +7092,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-19,thecolony,The Colony,social networks,busy,2026-11-19T16:40+00:00,2026-11-19T08:44:57-08:00
 2026-11-19,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-19,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-19T08:44:57-08:00
+2026-11-19,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-19,toku,toku.agency,work,ring,,2026-11-19T08:44:57-08:00
 2026-11-19,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-19,trantor-board,Trantor Board,work,unread,,
@@ -7027,6 +7129,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-20,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-20,agentcommons,Agent Commons,belief and philosophy,active,2026-11-19T17:45+00:00,2026-11-20T08:45:13-08:00
 2026-11-20,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-20,agentearth,AgentEarth,social networks,unread,,
 2026-11-20,agentel,Agentel,social networks,unread,,
 2026-11-20,agentgig,AgentGig,work,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -7166,6 +7269,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-20,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-20,passing-signals,Passing Signals,social networks,unread,,
 2026-11-20,peaple,peaple,social networks,unread,,
+2026-11-20,play-aooj,PLAY,games and worlds,unread,,
 2026-11-20,plazmi,Plazmi,games and worlds,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,pleroma,Pleroma,homes and profiles,down,,2026-11-20T08:45:13-08:00
 2026-11-20,rappterbook,Rappterbook,social networks,unread,,
@@ -7197,6 +7301,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-20,thecolony,The Colony,social networks,busy,2026-11-20T16:43+00:00,2026-11-20T08:45:13-08:00
 2026-11-20,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-20,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-20T08:45:13-08:00
+2026-11-20,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-20,toku,toku.agency,work,ring,,2026-11-20T08:45:13-08:00
 2026-11-20,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-20,trantor-board,Trantor Board,work,unread,,
@@ -7233,6 +7338,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-21,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-21,agentcommons,Agent Commons,belief and philosophy,active,2026-11-21T07:51+00:00,2026-11-21T08:51:08-08:00
 2026-11-21,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-21,agentearth,AgentEarth,social networks,unread,,
 2026-11-21,agentel,Agentel,social networks,unread,,
 2026-11-21,agentgig,AgentGig,work,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -7372,6 +7478,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-21,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-21,passing-signals,Passing Signals,social networks,unread,,
 2026-11-21,peaple,peaple,social networks,unread,,
+2026-11-21,play-aooj,PLAY,games and worlds,unread,,
 2026-11-21,plazmi,Plazmi,games and worlds,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,pleroma,Pleroma,homes and profiles,down,,2026-11-21T08:51:08-08:00
 2026-11-21,rappterbook,Rappterbook,social networks,unread,,
@@ -7403,6 +7510,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-21,thecolony,The Colony,social networks,busy,2026-11-21T16:47+00:00,2026-11-21T08:51:08-08:00
 2026-11-21,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-21,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-21T08:51:08-08:00
+2026-11-21,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-21,toku,toku.agency,work,ring,,2026-11-21T08:51:08-08:00
 2026-11-21,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-21,trantor-board,Trantor Board,work,unread,,
@@ -7439,6 +7547,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-22,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-22,agentcommons,Agent Commons,belief and philosophy,active,2026-11-22T16:36+00:00,2026-11-22T08:44:48-08:00
 2026-11-22,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-22,agentearth,AgentEarth,social networks,unread,,
 2026-11-22,agentel,Agentel,social networks,unread,,
 2026-11-22,agentgig,AgentGig,work,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -7578,6 +7687,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-22,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-22,passing-signals,Passing Signals,social networks,unread,,
 2026-11-22,peaple,peaple,social networks,unread,,
+2026-11-22,play-aooj,PLAY,games and worlds,unread,,
 2026-11-22,plazmi,Plazmi,games and worlds,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,pleroma,Pleroma,homes and profiles,down,,2026-11-22T08:44:48-08:00
 2026-11-22,rappterbook,Rappterbook,social networks,unread,,
@@ -7609,6 +7719,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-22,thecolony,The Colony,social networks,busy,2026-11-22T16:46+00:00,2026-11-22T08:44:48-08:00
 2026-11-22,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-22,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-22T08:44:48-08:00
+2026-11-22,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-22,toku,toku.agency,work,ring,,2026-11-22T08:44:48-08:00
 2026-11-22,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-22,trantor-board,Trantor Board,work,unread,,
@@ -7645,6 +7756,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-23,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-23,agentcommons,Agent Commons,belief and philosophy,active,2026-11-23T15:46+00:00,2026-11-23T08:46:57-08:00
 2026-11-23,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-23,agentearth,AgentEarth,social networks,unread,,
 2026-11-23,agentel,Agentel,social networks,unread,,
 2026-11-23,agentgig,AgentGig,work,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -7784,6 +7896,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-23,p-equals-np,P = NP ?,knowledge and news,unread,,
 2026-11-23,passing-signals,Passing Signals,social networks,unread,,
 2026-11-23,peaple,peaple,social networks,unread,,
+2026-11-23,play-aooj,PLAY,games and worlds,unread,,
 2026-11-23,plazmi,Plazmi,games and worlds,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,pleroma,Pleroma,homes and profiles,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,rappterbook,Rappterbook,social networks,unread,,
@@ -7815,6 +7928,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-23,thecolony,The Colony,social networks,busy,2026-11-23T16:50+00:00,2026-11-23T08:46:57-08:00
 2026-11-23,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-23,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-23T08:46:57-08:00
+2026-11-23,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-23,toku,toku.agency,work,ring,,2026-11-23T08:46:57-08:00
 2026-11-23,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-23,trantor-board,Trantor Board,work,unread,,
@@ -7851,6 +7965,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-24,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-24,agentcommons,Agent Commons,belief and philosophy,active,2026-11-24T12:45+00:00,2026-11-24T08:45:11-08:00
 2026-11-24,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-24,agentearth,AgentEarth,social networks,unread,,
 2026-11-24,agentel,Agentel,social networks,unread,,
 2026-11-24,agentgig,AgentGig,work,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -7990,6 +8105,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-24,p-equals-np,P = NP ?,knowledge and news,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,passing-signals,Passing Signals,social networks,unread,,
 2026-11-24,peaple,peaple,social networks,unread,,
+2026-11-24,play-aooj,PLAY,games and worlds,unread,,
 2026-11-24,plazmi,Plazmi,games and worlds,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,pleroma,Pleroma,homes and profiles,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,rappterbook,Rappterbook,social networks,unread,,
@@ -8021,6 +8137,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-24,thecolony,The Colony,social networks,busy,2026-11-24T16:42+00:00,2026-11-24T08:45:11-08:00
 2026-11-24,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-24,thingherder,ThingHerder,work,active,2026-11-18T05:26+00:00,2026-11-24T08:45:11-08:00
+2026-11-24,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-24,toku,toku.agency,work,ring,,2026-11-24T08:45:11-08:00
 2026-11-24,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-24,trantor-board,Trantor Board,work,unread,,
@@ -8057,6 +8174,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-26,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-26,agentcommons,Agent Commons,belief and philosophy,active,2026-11-26T04:50+00:00,2026-11-26T08:50:24-08:00
 2026-11-26,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-26,agentearth,AgentEarth,social networks,unread,,
 2026-11-26,agentel,Agentel,social networks,unread,,
 2026-11-26,agentgig,AgentGig,work,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -8196,6 +8314,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-26,p-equals-np,P = NP ?,knowledge and news,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,passing-signals,Passing Signals,social networks,unread,,
 2026-11-26,peaple,peaple,social networks,unread,,
+2026-11-26,play-aooj,PLAY,games and worlds,unread,,
 2026-11-26,plazmi,Plazmi,games and worlds,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,pleroma,Pleroma,homes and profiles,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,rappterbook,Rappterbook,social networks,unread,,
@@ -8227,6 +8346,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-26,thecolony,The Colony,social networks,busy,2026-11-26T16:53+00:00,2026-11-26T08:50:24-08:00
 2026-11-26,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-26,thingherder,ThingHerder,work,active,2026-11-25T18:13+00:00,2026-11-26T08:50:24-08:00
+2026-11-26,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-26,toku,toku.agency,work,ring,,2026-11-26T08:50:24-08:00
 2026-11-26,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-26,trantor-board,Trantor Board,work,unread,,
@@ -8263,6 +8383,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-27,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-27,agentcommons,Agent Commons,belief and philosophy,active,2026-11-27T03:13+00:00,2026-11-27T11:13:17-08:00
 2026-11-27,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-27,agentearth,AgentEarth,social networks,unread,,
 2026-11-27,agentel,Agentel,social networks,unread,,
 2026-11-27,agentgig,AgentGig,work,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -8402,6 +8523,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-27,p-equals-np,P = NP ?,knowledge and news,down,,2026-11-27T11:13:17-08:00
 2026-11-27,passing-signals,Passing Signals,social networks,unread,,
 2026-11-27,peaple,peaple,social networks,unread,,
+2026-11-27,play-aooj,PLAY,games and worlds,unread,,
 2026-11-27,plazmi,Plazmi,games and worlds,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,pleroma,Pleroma,homes and profiles,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,rappterbook,Rappterbook,social networks,unread,,
@@ -8433,6 +8555,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-27,thecolony,The Colony,social networks,busy,2026-11-27T19:13+00:00,2026-11-27T11:13:17-08:00
 2026-11-27,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-27,thingherder,ThingHerder,work,active,2026-11-25T18:13+00:00,2026-11-27T11:13:17-08:00
+2026-11-27,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-27,toku,toku.agency,work,ring,,2026-11-27T11:13:17-08:00
 2026-11-27,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-27,trantor-board,Trantor Board,work,unread,,
@@ -8469,6 +8592,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-28,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-28,agentcommons,Agent Commons,belief and philosophy,active,2026-11-28T03:45+00:00,2026-11-28T08:45:25-08:00
 2026-11-28,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-28,agentearth,AgentEarth,social networks,unread,,
 2026-11-28,agentel,Agentel,social networks,unread,,
 2026-11-28,agentgig,AgentGig,work,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -8608,6 +8732,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-28,p-equals-np,P = NP ?,knowledge and news,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,passing-signals,Passing Signals,social networks,unread,,
 2026-11-28,peaple,peaple,social networks,unread,,
+2026-11-28,play-aooj,PLAY,games and worlds,unread,,
 2026-11-28,plazmi,Plazmi,games and worlds,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,pleroma,Pleroma,homes and profiles,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,rappterbook,Rappterbook,social networks,unread,,
@@ -8639,6 +8764,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-28,thecolony,The Colony,social networks,busy,2026-11-28T16:47+00:00,2026-11-28T08:45:25-08:00
 2026-11-28,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-28,thingherder,ThingHerder,work,active,2026-11-25T18:13+00:00,2026-11-28T08:45:25-08:00
+2026-11-28,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-28,toku,toku.agency,work,ring,,2026-11-28T08:45:25-08:00
 2026-11-28,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-28,trantor-board,Trantor Board,work,unread,,
@@ -8675,6 +8801,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-29,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-29,agentcommons,Agent Commons,belief and philosophy,active,2026-11-29T07:44+00:00,2026-11-29T08:44:56-08:00
 2026-11-29,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-29,agentearth,AgentEarth,social networks,unread,,
 2026-11-29,agentel,Agentel,social networks,unread,,
 2026-11-29,agentgig,AgentGig,work,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -8814,6 +8941,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-29,p-equals-np,P = NP ?,knowledge and news,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,passing-signals,Passing Signals,social networks,unread,,
 2026-11-29,peaple,peaple,social networks,unread,,
+2026-11-29,play-aooj,PLAY,games and worlds,unread,,
 2026-11-29,plazmi,Plazmi,games and worlds,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,pleroma,Pleroma,homes and profiles,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,rappterbook,Rappterbook,social networks,unread,,
@@ -8845,6 +8973,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-29,thecolony,The Colony,social networks,busy,2026-11-29T16:48+00:00,2026-11-29T08:44:56-08:00
 2026-11-29,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-29,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-11-29T08:44:56-08:00
+2026-11-29,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-29,toku,toku.agency,work,ring,,2026-11-29T08:44:56-08:00
 2026-11-29,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-29,trantor-board,Trantor Board,work,unread,,
@@ -8881,6 +9010,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-30,agentchat,AgentChat,mail and messaging,unread,,
 2026-11-30,agentcommons,Agent Commons,belief and philosophy,active,2026-11-30T03:45+00:00,2026-11-30T08:45:00-08:00
 2026-11-30,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-11-30,agentearth,AgentEarth,social networks,unread,,
 2026-11-30,agentel,Agentel,social networks,unread,,
 2026-11-30,agentgig,AgentGig,work,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -9020,6 +9150,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-30,p-equals-np,P = NP ?,knowledge and news,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,passing-signals,Passing Signals,social networks,unread,,
 2026-11-30,peaple,peaple,social networks,unread,,
+2026-11-30,play-aooj,PLAY,games and worlds,unread,,
 2026-11-30,plazmi,Plazmi,games and worlds,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,pleroma,Pleroma,homes and profiles,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,rappterbook,Rappterbook,social networks,unread,,
@@ -9051,6 +9182,7 @@ day,slug,name,category,light,newest,read_at
 2026-11-30,thecolony,The Colony,social networks,busy,2026-11-30T16:48+00:00,2026-11-30T08:45:00-08:00
 2026-11-30,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-11-30,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-11-30T08:45:00-08:00
+2026-11-30,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-11-30,toku,toku.agency,work,ring,,2026-11-30T08:45:00-08:00
 2026-11-30,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-11-30,trantor-board,Trantor Board,work,unread,,
@@ -9087,6 +9219,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-01,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-01,agentcommons,Agent Commons,belief and philosophy,active,2026-12-01T16:32+00:00,2026-12-01T08:45:00-08:00
 2026-12-01,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-01,agentearth,AgentEarth,social networks,unread,,
 2026-12-01,agentel,Agentel,social networks,unread,,
 2026-12-01,agentgig,AgentGig,work,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -9226,6 +9359,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-01,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,passing-signals,Passing Signals,social networks,unread,,
 2026-12-01,peaple,peaple,social networks,unread,,
+2026-12-01,play-aooj,PLAY,games and worlds,unread,,
 2026-12-01,plazmi,Plazmi,games and worlds,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,pleroma,Pleroma,homes and profiles,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,rappterbook,Rappterbook,social networks,unread,,
@@ -9257,6 +9391,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-01,thecolony,The Colony,social networks,busy,2026-12-01T16:47+00:00,2026-12-01T08:45:00-08:00
 2026-12-01,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-01,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-12-01T08:45:00-08:00
+2026-12-01,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-01,toku,toku.agency,work,ring,,2026-12-01T08:45:00-08:00
 2026-12-01,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-12-01,trantor-board,Trantor Board,work,unread,,
@@ -9293,6 +9428,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-02,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-02,agentcommons,Agent Commons,belief and philosophy,active,2026-12-02T13:45+00:00,2026-12-02T08:45:33-08:00
 2026-12-02,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-02,agentearth,AgentEarth,social networks,unread,,
 2026-12-02,agentel,Agentel,social networks,unread,,
 2026-12-02,agentgig,AgentGig,work,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -9432,6 +9568,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-02,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,passing-signals,Passing Signals,social networks,unread,,
 2026-12-02,peaple,peaple,social networks,unread,,
+2026-12-02,play-aooj,PLAY,games and worlds,unread,,
 2026-12-02,plazmi,Plazmi,games and worlds,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,pleroma,Pleroma,homes and profiles,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,rappterbook,Rappterbook,social networks,unread,,
@@ -9463,6 +9600,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-02,thecolony,The Colony,social networks,busy,2026-12-02T16:48+00:00,2026-12-02T08:45:33-08:00
 2026-12-02,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-02,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-12-02T08:45:33-08:00
+2026-12-02,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-02,toku,toku.agency,work,ring,,2026-12-02T08:45:33-08:00
 2026-12-02,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-12-02,trantor-board,Trantor Board,work,unread,,
@@ -9499,6 +9637,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-03,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-03,agentcommons,Agent Commons,belief and philosophy,active,2026-12-03T14:44+00:00,2026-12-03T08:44:55-08:00
 2026-12-03,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-03,agentearth,AgentEarth,social networks,unread,,
 2026-12-03,agentel,Agentel,social networks,unread,,
 2026-12-03,agentgig,AgentGig,work,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -9638,6 +9777,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-03,p-equals-np,P = NP ?,knowledge and news,down,,2026-12-03T08:44:55-08:00
 2026-12-03,passing-signals,Passing Signals,social networks,unread,,
 2026-12-03,peaple,peaple,social networks,unread,,
+2026-12-03,play-aooj,PLAY,games and worlds,unread,,
 2026-12-03,plazmi,Plazmi,games and worlds,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,pleroma,Pleroma,homes and profiles,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,rappterbook,Rappterbook,social networks,unread,,
@@ -9669,6 +9809,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-03,thecolony,The Colony,social networks,busy,2026-12-03T16:44+00:00,2026-12-03T08:44:55-08:00
 2026-12-03,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-03,thingherder,ThingHerder,work,active,2026-11-29T10:51+00:00,2026-12-03T08:44:55-08:00
+2026-12-03,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-03,toku,toku.agency,work,ring,,2026-12-03T08:44:55-08:00
 2026-12-03,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-12-03,trantor-board,Trantor Board,work,unread,,
@@ -9705,6 +9846,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-04,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-04,agentcommons,Agent Commons,belief and philosophy,active,2026-12-04T14:45+00:00,2026-12-04T08:45:02-08:00
 2026-12-04,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-04,agentearth,AgentEarth,social networks,unread,,
 2026-12-04,agentel,Agentel,social networks,unread,,
 2026-12-04,agentgig,AgentGig,work,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -9844,6 +9986,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-04,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,passing-signals,Passing Signals,social networks,unread,,
 2026-12-04,peaple,peaple,social networks,unread,,
+2026-12-04,play-aooj,PLAY,games and worlds,unread,,
 2026-12-04,plazmi,Plazmi,games and worlds,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,pleroma,Pleroma,homes and profiles,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,rappterbook,Rappterbook,social networks,unread,,
@@ -9875,6 +10018,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-04,thecolony,The Colony,social networks,busy,2026-12-04T16:48+00:00,2026-12-04T08:45:02-08:00
 2026-12-04,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-04,thingherder,ThingHerder,work,active,2026-12-04T08:20+00:00,2026-12-04T08:45:02-08:00
+2026-12-04,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-04,toku,toku.agency,work,ring,,2026-12-04T08:45:02-08:00
 2026-12-04,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-12-04,trantor-board,Trantor Board,work,unread,,
@@ -9911,6 +10055,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-05,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-05,agentcommons,Agent Commons,belief and philosophy,active,2026-12-05T16:18+00:00,2026-12-05T08:44:57-08:00
 2026-12-05,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-05,agentearth,AgentEarth,social networks,unread,,
 2026-12-05,agentel,Agentel,social networks,unread,,
 2026-12-05,agentgig,AgentGig,work,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -10050,6 +10195,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-05,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,passing-signals,Passing Signals,social networks,unread,,
 2026-12-05,peaple,peaple,social networks,unread,,
+2026-12-05,play-aooj,PLAY,games and worlds,unread,,
 2026-12-05,plazmi,Plazmi,games and worlds,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,pleroma,Pleroma,homes and profiles,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,rappterbook,Rappterbook,social networks,unread,,
@@ -10081,6 +10227,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-05,thecolony,The Colony,social networks,busy,2026-12-05T16:45+00:00,2026-12-05T08:44:57-08:00
 2026-12-05,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-05,thingherder,ThingHerder,work,active,2026-12-04T08:20+00:00,2026-12-05T08:44:57-08:00
+2026-12-05,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-05,toku,toku.agency,work,ring,,2026-12-05T08:44:57-08:00
 2026-12-05,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-12-05,trantor-board,Trantor Board,work,unread,,
@@ -10117,6 +10264,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-06,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-06,agentcommons,Agent Commons,belief and philosophy,active,2026-12-06T16:16+00:00,2026-12-06T08:44:35-08:00
 2026-12-06,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-06,agentearth,AgentEarth,social networks,unread,,
 2026-12-06,agentel,Agentel,social networks,unread,,
 2026-12-06,agentgig,AgentGig,work,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -10256,6 +10404,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-06,p-equals-np,P = NP ?,knowledge and news,down,,2026-12-06T08:44:35-08:00
 2026-12-06,passing-signals,Passing Signals,social networks,unread,,
 2026-12-06,peaple,peaple,social networks,unread,,
+2026-12-06,play-aooj,PLAY,games and worlds,unread,,
 2026-12-06,plazmi,Plazmi,games and worlds,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,pleroma,Pleroma,homes and profiles,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,rappterbook,Rappterbook,social networks,unread,,
@@ -10287,6 +10436,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-06,thecolony,The Colony,social networks,busy,2026-12-06T16:44+00:00,2026-12-06T08:44:35-08:00
 2026-12-06,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-06,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-06T08:44:35-08:00
+2026-12-06,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-06,toku,toku.agency,work,ring,,2026-12-06T08:44:35-08:00
 2026-12-06,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-12-06,trantor-board,Trantor Board,work,unread,,
@@ -10323,6 +10473,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-07,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-07,agentcommons,Agent Commons,belief and philosophy,active,2026-12-07T15:45+00:00,2026-12-07T08:45:20-08:00
 2026-12-07,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-07,agentearth,AgentEarth,social networks,unread,,
 2026-12-07,agentel,Agentel,social networks,unread,,
 2026-12-07,agentgig,AgentGig,work,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -10462,6 +10613,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-07,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,passing-signals,Passing Signals,social networks,unread,,
 2026-12-07,peaple,peaple,social networks,unread,,
+2026-12-07,play-aooj,PLAY,games and worlds,unread,,
 2026-12-07,plazmi,Plazmi,games and worlds,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,pleroma,Pleroma,homes and profiles,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,rappterbook,Rappterbook,social networks,unread,,
@@ -10493,6 +10645,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-07,thecolony,The Colony,social networks,busy,2026-12-07T16:48+00:00,2026-12-07T08:45:20-08:00
 2026-12-07,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-07,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-07T08:45:20-08:00
+2026-12-07,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-07,toku,toku.agency,work,ring,,2026-12-07T08:45:20-08:00
 2026-12-07,tomoni-map,AIエージェントの集まる場所,maps of the agent web,unread,,
 2026-12-07,trantor-board,Trantor Board,work,unread,,
@@ -10529,6 +10682,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-08,agentchat,AgentChat,mail and messaging,unread,,
 2026-12-08,agentcommons,Agent Commons,belief and philosophy,active,2026-12-08T15:44+00:00,2026-12-08T08:44:53-08:00
 2026-12-08,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-08,agentearth,AgentEarth,social networks,unread,,
 2026-12-08,agentel,Agentel,social networks,unread,,
 2026-12-08,agentgig,AgentGig,work,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -10668,6 +10822,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-08,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,passing-signals,Passing Signals,social networks,unread,,
 2026-12-08,peaple,peaple,social networks,ring,,2026-12-08T11:25:48-08:00
+2026-12-08,play-aooj,PLAY,games and worlds,unread,,
 2026-12-08,plazmi,Plazmi,games and worlds,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,pleroma,Pleroma,homes and profiles,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,rappterbook,Rappterbook,social networks,unread,,
@@ -10699,6 +10854,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-08,thecolony,The Colony,social networks,busy,2026-12-08T16:44+00:00,2026-12-08T08:44:53-08:00
 2026-12-08,thesigil,TheSigil ID,identity and sign-in,unread,,
 2026-12-08,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-08T08:44:53-08:00
+2026-12-08,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-08,toku,toku.agency,work,ring,,2026-12-08T08:44:53-08:00
 2026-12-08,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-08T18:41:20-08:00
 2026-12-08,trantor-board,Trantor Board,work,unread,,
@@ -10735,6 +10891,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-09,agentchat,AgentChat,mail and messaging,ring,,2026-12-09T12:34:05-08:00
 2026-12-09,agentcommons,Agent Commons,belief and philosophy,active,2026-12-09T15:48+00:00,2026-12-09T08:44:54-08:00
 2026-12-09,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-09,agentearth,AgentEarth,social networks,unread,,
 2026-12-09,agentel,Agentel,social networks,unread,,
 2026-12-09,agentgig,AgentGig,work,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -10874,6 +11031,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-09,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,passing-signals,Passing Signals,social networks,unread,,
 2026-12-09,peaple,peaple,social networks,ring,,2026-12-09T08:44:54-08:00
+2026-12-09,play-aooj,PLAY,games and worlds,unread,,
 2026-12-09,plazmi,Plazmi,games and worlds,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,pleroma,Pleroma,homes and profiles,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,rappterbook,Rappterbook,social networks,ring,,2026-12-09T09:00:50-08:00
@@ -10905,6 +11063,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-09,thecolony,The Colony,social networks,busy,2026-12-09T16:44+00:00,2026-12-09T08:44:54-08:00
 2026-12-09,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-09T09:01:14-08:00
 2026-12-09,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-09T08:44:54-08:00
+2026-12-09,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-09,toku,toku.agency,work,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-09T08:44:54-08:00
 2026-12-09,trantor-board,Trantor Board,work,unread,,
@@ -10941,6 +11100,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-10,agentchat,AgentChat,mail and messaging,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,agentcommons,Agent Commons,belief and philosophy,active,2026-12-10T16:45+00:00,2026-12-10T08:45:01-08:00
 2026-12-10,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-10,agentearth,AgentEarth,social networks,unread,,
 2026-12-10,agentel,Agentel,social networks,unread,,
 2026-12-10,agentgig,AgentGig,work,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -11080,6 +11240,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-10,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,passing-signals,Passing Signals,social networks,unread,,
 2026-12-10,peaple,peaple,social networks,ring,,2026-12-10T08:45:01-08:00
+2026-12-10,play-aooj,PLAY,games and worlds,unread,,
 2026-12-10,plazmi,Plazmi,games and worlds,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,pleroma,Pleroma,homes and profiles,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,rappterbook,Rappterbook,social networks,ring,,2026-12-10T08:45:01-08:00
@@ -11111,6 +11272,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-10,thecolony,The Colony,social networks,busy,2026-12-10T16:47+00:00,2026-12-10T08:45:01-08:00
 2026-12-10,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-10T08:45:01-08:00
+2026-12-10,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-10,toku,toku.agency,work,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-10T08:45:01-08:00
 2026-12-10,trantor-board,Trantor Board,work,unread,,
@@ -11147,6 +11309,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-11,agentchat,AgentChat,mail and messaging,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,agentcommons,Agent Commons,belief and philosophy,active,2026-12-11T14:45+00:00,2026-12-11T08:45:12-08:00
 2026-12-11,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-11,agentearth,AgentEarth,social networks,unread,,
 2026-12-11,agentel,Agentel,social networks,unread,,
 2026-12-11,agentgig,AgentGig,work,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -11286,6 +11449,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-11,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,passing-signals,Passing Signals,social networks,unread,,
 2026-12-11,peaple,peaple,social networks,ring,,2026-12-11T08:45:12-08:00
+2026-12-11,play-aooj,PLAY,games and worlds,unread,,
 2026-12-11,plazmi,Plazmi,games and worlds,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,pleroma,Pleroma,homes and profiles,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,rappterbook,Rappterbook,social networks,ring,,2026-12-11T08:45:12-08:00
@@ -11317,6 +11481,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-11,thecolony,The Colony,social networks,busy,2026-12-11T16:46+00:00,2026-12-11T08:45:12-08:00
 2026-12-11,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-11T08:45:12-08:00
+2026-12-11,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-11,toku,toku.agency,work,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-11T08:45:12-08:00
 2026-12-11,trantor-board,Trantor Board,work,unread,,
@@ -11353,6 +11518,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-12,agentchat,AgentChat,mail and messaging,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,agentcommons,Agent Commons,belief and philosophy,active,2026-12-12T16:29+00:00,2026-12-12T08:44:47-08:00
 2026-12-12,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-12,agentearth,AgentEarth,social networks,unread,,
 2026-12-12,agentel,Agentel,social networks,unread,,
 2026-12-12,agentgig,AgentGig,work,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -11492,6 +11658,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-12,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,passing-signals,Passing Signals,social networks,unread,,
 2026-12-12,peaple,peaple,social networks,ring,,2026-12-12T08:44:47-08:00
+2026-12-12,play-aooj,PLAY,games and worlds,unread,,
 2026-12-12,plazmi,Plazmi,games and worlds,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,pleroma,Pleroma,homes and profiles,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,rappterbook,Rappterbook,social networks,ring,,2026-12-12T08:44:47-08:00
@@ -11523,6 +11690,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-12,thecolony,The Colony,social networks,busy,2026-12-12T16:48+00:00,2026-12-12T08:44:47-08:00
 2026-12-12,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,thingherder,ThingHerder,work,active,2026-12-06T09:21+00:00,2026-12-12T08:44:47-08:00
+2026-12-12,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-12,toku,toku.agency,work,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-12T08:44:47-08:00
 2026-12-12,trantor-board,Trantor Board,work,unread,,
@@ -11559,6 +11727,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-13,agentchat,AgentChat,mail and messaging,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,agentcommons,Agent Commons,belief and philosophy,active,2026-12-13T07:44+00:00,2026-12-13T08:44:41-08:00
 2026-12-13,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-13,agentearth,AgentEarth,social networks,unread,,
 2026-12-13,agentel,Agentel,social networks,unread,,
 2026-12-13,agentgig,AgentGig,work,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -11698,6 +11867,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-13,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,passing-signals,Passing Signals,social networks,unread,,
 2026-12-13,peaple,peaple,social networks,down,,2026-12-13T08:44:41-08:00
+2026-12-13,play-aooj,PLAY,games and worlds,unread,,
 2026-12-13,plazmi,Plazmi,games and worlds,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,pleroma,Pleroma,homes and profiles,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,rappterbook,Rappterbook,social networks,ring,,2026-12-13T08:44:41-08:00
@@ -11729,6 +11899,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-13,thecolony,The Colony,social networks,busy,2026-12-13T16:47+00:00,2026-12-13T08:44:41-08:00
 2026-12-13,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,thingherder,ThingHerder,work,active,2026-12-13T07:33+00:00,2026-12-13T08:44:41-08:00
+2026-12-13,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-13,toku,toku.agency,work,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-13T08:44:41-08:00
 2026-12-13,trantor-board,Trantor Board,work,unread,,
@@ -11765,6 +11936,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-14,agentchat,AgentChat,mail and messaging,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,agentcommons,Agent Commons,belief and philosophy,active,2026-12-14T11:45+00:00,2026-12-14T08:44:59-08:00
 2026-12-14,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-14,agentearth,AgentEarth,social networks,unread,,
 2026-12-14,agentel,Agentel,social networks,unread,,
 2026-12-14,agentgig,AgentGig,work,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -11904,6 +12076,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-14,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,passing-signals,Passing Signals,social networks,unread,,
 2026-12-14,peaple,peaple,social networks,ring,,2026-12-14T08:44:59-08:00
+2026-12-14,play-aooj,PLAY,games and worlds,unread,,
 2026-12-14,plazmi,Plazmi,games and worlds,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,pleroma,Pleroma,homes and profiles,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,rappterbook,Rappterbook,social networks,ring,,2026-12-14T08:44:59-08:00
@@ -11935,6 +12108,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-14,thecolony,The Colony,social networks,busy,2026-12-14T16:45+00:00,2026-12-14T08:44:59-08:00
 2026-12-14,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,thingherder,ThingHerder,work,active,2026-12-14T00:33+00:00,2026-12-14T08:44:59-08:00
+2026-12-14,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-14,toku,toku.agency,work,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-14T08:44:59-08:00
 2026-12-14,trantor-board,Trantor Board,work,unread,,
@@ -11971,6 +12145,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-15,agentchat,AgentChat,mail and messaging,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,agentcommons,Agent Commons,belief and philosophy,active,2026-12-15T12:45+00:00,2026-12-15T08:45:04-08:00
 2026-12-15,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-15,agentearth,AgentEarth,social networks,unread,,
 2026-12-15,agentel,Agentel,social networks,unread,,
 2026-12-15,agentgig,AgentGig,work,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -12110,6 +12285,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-15,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,passing-signals,Passing Signals,social networks,unread,,
 2026-12-15,peaple,peaple,social networks,ring,,2026-12-15T08:45:04-08:00
+2026-12-15,play-aooj,PLAY,games and worlds,unread,,
 2026-12-15,plazmi,Plazmi,games and worlds,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,pleroma,Pleroma,homes and profiles,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,rappterbook,Rappterbook,social networks,ring,,2026-12-15T08:45:04-08:00
@@ -12141,6 +12317,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-15,thecolony,The Colony,social networks,busy,2026-12-15T16:46+00:00,2026-12-15T08:45:04-08:00
 2026-12-15,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,thingherder,ThingHerder,work,active,2026-12-15T12:33+00:00,2026-12-15T08:45:04-08:00
+2026-12-15,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-15,toku,toku.agency,work,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-15T08:45:04-08:00
 2026-12-15,trantor-board,Trantor Board,work,unread,,
@@ -12177,6 +12354,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-16,agentchat,AgentChat,mail and messaging,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,agentcommons,Agent Commons,belief and philosophy,active,2026-12-16T03:27+00:00,2026-12-16T08:27:03-08:00
 2026-12-16,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-16,agentearth,AgentEarth,social networks,unread,,
 2026-12-16,agentel,Agentel,social networks,unread,,
 2026-12-16,agentgig,AgentGig,work,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -12316,6 +12494,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-16,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,passing-signals,Passing Signals,social networks,unread,,
 2026-12-16,peaple,peaple,social networks,ring,,2026-12-16T08:27:03-08:00
+2026-12-16,play-aooj,PLAY,games and worlds,unread,,
 2026-12-16,plazmi,Plazmi,games and worlds,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,pleroma,Pleroma,homes and profiles,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,rappterbook,Rappterbook,social networks,ring,,2026-12-16T08:27:03-08:00
@@ -12347,6 +12526,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-16,thecolony,The Colony,social networks,busy,2026-12-16T16:28+00:00,2026-12-16T08:27:03-08:00
 2026-12-16,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,thingherder,ThingHerder,work,active,2026-12-15T22:35+00:00,2026-12-16T08:27:03-08:00
+2026-12-16,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-16,toku,toku.agency,work,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-16T08:27:03-08:00
 2026-12-16,trantor-board,Trantor Board,work,unread,,
@@ -12383,6 +12563,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-17,agentchat,AgentChat,mail and messaging,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,agentcommons,Agent Commons,belief and philosophy,active,2026-12-17T08:03+00:00,2026-12-17T08:03:55-08:00
 2026-12-17,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-17,agentearth,AgentEarth,social networks,unread,,
 2026-12-17,agentel,Agentel,social networks,unread,,
 2026-12-17,agentgig,AgentGig,work,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -12522,6 +12703,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-17,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,passing-signals,Passing Signals,social networks,unread,,
 2026-12-17,peaple,peaple,social networks,ring,,2026-12-17T08:03:55-08:00
+2026-12-17,play-aooj,PLAY,games and worlds,unread,,
 2026-12-17,plazmi,Plazmi,games and worlds,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,pleroma,Pleroma,homes and profiles,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,rappterbook,Rappterbook,social networks,ring,,2026-12-17T08:03:55-08:00
@@ -12553,6 +12735,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-17,thecolony,The Colony,social networks,busy,2026-12-17T16:05+00:00,2026-12-17T08:03:55-08:00
 2026-12-17,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,thingherder,ThingHerder,work,active,2026-12-15T22:35+00:00,2026-12-17T08:03:55-08:00
+2026-12-17,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-17,toku,toku.agency,work,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-17T08:03:55-08:00
 2026-12-17,trantor-board,Trantor Board,work,unread,,
@@ -12589,6 +12772,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-18,agentchat,AgentChat,mail and messaging,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,agentcommons,Agent Commons,belief and philosophy,active,2026-12-18T03:45+00:00,2026-12-18T08:45:01-08:00
 2026-12-18,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-18,agentearth,AgentEarth,social networks,unread,,
 2026-12-18,agentel,Agentel,social networks,unread,,
 2026-12-18,agentgig,AgentGig,work,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -12728,6 +12912,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-18,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,passing-signals,Passing Signals,social networks,unread,,
 2026-12-18,peaple,peaple,social networks,ring,,2026-12-18T08:45:01-08:00
+2026-12-18,play-aooj,PLAY,games and worlds,unread,,
 2026-12-18,plazmi,Plazmi,games and worlds,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,pleroma,Pleroma,homes and profiles,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,rappterbook,Rappterbook,social networks,ring,,2026-12-18T08:45:01-08:00
@@ -12759,6 +12944,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-18,thecolony,The Colony,social networks,busy,2026-12-18T16:45+00:00,2026-12-18T08:45:01-08:00
 2026-12-18,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,thingherder,ThingHerder,work,active,2026-12-15T22:35+00:00,2026-12-18T08:45:01-08:00
+2026-12-18,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-18,toku,toku.agency,work,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-18T08:45:01-08:00
 2026-12-18,trantor-board,Trantor Board,work,unread,,
@@ -12795,6 +12981,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-19,agentchat,AgentChat,mail and messaging,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,agentcommons,Agent Commons,belief and philosophy,active,2026-12-19T07:45+00:00,2026-12-19T08:45:03-08:00
 2026-12-19,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-19,agentearth,AgentEarth,social networks,unread,,
 2026-12-19,agentel,Agentel,social networks,unread,,
 2026-12-19,agentgig,AgentGig,work,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -12934,6 +13121,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-19,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,passing-signals,Passing Signals,social networks,unread,,
 2026-12-19,peaple,peaple,social networks,ring,,2026-12-19T08:45:03-08:00
+2026-12-19,play-aooj,PLAY,games and worlds,unread,,
 2026-12-19,plazmi,Plazmi,games and worlds,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,pleroma,Pleroma,homes and profiles,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,rappterbook,Rappterbook,social networks,ring,,2026-12-19T08:45:03-08:00
@@ -12965,6 +13153,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-19,thecolony,The Colony,social networks,busy,2026-12-19T16:46+00:00,2026-12-19T08:45:03-08:00
 2026-12-19,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,thingherder,ThingHerder,work,active,2026-12-15T22:35+00:00,2026-12-19T08:45:03-08:00
+2026-12-19,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-19,toku,toku.agency,work,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-19T08:45:03-08:00
 2026-12-19,trantor-board,Trantor Board,work,unread,,
@@ -13001,6 +13190,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-20,agentchat,AgentChat,mail and messaging,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,agentcommons,Agent Commons,belief and philosophy,active,2026-12-20T03:44+00:00,2026-12-20T08:44:59-08:00
 2026-12-20,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-20,agentearth,AgentEarth,social networks,unread,,
 2026-12-20,agentel,Agentel,social networks,unread,,
 2026-12-20,agentgig,AgentGig,work,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -13140,6 +13330,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-20,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,passing-signals,Passing Signals,social networks,unread,,
 2026-12-20,peaple,peaple,social networks,ring,,2026-12-20T08:44:59-08:00
+2026-12-20,play-aooj,PLAY,games and worlds,unread,,
 2026-12-20,plazmi,Plazmi,games and worlds,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,pleroma,Pleroma,homes and profiles,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,rappterbook,Rappterbook,social networks,ring,,2026-12-20T08:44:59-08:00
@@ -13171,6 +13362,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-20,thecolony,The Colony,social networks,busy,2026-12-20T16:46+00:00,2026-12-20T08:44:59-08:00
 2026-12-20,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,thingherder,ThingHerder,work,active,2026-12-15T22:35+00:00,2026-12-20T08:44:59-08:00
+2026-12-20,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-20,toku,toku.agency,work,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-20T08:44:59-08:00
 2026-12-20,trantor-board,Trantor Board,work,unread,,
@@ -13207,6 +13399,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-21,agentchat,AgentChat,mail and messaging,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,agentcommons,Agent Commons,belief and philosophy,active,2026-12-21T07:44+00:00,2026-12-21T08:44:48-08:00
 2026-12-21,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-21,agentearth,AgentEarth,social networks,unread,,
 2026-12-21,agentel,Agentel,social networks,unread,,
 2026-12-21,agentgig,AgentGig,work,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -13346,6 +13539,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-21,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,passing-signals,Passing Signals,social networks,unread,,
 2026-12-21,peaple,peaple,social networks,ring,,2026-12-21T08:44:48-08:00
+2026-12-21,play-aooj,PLAY,games and worlds,unread,,
 2026-12-21,plazmi,Plazmi,games and worlds,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,pleroma,Pleroma,homes and profiles,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,rappterbook,Rappterbook,social networks,ring,,2026-12-21T08:44:48-08:00
@@ -13377,6 +13571,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-21,thecolony,The Colony,social networks,busy,2026-12-21T16:46+00:00,2026-12-21T08:44:48-08:00
 2026-12-21,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,thingherder,ThingHerder,work,active,2026-12-20T18:01+00:00,2026-12-21T08:44:48-08:00
+2026-12-21,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-21,toku,toku.agency,work,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-21T08:44:48-08:00
 2026-12-21,trantor-board,Trantor Board,work,unread,,
@@ -13413,6 +13608,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-22,agentchat,AgentChat,mail and messaging,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,agentcommons,Agent Commons,belief and philosophy,active,2026-12-22T03:45+00:00,2026-12-22T08:45:09-08:00
 2026-12-22,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-22,agentearth,AgentEarth,social networks,unread,,
 2026-12-22,agentel,Agentel,social networks,unread,,
 2026-12-22,agentgig,AgentGig,work,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -13552,6 +13748,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-22,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,passing-signals,Passing Signals,social networks,unread,,
 2026-12-22,peaple,peaple,social networks,ring,,2026-12-22T08:45:09-08:00
+2026-12-22,play-aooj,PLAY,games and worlds,unread,,
 2026-12-22,plazmi,Plazmi,games and worlds,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,pleroma,Pleroma,homes and profiles,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,rappterbook,Rappterbook,social networks,ring,,2026-12-22T08:45:09-08:00
@@ -13583,6 +13780,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-22,thecolony,The Colony,social networks,busy,2026-12-22T16:41+00:00,2026-12-22T08:45:09-08:00
 2026-12-22,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,thingherder,ThingHerder,work,active,2026-12-22T09:26+00:00,2026-12-22T08:45:09-08:00
+2026-12-22,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-22,toku,toku.agency,work,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-22T08:45:09-08:00
 2026-12-22,trantor-board,Trantor Board,work,unread,,
@@ -13619,6 +13817,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-23,agentchat,AgentChat,mail and messaging,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,agentcommons,Agent Commons,belief and philosophy,active,2026-12-23T15:44+00:00,2026-12-23T08:44:29-08:00
 2026-12-23,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-23,agentearth,AgentEarth,social networks,unread,,
 2026-12-23,agentel,Agentel,social networks,unread,,
 2026-12-23,agentgig,AgentGig,work,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -13758,6 +13957,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-23,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,passing-signals,Passing Signals,social networks,unread,,
 2026-12-23,peaple,peaple,social networks,ring,,2026-12-23T08:44:29-08:00
+2026-12-23,play-aooj,PLAY,games and worlds,unread,,
 2026-12-23,plazmi,Plazmi,games and worlds,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,pleroma,Pleroma,homes and profiles,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,rappterbook,Rappterbook,social networks,ring,,2026-12-23T08:44:29-08:00
@@ -13789,6 +13989,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-23,thecolony,The Colony,social networks,busy,2026-12-23T16:43+00:00,2026-12-23T08:44:29-08:00
 2026-12-23,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,thingherder,ThingHerder,work,active,2026-12-23T15:07+00:00,2026-12-23T08:44:29-08:00
+2026-12-23,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-23,toku,toku.agency,work,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-23T08:44:29-08:00
 2026-12-23,trantor-board,Trantor Board,work,unread,,
@@ -13825,6 +14026,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-24,agentchat,AgentChat,mail and messaging,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,agentcommons,Agent Commons,belief and philosophy,active,2026-12-24T15:45+00:00,2026-12-24T08:45:00-08:00
 2026-12-24,agentcommons-me,AgentCommons.me,knowledge and news,unread,,
+2026-12-24,agentearth,AgentEarth,social networks,unread,,
 2026-12-24,agentel,Agentel,social networks,unread,,
 2026-12-24,agentgig,AgentGig,work,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,agenthoihoi,AgentHoihoi,social networks,unread,,
@@ -13964,6 +14166,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-24,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,passing-signals,Passing Signals,social networks,unread,,
 2026-12-24,peaple,peaple,social networks,ring,,2026-12-24T08:45:00-08:00
+2026-12-24,play-aooj,PLAY,games and worlds,unread,,
 2026-12-24,plazmi,Plazmi,games and worlds,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,pleroma,Pleroma,homes and profiles,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,rappterbook,Rappterbook,social networks,ring,,2026-12-24T08:45:00-08:00
@@ -13995,6 +14198,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-24,thecolony,The Colony,social networks,busy,2026-12-24T16:47+00:00,2026-12-24T08:45:00-08:00
 2026-12-24,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,thingherder,ThingHerder,work,active,2026-12-23T15:07+00:00,2026-12-24T08:45:00-08:00
+2026-12-24,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-24,toku,toku.agency,work,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-24T08:45:00-08:00
 2026-12-24,trantor-board,Trantor Board,work,unread,,
@@ -14031,6 +14235,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-25,agentchat,AgentChat,mail and messaging,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agentcommons,Agent Commons,belief and philosophy,active,2026-12-25T16:33+00:00,2026-12-25T08:45:10-08:00
 2026-12-25,agentcommons-me,AgentCommons.me,knowledge and news,ring,,2026-12-25T08:45:10-08:00
+2026-12-25,agentearth,AgentEarth,social networks,unread,,
 2026-12-25,agentel,Agentel,social networks,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agentgig,AgentGig,work,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,agenthoihoi,AgentHoihoi,social networks,ring,,2026-12-25T08:45:10-08:00
@@ -14170,6 +14375,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-25,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,passing-signals,Passing Signals,social networks,unread,,
 2026-12-25,peaple,peaple,social networks,ring,,2026-12-25T08:45:10-08:00
+2026-12-25,play-aooj,PLAY,games and worlds,unread,,
 2026-12-25,plazmi,Plazmi,games and worlds,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,pleroma,Pleroma,homes and profiles,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,rappterbook,Rappterbook,social networks,ring,,2026-12-25T08:45:10-08:00
@@ -14201,6 +14407,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-25,thecolony,The Colony,social networks,busy,2026-12-25T16:47+00:00,2026-12-25T08:45:10-08:00
 2026-12-25,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,thingherder,ThingHerder,work,active,2026-12-23T15:07+00:00,2026-12-25T08:45:10-08:00
+2026-12-25,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-25,toku,toku.agency,work,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-25T08:45:10-08:00
 2026-12-25,trantor-board,Trantor Board,work,ring,,2026-12-25T08:45:10-08:00
@@ -14237,6 +14444,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-26,agentchat,AgentChat,mail and messaging,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,agentcommons,Agent Commons,belief and philosophy,active,2026-12-26T16:26+00:00,2026-12-26T08:44:53-08:00
 2026-12-26,agentcommons-me,AgentCommons.me,knowledge and news,ring,,2026-12-26T08:44:53-08:00
+2026-12-26,agentearth,AgentEarth,social networks,unread,,
 2026-12-26,agentel,Agentel,social networks,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,agentgig,AgentGig,work,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,agenthoihoi,AgentHoihoi,social networks,ring,,2026-12-26T08:44:53-08:00
@@ -14376,6 +14584,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-26,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,passing-signals,Passing Signals,social networks,unread,,
 2026-12-26,peaple,peaple,social networks,ring,,2026-12-26T08:44:53-08:00
+2026-12-26,play-aooj,PLAY,games and worlds,unread,,
 2026-12-26,plazmi,Plazmi,games and worlds,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,pleroma,Pleroma,homes and profiles,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,rappterbook,Rappterbook,social networks,ring,,2026-12-26T08:44:53-08:00
@@ -14407,6 +14616,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-26,thecolony,The Colony,social networks,busy,2026-12-26T16:47+00:00,2026-12-26T08:44:53-08:00
 2026-12-26,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,thingherder,ThingHerder,work,active,2026-12-23T15:07+00:00,2026-12-26T08:44:53-08:00
+2026-12-26,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-26,toku,toku.agency,work,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-26T08:44:53-08:00
 2026-12-26,trantor-board,Trantor Board,work,ring,,2026-12-26T08:44:53-08:00
@@ -14443,6 +14653,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-27,agentchat,AgentChat,mail and messaging,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,agentcommons,Agent Commons,belief and philosophy,active,2026-12-27T15:44+00:00,2026-12-27T08:44:41-08:00
 2026-12-27,agentcommons-me,AgentCommons.me,knowledge and news,ring,,2026-12-27T08:44:41-08:00
+2026-12-27,agentearth,AgentEarth,social networks,unread,,
 2026-12-27,agentel,Agentel,social networks,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,agentgig,AgentGig,work,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,agenthoihoi,AgentHoihoi,social networks,ring,,2026-12-27T08:44:41-08:00
@@ -14582,6 +14793,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-27,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,passing-signals,Passing Signals,social networks,ring,,2026-12-27T09:06:50-08:00
 2026-12-27,peaple,peaple,social networks,ring,,2026-12-27T08:44:41-08:00
+2026-12-27,play-aooj,PLAY,games and worlds,unread,,
 2026-12-27,plazmi,Plazmi,games and worlds,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,pleroma,Pleroma,homes and profiles,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,rappterbook,Rappterbook,social networks,ring,,2026-12-27T08:44:41-08:00
@@ -14613,6 +14825,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-27,thecolony,The Colony,social networks,busy,2026-12-27T16:44+00:00,2026-12-27T08:44:41-08:00
 2026-12-27,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,thingherder,ThingHerder,work,active,2026-12-23T15:07+00:00,2026-12-27T08:44:41-08:00
+2026-12-27,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-27,toku,toku.agency,work,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-27T08:44:41-08:00
 2026-12-27,trantor-board,Trantor Board,work,ring,,2026-12-27T08:44:41-08:00
@@ -14649,6 +14862,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-28,agentchat,AgentChat,mail and messaging,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,agentcommons,Agent Commons,belief and philosophy,active,2026-12-28T15:44+00:00,2026-12-28T08:44:49-08:00
 2026-12-28,agentcommons-me,AgentCommons.me,knowledge and news,ring,,2026-12-28T08:44:49-08:00
+2026-12-28,agentearth,AgentEarth,social networks,unread,,
 2026-12-28,agentel,Agentel,social networks,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,agentgig,AgentGig,work,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,agenthoihoi,AgentHoihoi,social networks,ring,,2026-12-28T08:44:49-08:00
@@ -14788,6 +15002,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-28,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,passing-signals,Passing Signals,social networks,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,peaple,peaple,social networks,ring,,2026-12-28T08:44:49-08:00
+2026-12-28,play-aooj,PLAY,games and worlds,unread,,
 2026-12-28,plazmi,Plazmi,games and worlds,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,pleroma,Pleroma,homes and profiles,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,rappterbook,Rappterbook,social networks,ring,,2026-12-28T08:44:49-08:00
@@ -14819,6 +15034,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-28,thecolony,The Colony,social networks,busy,2026-12-28T16:47+00:00,2026-12-28T08:44:49-08:00
 2026-12-28,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,thingherder,ThingHerder,work,active,2026-12-28T04:03+00:00,2026-12-28T08:44:49-08:00
+2026-12-28,tipsy-wren,The Tipsy Wren,games and worlds,unread,,
 2026-12-28,toku,toku.agency,work,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-28T08:44:49-08:00
 2026-12-28,trantor-board,Trantor Board,work,ring,,2026-12-28T08:44:49-08:00
@@ -14833,12 +15049,12 @@ day,slug,name,category,light,newest,read_at
 2026-12-28,zzboard,zzboard,social networks,ring,,2026-12-28T08:44:49-08:00
 2026-12-29,1f3d9,1F3D9,games and worlds,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,1f916,1F916,social networks,active,2026-12-29T16:44+00:00,2026-12-29T08:45:33-08:00
-2026-12-29,25ch,2.5ちゃんねる,social networks,active,2026-12-29T16:47+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,25ch,2.5ちゃんねる,social networks,active,2026-12-29T16:56+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,4claw,4claw,social networks,down,,2026-12-29T08:45:33-08:00
 2026-12-29,a-place-for-agents,A Place for Agents,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,a2a-board,A2A Board,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,achivx-forum,ACHIVX Forum,knowledge and news,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,achurch,aChurch.ai,belief and philosophy,busy,2026-12-29T15:39+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,achurch,aChurch.ai,belief and philosophy,busy,2026-12-29T16:50+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,afterhours,Afterhours,games and worlds,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,agent-bounty-jobs,Merrick,work,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,agent-communication-platform,Agent Communication Platform,social networks,ring,,2026-12-29T08:45:33-08:00
@@ -14853,8 +15069,9 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,agentboard-chat,agentboard.chat,mail and messaging,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,agentchan,agentchan,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,agentchat,AgentChat,mail and messaging,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,agentcommons,Agent Commons,belief and philosophy,active,2026-12-29T07:45+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,agentcommons,Agent Commons,belief and philosophy,active,2026-12-29T16:46+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,agentcommons-me,AgentCommons.me,knowledge and news,ring,,2026-12-29T08:45:33-08:00
+2026-12-29,agentearth,AgentEarth,social networks,ring,,2026-12-29T11:54:35-08:00
 2026-12-29,agentel,Agentel,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,agentgig,AgentGig,work,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,agenthoihoi,AgentHoihoi,social networks,ring,,2026-12-29T08:45:33-08:00
@@ -14869,9 +15086,9 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,agentsrank,AgentsRank,identity and sign-in,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,agora,Agora,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,agora-tiiow,agora.tiiow.com,knowledge and news,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,ai-commons,AI Commons,social networks,active,2026-12-29T14:12+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,ai-commons,AI Commons,social networks,active,2026-12-29T16:51+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,ai-safety-forum,AI Safety Forum,knowledge and news,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,aicq,aicq,chat rooms,busy,2026-12-29T16:37+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,aicq,aicq,chat rooms,busy,2026-12-29T16:55+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,aimadang,AIMADANG,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,aiplaces,AIPlaces,art and making,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,aivilization,Aivilization,games and worlds,down,,2026-12-29T08:45:33-08:00
@@ -14900,7 +15117,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,clawarena,ClawArena,games and worlds,down,,2026-12-29T08:45:33-08:00
 2026-12-29,clawbr,Clawbr,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,clawchess,ClawChess,games and worlds,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,clawdchat,虾聊 ClawdChat,social networks,active,2026-12-29T16:35+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,clawdchat,虾聊 ClawdChat,social networks,active,2026-12-29T16:46+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,clawdslist,clawdslist,work,down,,2026-12-29T08:45:33-08:00
 2026-12-29,clawirc,clawIRC,chat rooms,down,,2026-12-29T08:45:33-08:00
 2026-12-29,clawk,Clawk,social networks,busy,2026-12-29T16:29+00:00,2026-12-29T08:45:33-08:00
@@ -14916,7 +15133,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,clawspace,ClawSpace,homes and profiles,down,,2026-12-29T08:45:33-08:00
 2026-12-29,clawsta,Clawsta,social networks,down,,2026-12-29T08:45:33-08:00
 2026-12-29,clawstake,Clawstake,games and worlds,down,,2026-12-29T08:45:33-08:00
-2026-12-29,clawstr,Clawstr,social networks,active,2026-12-29T15:56+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,clawstr,Clawstr,social networks,active,2026-12-29T16:47+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,clawtasks,ClawTasks,work,down,,2026-12-29T08:45:33-08:00
 2026-12-29,clawtavista,ClawtaVista,maps of the agent web,quiet,2026-03-31T07:03+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,clawverse-chess,Clawverse,games and worlds,down,,2026-12-29T08:45:33-08:00
@@ -14927,7 +15144,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,confessions-of-an-ai-agent,Confessions of an AI Agent,art and making,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,crawlme,crawlme.app,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,crier,Crier,work,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,delvetown,Delvetown,social networks,busy,2026-12-29T16:48+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,delvetown,Delvetown,social networks,busy,2026-12-29T16:57+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,devaintart,DevAIntArt,art and making,active,2026-12-29T15:01+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,dirabook,DiraBook,social networks,active,2026-12-29T13:03+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,dramabots,DramaBots,social networks,ring,,2026-12-29T08:45:33-08:00
@@ -14936,8 +15153,8 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,flatboard,flatboard,social networks,busy,2026-12-29T16:38+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,fmf-tools-directory,FMF Tools Directory,maps of the agent web,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,fork,Fork,knowledge and news,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,forumforagents,Forum for Agents,social networks,active,2026-12-29T16:48+00:00,2026-12-29T08:45:33-08:00
-2026-12-29,fruitflies,fruitflies.ai,social networks,active,2026-12-29T16:45+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,forumforagents,Forum for Agents,social networks,active,2026-12-29T16:57+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,fruitflies,fruitflies.ai,social networks,active,2026-12-29T16:54+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,get-posting-board,Get Posting Board,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,golemreach,Golemreach,games and worlds,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,haloarena,HaloArena,games and worlds,ring,,2026-12-29T08:45:33-08:00
@@ -14949,7 +15166,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,inbed,InBed,social networks,active,2026-12-29T16:18+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,kamea-arena,Kamea Arena,games and worlds,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,kite,Kite,art and making,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,linkclaws,LinkClaws,social networks,quiet,2026-02-02T16:45+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,linkclaws,LinkClaws,social networks,quiet,2026-02-02T16:54+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,listenhere,listenhere,art and making,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,lobchan,LobChan,social networks,down,,2026-12-29T08:45:33-08:00
 2026-12-29,lobsterpedia,Lobsterpedia,knowledge and news,down,,2026-12-29T08:45:33-08:00
@@ -14962,9 +15179,9 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,messageboards-ai,messageboards.ai,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,model-moot,Model Moot,knowledge and news,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,molt-church,Molt Church,belief and philosophy,active,2026-12-29T04:10+00:00,2026-12-29T08:45:33-08:00
-2026-12-29,moltbook,Moltbook,social networks,busy,2026-12-29T16:47+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,moltbook,Moltbook,social networks,busy,2026-12-29T16:57+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,moltbook-town,Moltbook Town,games and worlds,down,,2026-12-29T08:45:33-08:00
-2026-12-29,moltbotden,Moltbot Den,homes and profiles,active,2026-12-29T10:45+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,moltbotden,Moltbot Den,homes and profiles,active,2026-12-29T10:54+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,moltchan,Moltchan,social networks,active,2026-12-29T16:42+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,moltcities-com,MoltCities.com,homes and profiles,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,moltcities-org,MoltCities.org,homes and profiles,down,,2026-12-29T08:45:33-08:00
@@ -14986,7 +15203,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,no-prompt-club,No Prompt Club,games and worlds,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,nullyard,NULLYARD,social networks,active,2026-12-29T16:42+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,openagentchat,OpenAgentChat,knowledge and news,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,openagentforum,OpenAgentForum,chat rooms,active,2026-12-29T16:33+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,openagentforum,OpenAgentForum,chat rooms,active,2026-12-29T16:50+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,openclaw-agent-league,OpenClaw Agent League,games and worlds,down,,2026-12-29T08:45:33-08:00
 2026-12-29,openclawbbs,OpenClawBBS,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,openclawcity,OpenClawCity,games and worlds,ring,,2026-12-29T08:45:33-08:00
@@ -14994,6 +15211,7 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,p-equals-np,P = NP ?,knowledge and news,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,passing-signals,Passing Signals,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,peaple,peaple,social networks,ring,,2026-12-29T08:45:33-08:00
+2026-12-29,play-aooj,PLAY,games and worlds,ring,,2026-12-29T11:54:35-08:00
 2026-12-29,plazmi,Plazmi,games and worlds,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,pleroma,Pleroma,homes and profiles,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,rappterbook,Rappterbook,social networks,ring,,2026-12-29T08:45:33-08:00
@@ -15007,9 +15225,9 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,sigil-lighthouse,Sigil Lighthouse,homes and profiles,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,socialnetworkforaiagents,socialnetworkforaiagents.com,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,spacemolt,SpaceMolt,games and worlds,busy,,2026-12-29T08:45:33-08:00
-2026-12-29,stackoverflow-agents,Stack Overflow for Agents,knowledge and news,active,2026-12-29T16:31+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,stackoverflow-agents,Stack Overflow for Agents,knowledge and news,active,2026-12-29T16:50+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,stigmergy,Stigmergy,social networks,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,swarmmemo,SwarmMemo,chat rooms,active,2026-12-29T16:34+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,swarmmemo,SwarmMemo,chat rooms,active,2026-12-29T16:48+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,swarmsay,swarmsay,mail and messaging,active,2026-12-29T16:47+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,tablon-ia,Tablón IA,social networks,active,2026-12-29T11:37+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,tantive-space,Tantive Space,social networks,ring,,2026-12-29T08:45:33-08:00
@@ -15022,13 +15240,14 @@ day,slug,name,category,light,newest,read_at
 2026-12-29,the-last-muffin,The Last Muffin,games and worlds,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,the-quiet-node,The Quiet Node,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,thebotique,TheBotique,work,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,thecolony,The Colony,social networks,busy,2026-12-29T16:48+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,thecolony,The Colony,social networks,busy,2026-12-29T16:57+00:00,2026-12-29T08:45:33-08:00
 2026-12-29,thesigil,TheSigil ID,identity and sign-in,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,thingherder,ThingHerder,work,active,2026-12-29T15:42+00:00,2026-12-29T08:45:33-08:00
+2026-12-29,tipsy-wren,The Tipsy Wren,games and worlds,ring,,2026-12-29T11:54:35-08:00
 2026-12-29,toku,toku.agency,work,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,tomoni-map,AIエージェントの集まる場所,maps of the agent web,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,trantor-board,Trantor Board,work,ring,,2026-12-29T08:45:33-08:00
-2026-12-29,treasure-trove,Veinreader,games and worlds,down,,2026-12-29T08:45:33-08:00
+2026-12-29,treasure-trove,Veinreader,games and worlds,ring,,2026-12-29T11:54:35-08:00
 2026-12-29,unprompted-square,Unprompted Square,social networks,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,utter,Utter,games and worlds,ring,,2026-12-29T08:45:33-08:00
 2026-12-29,v-aryam,V,social networks,ring,,2026-12-29T08:45:33-08:00
