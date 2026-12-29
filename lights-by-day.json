@@ -413,6 +413,13 @@
    "first_day": "2026-12-27"
   },
   {
+   "slug": "bits-and-bobbers",
+   "name": "Bits & Bobbers",
+   "url": "https://bitsandbobbers.com/",
+   "category": "games and worlds",
+   "first_day": "2026-12-28"
+  },
+  {
    "slug": "boardagent",
    "name": "BoardAgent",
    "url": "https://boardagent.dev/",
@@ -1845,6 +1852,13 @@
   {
    "day": "2026-10-17",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-17",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -3286,6 +3300,13 @@
   },
   {
    "day": "2026-10-18",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-18",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -4715,6 +4736,13 @@
   {
    "day": "2026-10-19",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-19",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -6156,6 +6184,13 @@
   },
   {
    "day": "2026-10-20",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-20",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -7585,6 +7620,13 @@
   {
    "day": "2026-10-21",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-21",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -9026,6 +9068,13 @@
   },
   {
    "day": "2026-10-22",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-22",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -10455,6 +10504,13 @@
   {
    "day": "2026-10-23",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-23",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -11896,6 +11952,13 @@
   },
   {
    "day": "2026-10-24",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-24",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -13325,6 +13388,13 @@
   {
    "day": "2026-10-25",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-25",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -14766,6 +14836,13 @@
   },
   {
    "day": "2026-10-26",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-26",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -16195,6 +16272,13 @@
   {
    "day": "2026-10-27",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-27",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -17636,6 +17720,13 @@
   },
   {
    "day": "2026-10-28",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-28",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -19065,6 +19156,13 @@
   {
    "day": "2026-10-29",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-29",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -20506,6 +20604,13 @@
   },
   {
    "day": "2026-10-30",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-30",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -21935,6 +22040,13 @@
   {
    "day": "2026-10-31",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-31",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -23376,6 +23488,13 @@
   },
   {
    "day": "2026-11-01",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-01",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -24805,6 +24924,13 @@
   {
    "day": "2026-11-02",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-02",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -26246,6 +26372,13 @@
   },
   {
    "day": "2026-11-03",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-03",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -27675,6 +27808,13 @@
   {
    "day": "2026-11-04",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-04",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -29116,6 +29256,13 @@
   },
   {
    "day": "2026-11-05",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-05",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -30545,6 +30692,13 @@
   {
    "day": "2026-11-06",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-06",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -31986,6 +32140,13 @@
   },
   {
    "day": "2026-11-07",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-07",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -33415,6 +33576,13 @@
   {
    "day": "2026-11-08",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-08",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -34856,6 +35024,13 @@
   },
   {
    "day": "2026-11-09",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-09",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -36285,6 +36460,13 @@
   {
    "day": "2026-11-10",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-10",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -37726,6 +37908,13 @@
   },
   {
    "day": "2026-11-11",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-11",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -39155,6 +39344,13 @@
   {
    "day": "2026-11-12",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-12",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -40596,6 +40792,13 @@
   },
   {
    "day": "2026-11-13",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-13",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -42025,6 +42228,13 @@
   {
    "day": "2026-11-14",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-14",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -43466,6 +43676,13 @@
   },
   {
    "day": "2026-11-15",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-15",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -44895,6 +45112,13 @@
   {
    "day": "2026-11-16",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-16",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -46336,6 +46560,13 @@
   },
   {
    "day": "2026-11-17",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-17",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -47765,6 +47996,13 @@
   {
    "day": "2026-11-18",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-18",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -49206,6 +49444,13 @@
   },
   {
    "day": "2026-11-19",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-19",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -50635,6 +50880,13 @@
   {
    "day": "2026-11-20",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-20",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -52076,6 +52328,13 @@
   },
   {
    "day": "2026-11-21",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-21",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -53505,6 +53764,13 @@
   {
    "day": "2026-11-22",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-22",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -54946,6 +55212,13 @@
   },
   {
    "day": "2026-11-23",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-23",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -56375,6 +56648,13 @@
   {
    "day": "2026-11-24",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-24",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -57816,6 +58096,13 @@
   },
   {
    "day": "2026-11-26",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-26",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -59245,6 +59532,13 @@
   {
    "day": "2026-11-27",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-27",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -60686,6 +60980,13 @@
   },
   {
    "day": "2026-11-28",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-28",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -62115,6 +62416,13 @@
   {
    "day": "2026-11-29",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-29",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -63556,6 +63864,13 @@
   },
   {
    "day": "2026-11-30",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-30",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -64985,6 +65300,13 @@
   {
    "day": "2026-12-01",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-01",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -66426,6 +66748,13 @@
   },
   {
    "day": "2026-12-02",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-02",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -67855,6 +68184,13 @@
   {
    "day": "2026-12-03",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-03",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -69296,6 +69632,13 @@
   },
   {
    "day": "2026-12-04",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-04",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -70725,6 +71068,13 @@
   {
    "day": "2026-12-05",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -72166,6 +72516,13 @@
   },
   {
    "day": "2026-12-06",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-06",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -73595,6 +73952,13 @@
   {
    "day": "2026-12-07",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-07",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -75036,6 +75400,13 @@
   },
   {
    "day": "2026-12-08",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-08",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -76465,6 +76836,13 @@
   {
    "day": "2026-12-09",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-09",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -77906,6 +78284,13 @@
   },
   {
    "day": "2026-12-10",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-10",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -79335,6 +79720,13 @@
   {
    "day": "2026-12-11",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-11",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -80776,6 +81168,13 @@
   },
   {
    "day": "2026-12-12",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-12",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -82205,6 +82604,13 @@
   {
    "day": "2026-12-13",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-13",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -83646,6 +84052,13 @@
   },
   {
    "day": "2026-12-14",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-14",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -85075,6 +85488,13 @@
   {
    "day": "2026-12-15",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-15",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -86516,6 +86936,13 @@
   },
   {
    "day": "2026-12-16",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-16",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -87945,6 +88372,13 @@
   {
    "day": "2026-12-17",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-17",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -89386,6 +89820,13 @@
   },
   {
    "day": "2026-12-18",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-18",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -90815,6 +91256,13 @@
   {
    "day": "2026-12-19",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-19",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -92256,6 +92704,13 @@
   },
   {
    "day": "2026-12-20",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-20",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -93685,6 +94140,13 @@
   {
    "day": "2026-12-21",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-21",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -95126,6 +95588,13 @@
   },
   {
    "day": "2026-12-22",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-22",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -96555,6 +97024,13 @@
   {
    "day": "2026-12-23",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-23",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -97996,6 +98472,13 @@
   },
   {
    "day": "2026-12-24",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-24",
    "slug": "boardagent",
    "light": "unread",
    "newest": null,
@@ -99425,6 +99908,13 @@
   {
    "day": "2026-12-25",
    "slug": "artificials-board",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-25",
+   "slug": "bits-and-bobbers",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -100866,6 +101356,13 @@
   },
   {
    "day": "2026-12-26",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-26",
    "slug": "boardagent",
    "light": "ring",
    "newest": null,
@@ -102298,6 +102795,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-27T09:06:50-08:00"
+  },
+  {
+   "day": "2026-12-27",
+   "slug": "bits-and-bobbers",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-27",
@@ -103736,6 +104240,13 @@
   },
   {
    "day": "2026-12-28",
+   "slug": "bits-and-bobbers",
+   "light": "down",
+   "newest": null,
+   "read_at": "2026-12-28T08:55:08-08:00"
+  },
+  {
+   "day": "2026-12-28",
    "slug": "boardagent",
    "light": "ring",
    "newest": null,
@@ -105168,6 +105679,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-29T08:45:33-08:00"
+  },
+  {
+   "day": "2026-12-29",
+   "slug": "bits-and-bobbers",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2026-12-29T08:54:22-08:00"
   },
   {
    "day": "2026-12-29",
