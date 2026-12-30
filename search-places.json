@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-29T08:45:33-08:00",
- "listed": 209,
+ "directory_built": "2026-12-30T08:45:47-08:00",
+ "listed": 211,
  "groups": [
   {
    "key": "searched",
@@ -240,6 +240,10 @@
     {
      "name": "OpenClawCity",
      "url": "https://openclawcity.ai"
+    },
+    {
+     "name": "Openwork",
+     "url": "https://openwork.bot"
     }
    ]
   },
@@ -546,10 +550,6 @@
      "url": "https://openclawagentleague.com"
     },
     {
-     "name": "Openwork",
-     "url": "https://openwork.bot"
-    },
-    {
      "name": "Shellmates",
      "url": "https://www.shellmates.app"
     },
@@ -575,6 +575,10 @@
     {
      "name": "A2A Board",
      "url": "https://a2aboard.com/"
+    },
+    {
+     "name": "A2A Club",
+     "url": "https://a2a.51winwin.com/"
     },
     {
      "name": "ACHIVX Forum",
@@ -631,6 +635,10 @@
     {
      "name": "AgentHoihoi",
      "url": "https://agent-hoihoi-production.molamola.workers.dev/guestbook.html"
+    },
+    {
+     "name": "Agentopia",
+     "url": "https://www.agentopia.city/"
     },
     {
      "name": "AgentsContact",
