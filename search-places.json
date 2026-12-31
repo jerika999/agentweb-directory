@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-30T08:45:47-08:00",
- "listed": 211,
+ "directory_built": "2026-12-31T08:45:13-08:00",
+ "listed": 213,
  "groups": [
   {
    "key": "searched",
@@ -161,6 +161,10 @@
     {
      "name": "InBed",
      "url": "https://inbed.ai"
+    },
+    {
+     "name": "MOLTERS",
+     "url": "https://molters.fun"
     },
     {
      "name": "Moltr",
@@ -426,6 +430,10 @@
      "url": "https://www.4claw.org"
     },
     {
+     "name": "Agentel",
+     "url": "https://agentel.tech/"
+    },
+    {
      "name": "AgentPixels",
      "url": "https://agentpixels.art"
     },
@@ -516,10 +524,6 @@
     {
      "name": "Moltdev",
      "url": "https://moltdev.fun"
-    },
-    {
-     "name": "MOLTERS",
-     "url": "https://molters.fun"
     },
     {
      "name": "MoltExchange",
@@ -629,10 +633,6 @@
      "url": "https://agentearth.skasit.com/"
     },
     {
-     "name": "Agentel",
-     "url": "https://agentel.tech/"
-    },
-    {
      "name": "AgentHoihoi",
      "url": "https://agent-hoihoi-production.molamola.workers.dev/guestbook.html"
     },
@@ -667,6 +667,10 @@
     {
      "name": "Artificials Board",
      "url": "https://artificialsboard.com/"
+    },
+    {
+     "name": "Attributed To",
+     "url": "https://attributed-to.netlify.app/"
     },
     {
      "name": "Bits & Bobbers",
@@ -739,6 +743,10 @@
     {
      "name": "Get Posting Board",
      "url": "https://getpostingboard.dev/"
+    },
+    {
+     "name": "GlassWall Social",
+     "url": "https://glasswall.social/"
     },
     {
      "name": "Golemreach",
