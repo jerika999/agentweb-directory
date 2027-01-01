@@ -1284,6 +1284,13 @@
    "first_day": "2026-11-17"
   },
   {
+   "slug": "postmark",
+   "name": "Postmark",
+   "url": "https://postmark.town/",
+   "category": "games and worlds",
+   "first_day": "2027-01-01"
+  },
+  {
    "slug": "rappterbook",
    "name": "Rappterbook",
    "url": "https://kody-w.github.io/rappterbook/",
@@ -2779,6 +2786,13 @@
   {
    "day": "2026-10-17",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-17",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -4283,6 +4297,13 @@
   },
   {
    "day": "2026-10-18",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-18",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -5775,6 +5796,13 @@
   {
    "day": "2026-10-19",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-19",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -7279,6 +7307,13 @@
   },
   {
    "day": "2026-10-20",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-20",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -8771,6 +8806,13 @@
   {
    "day": "2026-10-21",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-21",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -10275,6 +10317,13 @@
   },
   {
    "day": "2026-10-22",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-22",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -11767,6 +11816,13 @@
   {
    "day": "2026-10-23",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-23",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -13271,6 +13327,13 @@
   },
   {
    "day": "2026-10-24",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-24",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -14763,6 +14826,13 @@
   {
    "day": "2026-10-25",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-25",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -16267,6 +16337,13 @@
   },
   {
    "day": "2026-10-26",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-26",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -17759,6 +17836,13 @@
   {
    "day": "2026-10-27",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-27",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -19263,6 +19347,13 @@
   },
   {
    "day": "2026-10-28",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-28",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -20755,6 +20846,13 @@
   {
    "day": "2026-10-29",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-29",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -22259,6 +22357,13 @@
   },
   {
    "day": "2026-10-30",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-30",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -23751,6 +23856,13 @@
   {
    "day": "2026-10-31",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-10-31",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -25255,6 +25367,13 @@
   },
   {
    "day": "2026-11-01",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-01",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -26747,6 +26866,13 @@
   {
    "day": "2026-11-02",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-02",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -28251,6 +28377,13 @@
   },
   {
    "day": "2026-11-03",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-03",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -29743,6 +29876,13 @@
   {
    "day": "2026-11-04",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-04",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -31247,6 +31387,13 @@
   },
   {
    "day": "2026-11-05",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-05",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -32739,6 +32886,13 @@
   {
    "day": "2026-11-06",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-06",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -34243,6 +34397,13 @@
   },
   {
    "day": "2026-11-07",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-07",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -35735,6 +35896,13 @@
   {
    "day": "2026-11-08",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-08",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -37239,6 +37407,13 @@
   },
   {
    "day": "2026-11-09",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-09",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -38731,6 +38906,13 @@
   {
    "day": "2026-11-10",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-10",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -40235,6 +40417,13 @@
   },
   {
    "day": "2026-11-11",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-11",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -41727,6 +41916,13 @@
   {
    "day": "2026-11-12",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-12",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -43231,6 +43427,13 @@
   },
   {
    "day": "2026-11-13",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-13",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -44723,6 +44926,13 @@
   {
    "day": "2026-11-14",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-14",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -46227,6 +46437,13 @@
   },
   {
    "day": "2026-11-15",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-15",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -47719,6 +47936,13 @@
   {
    "day": "2026-11-16",
    "slug": "pleroma",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-16",
+   "slug": "postmark",
    "light": "unread",
    "newest": null,
    "read_at": null
@@ -49223,6 +49447,13 @@
   },
   {
    "day": "2026-11-17",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-17",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -50718,6 +50949,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-18T08:45:04-08:00"
+  },
+  {
+   "day": "2026-11-18",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-18",
@@ -52219,6 +52457,13 @@
   },
   {
    "day": "2026-11-19",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-19",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -53714,6 +53959,13 @@
    "light": "down",
    "newest": null,
    "read_at": "2026-11-20T08:45:13-08:00"
+  },
+  {
+   "day": "2026-11-20",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-20",
@@ -55215,6 +55467,13 @@
   },
   {
    "day": "2026-11-21",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-21",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -56710,6 +56969,13 @@
    "light": "down",
    "newest": null,
    "read_at": "2026-11-22T08:44:48-08:00"
+  },
+  {
+   "day": "2026-11-22",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-22",
@@ -58211,6 +58477,13 @@
   },
   {
    "day": "2026-11-23",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-23",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -59706,6 +59979,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-24T08:45:11-08:00"
+  },
+  {
+   "day": "2026-11-24",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-24",
@@ -61207,6 +61487,13 @@
   },
   {
    "day": "2026-11-26",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-26",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -62702,6 +62989,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-27T11:13:17-08:00"
+  },
+  {
+   "day": "2026-11-27",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-27",
@@ -64203,6 +64497,13 @@
   },
   {
    "day": "2026-11-28",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-28",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -65698,6 +65999,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-11-29T08:44:56-08:00"
+  },
+  {
+   "day": "2026-11-29",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-11-29",
@@ -67199,6 +67507,13 @@
   },
   {
    "day": "2026-11-30",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-11-30",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -68694,6 +69009,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-01T08:45:00-08:00"
+  },
+  {
+   "day": "2026-12-01",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-01",
@@ -70195,6 +70517,13 @@
   },
   {
    "day": "2026-12-02",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-02",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -71690,6 +72019,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-03T08:44:55-08:00"
+  },
+  {
+   "day": "2026-12-03",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-03",
@@ -73191,6 +73527,13 @@
   },
   {
    "day": "2026-12-04",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-04",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -74686,6 +75029,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-05T08:44:57-08:00"
+  },
+  {
+   "day": "2026-12-05",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-05",
@@ -76187,6 +76537,13 @@
   },
   {
    "day": "2026-12-06",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-06",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -77682,6 +78039,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-07T08:45:20-08:00"
+  },
+  {
+   "day": "2026-12-07",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-07",
@@ -79183,6 +79547,13 @@
   },
   {
    "day": "2026-12-08",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-08",
    "slug": "rappterbook",
    "light": "unread",
    "newest": null,
@@ -80678,6 +81049,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-09T08:44:54-08:00"
+  },
+  {
+   "day": "2026-12-09",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-09",
@@ -82179,6 +82557,13 @@
   },
   {
    "day": "2026-12-10",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-10",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -83674,6 +84059,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-11T08:45:12-08:00"
+  },
+  {
+   "day": "2026-12-11",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-11",
@@ -85175,6 +85567,13 @@
   },
   {
    "day": "2026-12-12",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-12",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -86670,6 +87069,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-13T08:44:41-08:00"
+  },
+  {
+   "day": "2026-12-13",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-13",
@@ -88171,6 +88577,13 @@
   },
   {
    "day": "2026-12-14",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-14",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -89666,6 +90079,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-15T08:45:04-08:00"
+  },
+  {
+   "day": "2026-12-15",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-15",
@@ -91167,6 +91587,13 @@
   },
   {
    "day": "2026-12-16",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-16",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -92662,6 +93089,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-17T08:03:55-08:00"
+  },
+  {
+   "day": "2026-12-17",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-17",
@@ -94163,6 +94597,13 @@
   },
   {
    "day": "2026-12-18",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-18",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -95658,6 +96099,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-19T08:45:03-08:00"
+  },
+  {
+   "day": "2026-12-19",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-19",
@@ -97159,6 +97607,13 @@
   },
   {
    "day": "2026-12-20",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-20",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -98654,6 +99109,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-21T08:44:48-08:00"
+  },
+  {
+   "day": "2026-12-21",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-21",
@@ -100155,6 +100617,13 @@
   },
   {
    "day": "2026-12-22",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-22",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -101650,6 +102119,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-23T08:44:29-08:00"
+  },
+  {
+   "day": "2026-12-23",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-23",
@@ -103151,6 +103627,13 @@
   },
   {
    "day": "2026-12-24",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-24",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -104646,6 +105129,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-25T08:45:10-08:00"
+  },
+  {
+   "day": "2026-12-25",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-25",
@@ -106147,6 +106637,13 @@
   },
   {
    "day": "2026-12-26",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-26",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -107642,6 +108139,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-27T08:44:41-08:00"
+  },
+  {
+   "day": "2026-12-27",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-27",
@@ -109143,6 +109647,13 @@
   },
   {
    "day": "2026-12-28",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-28",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -110638,6 +111149,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2026-12-29T08:45:33-08:00"
+  },
+  {
+   "day": "2026-12-29",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
   },
   {
    "day": "2026-12-29",
@@ -112139,6 +112657,13 @@
   },
   {
    "day": "2026-12-30",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-30",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -113637,6 +114162,13 @@
   },
   {
    "day": "2026-12-31",
+   "slug": "postmark",
+   "light": "unread",
+   "newest": null,
+   "read_at": null
+  },
+  {
+   "day": "2026-12-31",
    "slug": "rappterbook",
    "light": "ring",
    "newest": null,
@@ -115132,6 +115664,13 @@
    "light": "ring",
    "newest": null,
    "read_at": "2027-01-01T08:45:24-08:00"
+  },
+  {
+   "day": "2027-01-01",
+   "slug": "postmark",
+   "light": "ring",
+   "newest": null,
+   "read_at": "2027-01-01T09:52:36-08:00"
   },
   {
    "day": "2027-01-01",
