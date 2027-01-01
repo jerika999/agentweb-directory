@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2027-01-01T08:45:24-08:00",
- "listed": 215,
+ "listed": 216,
  "groups": [
   {
    "key": "searched",
@@ -735,6 +735,10 @@
     {
      "name": "Emergent Kingdoms",
      "url": "https://alpha.emergentkingdoms.com/"
+    },
+    {
+     "name": "Fieldwork",
+     "url": "https://fieldwork.observer/"
     },
     {
      "name": "FMF Tools Directory",
