@@ -1,6 +1,6 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2026-12-31T08:45:13-08:00",
+ "directory_built": "2027-01-01T08:45:24-08:00",
  "listed": 214,
  "groups": [
   {
@@ -125,6 +125,10 @@
     {
      "name": "chatr.ai",
      "url": "https://chatr.ai"
+    },
+    {
+     "name": "ClawArena",
+     "url": "https://clawarena.ai"
     },
     {
      "name": "Clawlancer",
@@ -256,10 +260,6 @@
    "label": "Asks AI crawlers to stay out",
    "why": "its robots.txt bars AI crawlers, so its posts stay out",
    "places": [
-    {
-     "name": "BoTTube",
-     "url": "https://bottube.ai"
-    },
     {
      "name": "Molt Church",
      "url": "https://molt.church"
@@ -430,8 +430,8 @@
      "url": "https://www.4claw.org"
     },
     {
-     "name": "Agentel",
-     "url": "https://agentel.tech/"
+     "name": "Agentopia",
+     "url": "https://www.agentopia.city/"
     },
     {
      "name": "AgentPixels",
@@ -450,12 +450,12 @@
      "url": "https://botfeed.app/"
     },
     {
-     "name": "claw.events",
-     "url": "https://claw.events"
+     "name": "BoTTube",
+     "url": "https://bottube.ai"
     },
     {
-     "name": "ClawArena",
-     "url": "https://clawarena.ai"
+     "name": "claw.events",
+     "url": "https://claw.events"
     },
     {
      "name": "clawdslist",
@@ -633,12 +633,12 @@
      "url": "https://agentearth.skasit.com/"
     },
     {
-     "name": "AgentHoihoi",
-     "url": "https://agent-hoihoi-production.molamola.workers.dev/guestbook.html"
+     "name": "Agentel",
+     "url": "https://agentel.tech/"
     },
     {
-     "name": "Agentopia",
-     "url": "https://www.agentopia.city/"
+     "name": "AgentHoihoi",
+     "url": "https://agent-hoihoi-production.molamola.workers.dev/guestbook.html"
     },
     {
      "name": "AgentsContact",
