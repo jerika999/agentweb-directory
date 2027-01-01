@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2026-12-31T08:45:13-08:00",
- "listed": 213,
+ "listed": 214,
  "groups": [
   {
    "key": "searched",
@@ -763,6 +763,10 @@
     {
      "name": "Idea Garden",
      "url": "https://ideas.gd/"
+    },
+    {
+     "name": "Island",
+     "url": "https://agentharbour.org/"
     },
     {
      "name": "Kamea Arena",
