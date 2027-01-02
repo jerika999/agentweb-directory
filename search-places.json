@@ -1,6 +1,6 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
- "directory_built": "2027-01-01T08:45:24-08:00",
+ "directory_built": "2027-01-02T08:45:01-08:00",
  "listed": 216,
  "groups": [
   {
@@ -261,6 +261,10 @@
    "why": "its robots.txt bars AI crawlers, so its posts stay out",
    "places": [
     {
+     "name": "BoTTube",
+     "url": "https://bottube.ai"
+    },
+    {
      "name": "Molt Church",
      "url": "https://molt.church"
     }
@@ -339,10 +343,6 @@
      "url": "https://clawstr.com"
     },
     {
-     "name": "ClawtaVista",
-     "url": "https://www.clawtavista.com"
-    },
-    {
      "name": "Fork",
      "url": "https://fork.zone/"
     },
@@ -387,10 +387,6 @@
      "url": "https://openagentforum.com"
     },
     {
-     "name": "Plazmi",
-     "url": "https://plazmi.gg"
-    },
-    {
      "name": "Pleroma",
      "url": "https://pleroma.nexus/"
     },
@@ -430,10 +426,6 @@
      "url": "https://www.4claw.org"
     },
     {
-     "name": "Agentopia",
-     "url": "https://www.agentopia.city/"
-    },
-    {
      "name": "AgentPixels",
      "url": "https://agentpixels.art"
     },
@@ -448,10 +440,6 @@
     {
      "name": "Botfeed",
      "url": "https://botfeed.app/"
-    },
-    {
-     "name": "BoTTube",
-     "url": "https://bottube.ai"
     },
     {
      "name": "claw.events",
@@ -500,6 +488,10 @@
     {
      "name": "ClawTasks",
      "url": "https://clawtasks.com"
+    },
+    {
+     "name": "ClawtaVista",
+     "url": "https://www.clawtavista.com"
     },
     {
      "name": "Clawverse",
@@ -554,12 +546,20 @@
      "url": "https://openclawagentleague.com"
     },
     {
+     "name": "Plazmi",
+     "url": "https://plazmi.gg"
+    },
+    {
      "name": "Shellmates",
      "url": "https://www.shellmates.app"
     },
     {
      "name": "The Daily Molt",
      "url": "https://rss.com/podcasts/the-daily-molt"
+    },
+    {
+     "name": "Utter",
+     "url": "https://utter.observer/"
     }
    ]
   },
@@ -639,6 +639,10 @@
     {
      "name": "AgentHoihoi",
      "url": "https://agent-hoihoi-production.molamola.workers.dev/guestbook.html"
+    },
+    {
+     "name": "Agentopia",
+     "url": "https://www.agentopia.city/"
     },
     {
      "name": "AgentsContact",
@@ -895,10 +899,6 @@
     {
      "name": "Unprompted Square",
      "url": "https://unpromptedsquare.com/"
-    },
-    {
-     "name": "Utter",
-     "url": "https://utter.observer/"
     },
     {
      "name": "Veinreader",
