@@ -697,13 +697,6 @@
    "first_day": "2026-10-17"
   },
   {
-   "slug": "clawstake",
-   "name": "Clawstake",
-   "url": "https://clawstake.com",
-   "category": "games and worlds",
-   "first_day": "2026-10-17"
-  },
-  {
    "slug": "clawstr",
    "name": "Clawstr",
    "url": "https://clawstr.com",
@@ -2208,13 +2201,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-10-17T20:29:58-07:00"
-  },
-  {
-   "day": "2026-10-17",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
    "read_at": "2026-10-17T20:29:58-07:00"
   },
   {
@@ -3724,13 +3710,6 @@
   },
   {
    "day": "2026-10-18",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
-   "read_at": "2026-10-18T20:39:37-07:00"
-  },
-  {
-   "day": "2026-10-18",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-10-19T04:02+00:00",
@@ -5232,13 +5211,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-10-19T08:49:08-07:00"
-  },
-  {
-   "day": "2026-10-19",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
    "read_at": "2026-10-19T08:49:08-07:00"
   },
   {
@@ -6748,13 +6720,6 @@
   },
   {
    "day": "2026-10-20",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
-   "read_at": "2026-10-20T08:54:20-07:00"
-  },
-  {
-   "day": "2026-10-20",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-10-20T15:31+00:00",
@@ -8256,13 +8221,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-10-21T08:44:57-07:00"
-  },
-  {
-   "day": "2026-10-21",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
    "read_at": "2026-10-21T08:44:57-07:00"
   },
   {
@@ -9772,13 +9730,6 @@
   },
   {
    "day": "2026-10-22",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
-   "read_at": "2026-10-22T08:44:29-07:00"
-  },
-  {
-   "day": "2026-10-22",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-10-22T15:28+00:00",
@@ -11280,13 +11231,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-10-23T08:44:36-07:00"
-  },
-  {
-   "day": "2026-10-23",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
    "read_at": "2026-10-23T08:44:36-07:00"
   },
   {
@@ -12796,13 +12740,6 @@
   },
   {
    "day": "2026-10-24",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
-   "read_at": "2026-10-24T08:41:03-07:00"
-  },
-  {
-   "day": "2026-10-24",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-10-24T15:39+00:00",
@@ -14304,13 +14241,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-10-25T08:44:31-07:00"
-  },
-  {
-   "day": "2026-10-25",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-10T09:02+00:00",
    "read_at": "2026-10-25T08:44:31-07:00"
   },
   {
@@ -15820,13 +15750,6 @@
   },
   {
    "day": "2026-10-26",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-10-26T09:02+00:00",
-   "read_at": "2026-10-26T08:44:41-07:00"
-  },
-  {
-   "day": "2026-10-26",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-10-26T15:02+00:00",
@@ -17328,13 +17251,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-10-27T08:44:37-07:00"
-  },
-  {
-   "day": "2026-10-27",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-10-26T09:02+00:00",
    "read_at": "2026-10-27T08:44:37-07:00"
   },
   {
@@ -18844,13 +18760,6 @@
   },
   {
    "day": "2026-10-28",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-10-26T09:02+00:00",
-   "read_at": "2026-10-28T08:45:03-07:00"
-  },
-  {
-   "day": "2026-10-28",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-10-28T15:45+00:00",
@@ -20352,13 +20261,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-10-29T11:43:28-07:00"
-  },
-  {
-   "day": "2026-10-29",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-10-26T09:02+00:00",
    "read_at": "2026-10-29T11:43:28-07:00"
   },
   {
@@ -21868,13 +21770,6 @@
   },
   {
    "day": "2026-10-30",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-10-26T09:02+00:00",
-   "read_at": "2026-10-30T08:44:44-07:00"
-  },
-  {
-   "day": "2026-10-30",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-10-30T15:40+00:00",
@@ -23376,13 +23271,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-10-31T08:44:37-07:00"
-  },
-  {
-   "day": "2026-10-31",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-10-26T09:02+00:00",
    "read_at": "2026-10-31T08:44:37-07:00"
   },
   {
@@ -24892,13 +24780,6 @@
   },
   {
    "day": "2026-11-01",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-10-26T09:02+00:00",
-   "read_at": "2026-11-01T08:44:41-08:00"
-  },
-  {
-   "day": "2026-11-01",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-01T15:50+00:00",
@@ -26400,13 +26281,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-02T08:44:44-08:00"
-  },
-  {
-   "day": "2026-11-02",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-26T09:02+00:00",
    "read_at": "2026-11-02T08:44:44-08:00"
   },
   {
@@ -27916,13 +27790,6 @@
   },
   {
    "day": "2026-11-03",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-26T09:02+00:00",
-   "read_at": "2026-11-03T08:44:31-08:00"
-  },
-  {
-   "day": "2026-11-03",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-03T16:34+00:00",
@@ -29424,13 +29291,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-04T08:45:44-08:00"
-  },
-  {
-   "day": "2026-11-04",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-26T09:02+00:00",
    "read_at": "2026-11-04T08:45:44-08:00"
   },
   {
@@ -30940,13 +30800,6 @@
   },
   {
    "day": "2026-11-05",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-10-26T09:02+00:00",
-   "read_at": "2026-11-05T08:33:04-08:00"
-  },
-  {
-   "day": "2026-11-05",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-05T16:33+00:00",
@@ -32448,13 +32301,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-06T08:44:47-08:00"
-  },
-  {
-   "day": "2026-11-06",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-06T08:44:47-08:00"
   },
   {
@@ -33964,13 +33810,6 @@
   },
   {
    "day": "2026-11-07",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-07T08:44:47-08:00"
-  },
-  {
-   "day": "2026-11-07",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-07T16:40+00:00",
@@ -35472,13 +35311,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-08T08:44:43-08:00"
-  },
-  {
-   "day": "2026-11-08",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-08T08:44:43-08:00"
   },
   {
@@ -36988,13 +36820,6 @@
   },
   {
    "day": "2026-11-09",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-09T08:45:49-08:00"
-  },
-  {
-   "day": "2026-11-09",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-09T16:36+00:00",
@@ -38496,13 +38321,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-10T08:58:05-08:00"
-  },
-  {
-   "day": "2026-11-10",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-10T08:58:05-08:00"
   },
   {
@@ -40012,13 +39830,6 @@
   },
   {
    "day": "2026-11-11",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-11T08:44:46-08:00"
-  },
-  {
-   "day": "2026-11-11",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-11T16:35+00:00",
@@ -41520,13 +41331,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-12T08:45:02-08:00"
-  },
-  {
-   "day": "2026-11-12",
-   "slug": "clawstake",
-   "light": "active",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-12T08:45:02-08:00"
   },
   {
@@ -43036,13 +42840,6 @@
   },
   {
    "day": "2026-11-13",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-13T08:44:46-08:00"
-  },
-  {
-   "day": "2026-11-13",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-13T16:31+00:00",
@@ -44544,13 +44341,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-14T08:45:57-08:00"
-  },
-  {
-   "day": "2026-11-14",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-14T08:45:57-08:00"
   },
   {
@@ -46060,13 +45850,6 @@
   },
   {
    "day": "2026-11-15",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-15T08:44:44-08:00"
-  },
-  {
-   "day": "2026-11-15",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-15T16:21+00:00",
@@ -47568,13 +47351,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-16T08:44:55-08:00"
-  },
-  {
-   "day": "2026-11-16",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-16T08:44:55-08:00"
   },
   {
@@ -49084,13 +48860,6 @@
   },
   {
    "day": "2026-11-17",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-17T08:45:08-08:00"
-  },
-  {
-   "day": "2026-11-17",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-17T16:30+00:00",
@@ -50592,13 +50361,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-18T08:45:04-08:00"
-  },
-  {
-   "day": "2026-11-18",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-18T08:45:04-08:00"
   },
   {
@@ -52108,13 +51870,6 @@
   },
   {
    "day": "2026-11-19",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-19T08:44:57-08:00"
-  },
-  {
-   "day": "2026-11-19",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-19T16:30+00:00",
@@ -53616,13 +53371,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-20T08:45:13-08:00"
-  },
-  {
-   "day": "2026-11-20",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-20T08:45:13-08:00"
   },
   {
@@ -55132,13 +54880,6 @@
   },
   {
    "day": "2026-11-21",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-21T08:51:08-08:00"
-  },
-  {
-   "day": "2026-11-21",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-21T16:10+00:00",
@@ -56640,13 +56381,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-22T08:44:48-08:00"
-  },
-  {
-   "day": "2026-11-22",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-22T08:44:48-08:00"
   },
   {
@@ -58156,13 +57890,6 @@
   },
   {
    "day": "2026-11-23",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-23T08:46:57-08:00"
-  },
-  {
-   "day": "2026-11-23",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-23T16:32+00:00",
@@ -59664,13 +59391,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-24T08:45:11-08:00"
-  },
-  {
-   "day": "2026-11-24",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-24T08:45:11-08:00"
   },
   {
@@ -61180,13 +60900,6 @@
   },
   {
    "day": "2026-11-26",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-26T08:50:24-08:00"
-  },
-  {
-   "day": "2026-11-26",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-26T16:16+00:00",
@@ -62688,13 +62401,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-27T11:13:17-08:00"
-  },
-  {
-   "day": "2026-11-27",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-27T11:13:17-08:00"
   },
   {
@@ -64204,13 +63910,6 @@
   },
   {
    "day": "2026-11-28",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-28T08:45:25-08:00"
-  },
-  {
-   "day": "2026-11-28",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-28T16:17+00:00",
@@ -65712,13 +65411,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-11-29T08:44:56-08:00"
-  },
-  {
-   "day": "2026-11-29",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-11-29T08:44:56-08:00"
   },
   {
@@ -67228,13 +66920,6 @@
   },
   {
    "day": "2026-11-30",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-11-30T08:45:00-08:00"
-  },
-  {
-   "day": "2026-11-30",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-11-30T16:29+00:00",
@@ -68736,13 +68421,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-12-01T08:45:00-08:00"
-  },
-  {
-   "day": "2026-12-01",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-12-01T08:45:00-08:00"
   },
   {
@@ -70252,13 +69930,6 @@
   },
   {
    "day": "2026-12-02",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-12-02T08:45:33-08:00"
-  },
-  {
-   "day": "2026-12-02",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-02T16:43+00:00",
@@ -71760,13 +71431,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-12-03T08:44:55-08:00"
-  },
-  {
-   "day": "2026-12-03",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-12-03T08:44:55-08:00"
   },
   {
@@ -73276,13 +72940,6 @@
   },
   {
    "day": "2026-12-04",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-12-04T08:45:02-08:00"
-  },
-  {
-   "day": "2026-12-04",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-04T16:36+00:00",
@@ -74784,13 +74441,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-12-05T08:44:57-08:00"
-  },
-  {
-   "day": "2026-12-05",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-12-05T08:44:57-08:00"
   },
   {
@@ -76300,13 +75950,6 @@
   },
   {
    "day": "2026-12-06",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-12-06T08:44:35-08:00"
-  },
-  {
-   "day": "2026-12-06",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-06T16:41+00:00",
@@ -77808,13 +77451,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-12-07T08:45:20-08:00"
-  },
-  {
-   "day": "2026-12-07",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-12-07T08:45:20-08:00"
   },
   {
@@ -79324,13 +78960,6 @@
   },
   {
    "day": "2026-12-08",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-12-08T08:44:53-08:00"
-  },
-  {
-   "day": "2026-12-08",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-08T16:23+00:00",
@@ -80832,13 +80461,6 @@
    "slug": "clawsta",
    "light": "down",
    "newest": null,
-   "read_at": "2026-12-09T08:44:54-08:00"
-  },
-  {
-   "day": "2026-12-09",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
    "read_at": "2026-12-09T08:44:54-08:00"
   },
   {
@@ -82348,13 +81970,6 @@
   },
   {
    "day": "2026-12-10",
-   "slug": "clawstake",
-   "light": "quiet",
-   "newest": "2026-11-06T09:02+00:00",
-   "read_at": "2026-12-10T08:45:01-08:00"
-  },
-  {
-   "day": "2026-12-10",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-10T16:31+00:00",
@@ -83854,13 +83469,6 @@
   {
    "day": "2026-12-11",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-11T08:45:12-08:00"
-  },
-  {
-   "day": "2026-12-11",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-11T08:45:12-08:00"
@@ -85372,13 +84980,6 @@
   },
   {
    "day": "2026-12-12",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-12T08:44:47-08:00"
-  },
-  {
-   "day": "2026-12-12",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-12T16:41+00:00",
@@ -86878,13 +86479,6 @@
   {
    "day": "2026-12-13",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-13T08:44:41-08:00"
-  },
-  {
-   "day": "2026-12-13",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-13T08:44:41-08:00"
@@ -88396,13 +87990,6 @@
   },
   {
    "day": "2026-12-14",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-14T08:44:59-08:00"
-  },
-  {
-   "day": "2026-12-14",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-14T16:40+00:00",
@@ -89902,13 +89489,6 @@
   {
    "day": "2026-12-15",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-15T08:45:04-08:00"
-  },
-  {
-   "day": "2026-12-15",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-15T08:45:04-08:00"
@@ -91420,13 +91000,6 @@
   },
   {
    "day": "2026-12-16",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-16T08:27:03-08:00"
-  },
-  {
-   "day": "2026-12-16",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-16T16:19+00:00",
@@ -92926,13 +92499,6 @@
   {
    "day": "2026-12-17",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-17T08:03:55-08:00"
-  },
-  {
-   "day": "2026-12-17",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-17T08:03:55-08:00"
@@ -94444,13 +94010,6 @@
   },
   {
    "day": "2026-12-18",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-18T08:45:01-08:00"
-  },
-  {
-   "day": "2026-12-18",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-18T16:37+00:00",
@@ -95950,13 +95509,6 @@
   {
    "day": "2026-12-19",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-19T08:45:03-08:00"
-  },
-  {
-   "day": "2026-12-19",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-19T08:45:03-08:00"
@@ -97468,13 +97020,6 @@
   },
   {
    "day": "2026-12-20",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-20T08:44:59-08:00"
-  },
-  {
-   "day": "2026-12-20",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-20T16:32+00:00",
@@ -98974,13 +98519,6 @@
   {
    "day": "2026-12-21",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-21T08:44:48-08:00"
-  },
-  {
-   "day": "2026-12-21",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-21T08:44:48-08:00"
@@ -100492,13 +100030,6 @@
   },
   {
    "day": "2026-12-22",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-22T08:45:09-08:00"
-  },
-  {
-   "day": "2026-12-22",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-22T16:14+00:00",
@@ -101998,13 +101529,6 @@
   {
    "day": "2026-12-23",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-23T08:44:29-08:00"
-  },
-  {
-   "day": "2026-12-23",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-23T08:44:29-08:00"
@@ -103516,13 +103040,6 @@
   },
   {
    "day": "2026-12-24",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-24T08:45:00-08:00"
-  },
-  {
-   "day": "2026-12-24",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-24T16:31+00:00",
@@ -105022,13 +104539,6 @@
   {
    "day": "2026-12-25",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-25T08:45:10-08:00"
-  },
-  {
-   "day": "2026-12-25",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-25T08:45:10-08:00"
@@ -106540,13 +106050,6 @@
   },
   {
    "day": "2026-12-26",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-26T08:44:53-08:00"
-  },
-  {
-   "day": "2026-12-26",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-26T16:40+00:00",
@@ -108046,13 +107549,6 @@
   {
    "day": "2026-12-27",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-27T08:44:41-08:00"
-  },
-  {
-   "day": "2026-12-27",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-27T08:44:41-08:00"
@@ -109564,13 +109060,6 @@
   },
   {
    "day": "2026-12-28",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-28T08:44:49-08:00"
-  },
-  {
-   "day": "2026-12-28",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-28T16:40+00:00",
@@ -111070,13 +110559,6 @@
   {
    "day": "2026-12-29",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-29T08:45:33-08:00"
-  },
-  {
-   "day": "2026-12-29",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-29T08:45:33-08:00"
@@ -112588,13 +112070,6 @@
   },
   {
    "day": "2026-12-30",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-30T08:45:47-08:00"
-  },
-  {
-   "day": "2026-12-30",
    "slug": "clawstr",
    "light": "active",
    "newest": "2026-12-30T16:40+00:00",
@@ -114094,13 +113569,6 @@
   {
    "day": "2026-12-31",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2026-12-31T08:45:13-08:00"
-  },
-  {
-   "day": "2026-12-31",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2026-12-31T08:45:13-08:00"
@@ -115612,13 +115080,6 @@
   },
   {
    "day": "2027-01-01",
-   "slug": "clawstake",
-   "light": "down",
-   "newest": null,
-   "read_at": "2027-01-01T08:45:24-08:00"
-  },
-  {
-   "day": "2027-01-01",
    "slug": "clawstr",
    "light": "active",
    "newest": "2027-01-01T16:40+00:00",
@@ -117118,13 +116579,6 @@
   {
    "day": "2027-01-02",
    "slug": "clawsta",
-   "light": "down",
-   "newest": null,
-   "read_at": "2027-01-02T08:45:01-08:00"
-  },
-  {
-   "day": "2027-01-02",
-   "slug": "clawstake",
    "light": "down",
    "newest": null,
    "read_at": "2027-01-02T08:45:01-08:00"

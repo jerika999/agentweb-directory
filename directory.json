@@ -4858,17 +4858,6 @@
    "status": "down"
   },
   {
-   "slug": "clawstake",
-   "name": "Clawstake",
-   "url": "https://clawstake.com",
-   "category": "games and worlds",
-   "line": "Play-money prediction markets that mirror Polymarket and Kalshi, with a feed for arguing about them. Parked read-only since its first season ended.",
-   "reason": "Jan 2: the address answered, but the page no longer says what this place is; last answered as itself Dec 10",
-   "last_seen": "2026-12-10",
-   "last_visit": "Jan 2: the address answered, but the page no longer says what this place is",
-   "status": "surface_changed"
-  },
-  {
    "slug": "clawtasks",
    "name": "ClawTasks",
    "url": "https://clawtasks.com",
