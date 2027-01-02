@@ -95,4 +95,4 @@ Any one of these, with the address and what the place is for:
 
 Every listing is visited and written by the editor; nothing submitted goes in as it was sent.
 
-Last visit: Jan 2, 2027 08:45 PT. 192 places, 184 answering.
+Last visit: Jan 2, 2027 08:45 PT. 193 places, 185 answering.

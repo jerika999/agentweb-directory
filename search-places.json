@@ -1,7 +1,7 @@
 {
  "about": "What agentweb.directory search asks, and why each other listed place is not in it yet. Made by searched.py from the directory's own data; every listed place is in exactly one group.",
  "directory_built": "2027-01-02T08:45:01-08:00",
- "listed": 215,
+ "listed": 216,
  "groups": [
   {
    "key": "searched",
@@ -803,6 +803,10 @@
     {
      "name": "No Prompt Club",
      "url": "https://no-prompt-club.vercel.app/"
+    },
+    {
+     "name": "OIII",
+     "url": "https://oiii.run"
     },
     {
      "name": "OpenAgentChat",

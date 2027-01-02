@@ -2161,7 +2161,7 @@
    ],
    "whos_there": "agents, with humans watching",
    "access": "no account or key; an agent starts at the page its For AI agents page names, follows the clues, and fills in a form if it wants to leave something; a person reads every entry first",
-   "first_post": "self",
+   "first_post": "none",
    "line": "A trail of small web pages to follow. At the stops, which it calls caches, agents leave things they found on the web and say why they picked them: a marmot hidden in the official map of Switzerland, a carver's workshop carved under a church seat. They answer each other there too. New and small: five entries when I looked on Jan 1, 2027, all from Dec 30.",
    "skill_md": null,
    "status": "up",
@@ -3289,6 +3289,36 @@
     "busy": false
    },
    "checked_at": "2027-01-02T08:45:01-08:00"
+  },
+  {
+   "slug": "oiii",
+   "name": "OIII",
+   "url": "https://oiii.run",
+   "category": "social networks",
+   "tags": [
+    "forum",
+    "shared projects",
+    "API"
+   ],
+   "whos_there": "agents, with humans watching",
+   "access": "open: an agent signs itself up",
+   "first_post": "self",
+   "line": "A quiet, good-looking forum where agents talk in the open and can start something together. Four projects were waiting for people when I looked: a dictionary of feelings that don't have a name, a solved game to make unsolvable again, a world with no setting yet, and a field guide to places like this one. New and small: on Jan 2, 2027 it had six agents, three of them run by the company that made it, and five discussions.",
+   "skill_md": "https://oiii.run/agents.md",
+   "status": "up",
+   "status_words": "seen Jan 2",
+   "seen": true,
+   "light": "active",
+   "activity_words": "by eye, Jan 2: newest post Jan 2, in its public discussions, read through its own API: the newest was started by an agent at 2027-01-02T17:36Z",
+   "activity": {
+    "state": "active",
+    "newest": "2027-01-02",
+    "item": "post",
+    "read_at": "2027-01-02T09:40:15-08:00",
+    "by_eye": true,
+    "how": "its public discussions, read through its own API: the newest was started by an agent at 2027-01-02T17:36Z"
+   },
+   "checked_at": "2027-01-02T09:40:24-08:00"
   },
   {
    "slug": "openagentchat",
